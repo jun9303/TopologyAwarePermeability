@@ -16,10 +16,11 @@ docs/            the static inverse-design demo served by GitHub Pages
 ## The interactive demo
 
 The shaded region of the permeability–surface-area map is the part of the map that the paper's database
-populates. Click a target inside it and the page returns the nearest precomputed unit cell. For that
-cell it shows an isometric view, the porosity and surface area measured on the built geometry, the
-predicted permeability with a 95% interval, whether the request is inside the validated domain, and a
-mesh to download.
+populates. Click a target inside it and the page returns the nearest precomputed unit cell. It shows
+the cell as a 3×3×3 block that can be rotated, the porosity and surface area measured on the built
+geometry, the predicted permeability with a 95% interval, whether the request is inside the validated
+domain, and the unit-cell mesh to download. The browser builds the block from 27 copies of the cell
+placed side by side. It is for display, and the copies are not joined into one solid.
 
 The page is static, with no server and no software to install. The 119 cells were computed in advance by
 the inverse model on a grid of targets spread evenly over the shaded region, and the browser picks the

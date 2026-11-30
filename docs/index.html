@@ -5,43 +5,50 @@
 <style>
  body{font-family:sans-serif;font-size:15px;line-height:1.4;margin:16px;color:#000;background:#fff}
  h1{font-size:18px;margin:0 0 4px}
+ h2{font-size:16px;margin:0 0 4px}
  p{margin:4px 0}
  #wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
  canvas{border:1px solid #000;cursor:crosshair}
  #panel{min-width:320px;max-width:440px}
  table{border-collapse:collapse;font-size:14px} td{padding:2px 8px;border-bottom:1px solid #ccc}
  img{width:100%;max-width:400px;border:1px solid #000;display:block;margin:6px 0}
+ #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
  a{color:#00e}
  .note{font-size:13px;color:#333}
- #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
- button{font-size:13px}
 </style></head>
 <body>
 <h1>Inverse design of structured porous unit cells</h1>
 <p>Click a target inside the shaded region of the permeability&ndash;surface-area map. The shaded
-band is the part of the map that the paper's database populates: below the attained frontier, above
-the validity floor K/Lc^2 = 1e-3, and clear of the empty low-permeability, low-surface-area corner.
-The nearest precomputed unit cell is shown with its geometry file.</p>
+region is the part of the map covered by the paper's database: below the attained frontier, above the
+lower validity limit K/L<sub>c</sub><sup>2</sup> = 10<sup>&minus;3</sup>, and outside the empty corner
+of low permeability and low surface area. The page then shows the nearest of the 119 precomputed unit
+cells as a 3&times;3&times;3 block, with its properties and a download of the unit-cell mesh.</p>
 <div id="wrap">
  <canvas id="plot" width="560" height="470"></canvas>
  <div id="panel"><p class="note">Loading&hellip;</p></div>
 </div>
-<p class="note">The cells were precomputed with the paper's inverse model on a grid of targets over
-the shaded band. For each target, candidate cells are built, those that fail the geometric
-admissibility screen are discarded, porosity and surface area are measured on the remaining ones, a
-Gaussian-process model predicts their permeability from those measurements and the blend weights,
-and the candidate closest to the target is returned. The permeability shown is that prediction,
-with its 95% interval; no flow simulation was run for these cells. Porosity and surface area are
-measured on the built cell. The page runs entirely in the browser with no server. Meshes on this
-page are decimated for the web and repaired to closed solids; the blend weights and level-set offset in each entry regenerate the
-cell at full resolution with the morphing pipeline described in the paper. The 3&times;3&times;3 view
-copies the unit cell 27 times in the browser for display only; the copies are not joined into one
-solid, and the STL download is the unit cell.</p>
+<p class="note">The cells were precomputed with the paper's inverse model on a grid of targets over the
+shaded region. For each target, candidate cells are built, and those that fail the geometric
+admissibility screen are discarded. Porosity and surface area are measured on the remaining cells. A
+Gaussian-process model predicts their permeability from those measurements and the blend weights, and
+the candidate closest to the target is kept. The permeability shown is this prediction with its 95%
+interval. No flow simulation was run for these cells.</p>
+<p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
+27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
+download is a single unit cell. The meshes are decimated for the web and repaired to closed solids. The
+blend weights and level-set offset of each cell regenerate it at full resolution with the morphing
+pipeline described in the paper.</p>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 let M=null, DES=[];
+const START=[0.00253,6.26];                       // target selected when the page opens
 const W=560,H=470,PAD={l:64,r:12,t:12,b:44};
+const KL='K/L<sub>c</sub><sup>2</sup>', SL='S<sub>a</sub>L<sub>c</sub>';
+const NAME={cubic:'cubic',cross:'cross',cubic_cross:'cubic-cross',octet_truss:'octet truss',
+ spherical_bcc:'spherical BCC',spherical_fcc:'spherical FCC',archimedean_cuboctahedron:'Archimedean cuboctahedron',
+ archimedean_kelvin:'Archimedean Kelvin',tpms_gyroid:'TPMS gyroid',tpms_primitive:'TPMS primitive'};
+const num=(x,n)=>(x<0?'−':'')+Math.abs(x).toFixed(n);
 const xs=k=>PAD.l+(Math.log10(k)-Math.log10(M.kmin))/(Math.log10(M.kmax)-Math.log10(M.kmin))*(W-PAD.l-PAD.r);
 const ys=s=>H-PAD.b-s/M.smax*(H-PAD.t-PAD.b);
 function inv(px,py){const a=Math.log10(M.kmin),b=Math.log10(M.kmax);
@@ -52,17 +59,20 @@ function bounds(s){const r=M.region,a=r.sa,n=a.length;if(!(s>=a[0]&&s<=a[n-1]))r
  let i=1;while(i<n-1&&a[i]<s)i++;const t=(s-a[i-1])/(a[i]-a[i-1]);
  return [r.log10k_lo[i-1]+t*(r.log10k_lo[i]-r.log10k_lo[i-1]),r.log10k_hi[i-1]+t*(r.log10k_hi[i]-r.log10k_hi[i-1])];}
 function feasible(k,s){const b=bounds(s);if(!b)return false;const lk=Math.log10(k);return lk>=b[0]&&lk<=b[1];}
+// canvas text with subscripts (1) and superscripts (-1): parts = [[text, 0|1|-1], ...]
+function rich(g,parts,x,y){for(const [t,v] of parts){g.font=(v?'9px':'12px')+' sans-serif';
+ g.fillText(t,x,y+(v===1?3:v===-1?-5:0));x+=g.measureText(t).width;}g.font='11px sans-serif';}
 function draw(){
  const g=document.getElementById('plot').getContext('2d');g.clearRect(0,0,W,H);g.font='11px sans-serif';
  for(let px=PAD.l;px<W-PAD.r;px+=5)for(let py=PAD.t;py<H-PAD.b;py+=5){
   const c=inv(px+2,py+2);if(feasible(c[0],c[1])){g.fillStyle='#e6e6e6';g.fillRect(px,py,5,5);}}
  g.strokeStyle='#000';g.beginPath();g.moveTo(PAD.l,PAD.t);g.lineTo(PAD.l,H-PAD.b);g.lineTo(W-PAD.r,H-PAD.b);g.stroke();
  g.fillStyle='#000';
- for(const d of [-4,-3,-2,-1]){const k=Math.pow(10,d);if(k<M.kmin||k>M.kmax)continue;const x=xs(k);
-  g.fillText('1e'+d,x-9,H-PAD.b+15);}
- for(let i=0;i<=4;i++){const s=M.smax*i/4;g.fillText(s.toFixed(1),PAD.l-30,ys(s)+3);}
- g.fillText('K / Lc^2',(W-PAD.l)/2+PAD.l-20,H-6);
- g.save();g.translate(14,(H-PAD.b)/2+28);g.rotate(-Math.PI/2);g.fillText('Sa * Lc',0,0);g.restore();
+ for(const d of [-4,-3,-2,-1]){const k=Math.pow(10,d);if(k<M.kmin||k>M.kmax)continue;
+  rich(g,[['10',0],['−'+(-d),-1]],xs(k)-9,H-PAD.b+17);}
+ for(let s=0;s<=M.smax;s+=2)rich(g,[[String(s),0]],PAD.l-16,ys(s)+4);
+ rich(g,[['K/L',0],['c',1],['2',-1]],(W-PAD.l)/2+PAD.l-14,H-6);
+ g.save();g.translate(18,(H-PAD.b)/2+20);g.rotate(-Math.PI/2);rich(g,[['S',0],['a',1],['L',0],['c',1]],0,0);g.restore();
  g.fillStyle='#888';for(const p of M.points){if(p[0]<M.kmin)continue;g.beginPath();g.arc(xs(p[0]),ys(p[1]),1.6,0,6.3);g.fill();}
  g.strokeStyle='#000';g.lineWidth=1.4;g.beginPath();
  M.front.forEach((p,i)=>{const x=xs(p[0]),y=ys(p[1]);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();
@@ -70,27 +80,27 @@ function draw(){
  if(M.pick){g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(xs(M.pick[0]),ys(M.pick[1]),6,0,6.3);g.stroke();}
 }
 function show(d){
- let h='<h1 style="font-size:16px">Returned unit cell</h1>';
- h+='<p>view: <button id="b1" onclick="setView(\'cell\')">unit cell</button> '+
-    '<button id="b3" onclick="setView(\'tile\')">3&times;3&times;3</button></p><div id="view"></div>';
- h+='<p><a href="'+d.stl+'" download>download STL</a></p><table>';
- h+='<tr><td>requested</td><td>K/Lc^2 = '+M.pick[0].toPrecision(3)+' , Sa*Lc = '+M.pick[1].toFixed(2)+'</td></tr>';
- h+='<tr><td>nearest cell, predicted K/Lc^2</td><td>'+(+d.K_pred).toPrecision(3)+' (Gaussian-process prediction)</td></tr>';
+ let h='<h2>Nearest unit cell, shown as a 3&times;3&times;3 block</h2><div id="view"></div>';
+ h+='<p class="note">Drag to rotate, scroll to zoom.</p>';
+ h+='<p><a href="'+d.stl+'" download>Download unit cell (STL)</a></p><table>';
+ h+='<tr><td>Target</td><td>'+KL+' = '+M.pick[0].toPrecision(3)+', '+SL+' = '+M.pick[1].toFixed(2)+'</td></tr>';
+ h+='<tr><td>Predicted '+KL+'</td><td>'+(+d.K_pred).toPrecision(3)+' (Gaussian-process model)</td></tr>';
  if(d.sd_lnK!=null){const lo=d.K_pred*Math.exp(-1.96*d.sd_lnK),hi=d.K_pred*Math.exp(1.96*d.sd_lnK);
-  h+='<tr><td>95% interval on predicted K/Lc^2</td><td>'+lo.toPrecision(3)+' to '+hi.toPrecision(3)+'</td></tr>';}
- h+='<tr><td>Sa*Lc, measured on the cell</td><td>'+(+d.Sa).toFixed(2)+'</td></tr>';
- if(d.porosity!=null)h+='<tr><td>porosity, measured on the cell</td><td>'+(+d.porosity).toFixed(3)+'</td></tr>';
- if(d.in_domain!=null)h+='<tr><td>validated domain</td><td>'+(d.in_domain?'inside':
-  '<b>outside</b>: the model is inaccurate and overconfident below K/Lc^2 = 1e-3')+'</td></tr>';
- if(d.dominant)h+='<tr><td>dominant baselines</td><td>'+d.dominant.map(x=>x[0]+' ('+(+x[1]).toFixed(2)+')').join(', ')+'</td></tr>';
- if(d.level_set!=null)h+='<tr><td>level-set offset</td><td>'+(+d.level_set).toFixed(4)+'</td></tr>';
+  h+='<tr><td>95% interval</td><td>'+lo.toPrecision(3)+' to '+hi.toPrecision(3)+'</td></tr>';}
+ h+='<tr><td>Measured '+SL+'</td><td>'+(+d.Sa).toFixed(2)+'</td></tr>';
+ if(d.porosity!=null)h+='<tr><td>Measured porosity</td><td>'+(+d.porosity).toFixed(3)+'</td></tr>';
+ if(d.in_domain!=null)h+='<tr><td>Validated domain</td><td>'+(d.in_domain?'Inside':
+  '<b>Outside</b> (the model is inaccurate and overconfident below '+KL+' = 10<sup>&minus;3</sup>)')+'</td></tr>';
+ const w=(d.dominant||[]).filter(x=>Math.abs(+x[1])>=0.005);
+ if(w.length)h+='<tr><td>Main blend weights</td><td>'+w.map(x=>(NAME[x[0]]||x[0])+' ('+num(+x[1],2)+')').join(', ')+'</td></tr>';
+ if(d.level_set!=null)h+='<tr><td>Level-set offset</td><td>'+num(+d.level_set,4)+'</td></tr>';
  h+='</table>';
- document.getElementById('panel').innerHTML=h;CUR=d;setView(VIEW);
+ document.getElementById('panel').innerHTML=h;CUR=d;view3(d);
 }
-// 3x3x3 view: the unit-cell STL is copied 27 times here and drawn with three.js (rotate by dragging,
-// zoom with the wheel), from the viewpoint and in the colour of the PNG renders. Only the last tiling
-// is kept, about 40 MB with its normals.
-let VIEW='cell',CUR=null,V3=null,TILE={url:null,p:null};
+// 3x3x3 view: the unit-cell STL is copied 27 times here and drawn with three.js, from the viewpoint
+// and in the colour of the PNG renders. Only the last tiling is kept, about 40 MB with its normals.
+// Without WebGL or the library, the panel shows the unit-cell PNG instead.
+let CUR=null,V3=null,TILE={url:null,p:null};
 function tiled(url){
  if(TILE.url===url)return Promise.resolve(TILE.p);
  return fetch(url).then(r=>r.arrayBuffer()).then(buf=>{
@@ -113,33 +123,34 @@ function viewer(){
  s.add(mesh);const draw3=()=>r.render(s,cam);new THREE.OrbitControls(cam,c).addEventListener('change',draw3);
  return V3={c,mesh,draw3};
 }
-function setView(v){
- VIEW=v;const box=document.getElementById('view'),d=CUR;if(!box||!d)return;
- document.getElementById('b1').disabled=v==='cell';document.getElementById('b3').disabled=v==='tile';
- const img='<img src="'+d.png+'" alt="unit cell isometric view">';
- if(v==='cell'){box.innerHTML=img;return;}
- if(typeof THREE==='undefined'||!THREE.OrbitControls){box.innerHTML='<p class="note">The 3D library did not load; showing the unit cell.</p>'+img;return;}
+function view3(d){
+ const box=document.getElementById('view');if(!box)return;
+ const img='<img src="'+d.png+'" alt="unit cell, isometric view">';
+ let V=null;
+ try{if(typeof THREE!=='undefined'&&THREE.OrbitControls)V=viewer();}catch(e){}
+ if(!V){box.innerHTML='<p class="note">Could not load the 3D viewer. Showing the unit cell.</p>'+img;return;}
  box.innerHTML='<p class="note">Building the 3&times;3&times;3 view&hellip;</p>';
- tiled(d.stl).then(p=>{if(CUR!==d||VIEW!=='tile')return;
-  const V=viewer(),g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));
+ tiled(d.stl).then(p=>{if(CUR!==d)return;
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));
   g.computeVertexNormals();V.mesh.geometry.dispose();V.mesh.geometry=g;box.innerHTML='';box.appendChild(V.c);V.draw3();})
   .catch(e=>{box.innerHTML='<p class="note">Could not build the 3&times;3&times;3 view: '+e+'</p>'+img;});
 }
-document.getElementById('plot').addEventListener('click',e=>{
- const b=e.target.getBoundingClientRect(),c=inv(e.clientX-b.left,e.clientY-b.top);M.pick=c;draw();
- if(!feasible(c[0],c[1])){document.getElementById('panel').innerHTML='<p class="note">Target outside the populated region. Click inside the shaded area.</p>';return;}
- if(!DES.length){document.getElementById('panel').innerHTML='<p class="note">No precomputed designs available yet.</p>';return;}
- // nearest precomputed design in normalized (log K, Sa) space
+function select(c){
+ M.pick=c;draw();
+ if(!feasible(c[0],c[1])){document.getElementById('panel').innerHTML='<p class="note">This target is outside the populated region. Click inside the shaded region.</p>';return;}
+ if(!DES.length){document.getElementById('panel').innerHTML='<p class="note">No precomputed unit cells are available yet.</p>';return;}
+ // nearest precomputed cell in normalized (log K, Sa) space
  let best=null,bd=1e9;
  for(const d of DES){const dk=(Math.log10(d.K_pred)-Math.log10(c[0]))/(Math.log10(M.kmax)-Math.log10(M.kmin));
   const ds=(d.Sa-c[1])/M.smax;const dist=dk*dk+ds*ds;if(dist<bd){bd=dist;best=d;}}
  show(best);
-});
+}
+document.getElementById('plot').addEventListener('click',e=>{
+ const b=e.target.getBoundingClientRect();select(inv(e.clientX-b.left,e.clientY-b.top));});
 Promise.all([fetch('map.json').then(r=>r.json()),
              fetch('designs/manifest.json').then(r=>r.json()).catch(()=>[])])
  .then(([m,d])=>{M=m;M.kmin=Math.max(1e-5,m.kmin);M.kmax=m.kmax;M.smax=m.smax*1.05;
-  DES=Array.isArray(d)?d:(d.designs||[]);
-  document.getElementById('panel').innerHTML='<p class="note">Click a target inside the shaded region ('+DES.length+' precomputed cells).</p>';draw();})
- .catch(e=>{document.getElementById('panel').innerHTML='<p class="note">Could not load map: '+e+'</p>';});
+  DES=Array.isArray(d)?d:(d.designs||[]);select(START);})
+ .catch(e=>{document.getElementById('panel').innerHTML='<p class="note">Could not load the map: '+e+'</p>';});
 </script>
 </body></html>
