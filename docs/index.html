@@ -13,6 +13,8 @@
  img{width:100%;max-width:400px;border:1px solid #000;display:block;margin:6px 0}
  a{color:#00e}
  .note{font-size:13px;color:#333}
+ #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
+ button{font-size:13px}
 </style></head>
 <body>
 <h1>Inverse design of structured porous unit cells</h1>
@@ -26,13 +28,17 @@ The nearest precomputed unit cell is shown with its geometry file.</p>
 </div>
 <p class="note">The cells were precomputed with the paper's inverse model on a grid of targets over
 the shaded band. For each target, candidate cells are built, those that fail the geometric
-admissibility screen are discarded, porosity and surface area are measured on the survivors, a
+admissibility screen are discarded, porosity and surface area are measured on the remaining ones, a
 Gaussian-process model predicts their permeability from those measurements and the blend weights,
 and the candidate closest to the target is returned. The permeability shown is that prediction,
 with its 95% interval; no flow simulation was run for these cells. Porosity and surface area are
 measured on the built cell. The page runs entirely in the browser with no server. Meshes on this
 page are decimated for the web and repaired to closed solids; the blend weights and level-set offset in each entry regenerate the
-cell at full resolution with the morphing pipeline described in the paper.</p>
+cell at full resolution with the morphing pipeline described in the paper. The 3&times;3&times;3 view
+copies the unit cell 27 times in the browser for display only; the copies are not joined into one
+solid, and the STL download is the unit cell.</p>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 let M=null, DES=[];
 const W=560,H=470,PAD={l:64,r:12,t:12,b:44};
@@ -65,7 +71,8 @@ function draw(){
 }
 function show(d){
  let h='<h1 style="font-size:16px">Returned unit cell</h1>';
- h+='<img src="'+d.png+'" alt="unit cell isometric view">';
+ h+='<p>view: <button id="b1" onclick="setView(\'cell\')">unit cell</button> '+
+    '<button id="b3" onclick="setView(\'tile\')">3&times;3&times;3</button></p><div id="view"></div>';
  h+='<p><a href="'+d.stl+'" download>download STL</a></p><table>';
  h+='<tr><td>requested</td><td>K/Lc^2 = '+M.pick[0].toPrecision(3)+' , Sa*Lc = '+M.pick[1].toFixed(2)+'</td></tr>';
  h+='<tr><td>nearest cell, predicted K/Lc^2</td><td>'+(+d.K_pred).toPrecision(3)+' (Gaussian-process prediction)</td></tr>';
@@ -78,7 +85,45 @@ function show(d){
  if(d.dominant)h+='<tr><td>dominant baselines</td><td>'+d.dominant.map(x=>x[0]+' ('+(+x[1]).toFixed(2)+')').join(', ')+'</td></tr>';
  if(d.level_set!=null)h+='<tr><td>level-set offset</td><td>'+(+d.level_set).toFixed(4)+'</td></tr>';
  h+='</table>';
- document.getElementById('panel').innerHTML=h;
+ document.getElementById('panel').innerHTML=h;CUR=d;setView(VIEW);
+}
+// 3x3x3 view: the unit-cell STL is copied 27 times here and drawn with three.js (rotate by dragging,
+// zoom with the wheel), from the viewpoint and in the colour of the PNG renders. Only the last tiling
+// is kept, about 40 MB with its normals.
+let VIEW='cell',CUR=null,V3=null,TILE={url:null,p:null};
+function tiled(url){
+ if(TILE.url===url)return Promise.resolve(TILE.p);
+ return fetch(url).then(r=>r.arrayBuffer()).then(buf=>{
+  const dv=new DataView(buf),n=dv.getUint32(80,true),p=new Float32Array(n*9*27);let o=0;
+  for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(let k=-1;k<=1;k++)
+   for(let t=0;t<n;t++)for(let v=0;v<3;v++){const b=84+50*t+12+12*v;
+    p[o++]=dv.getFloat32(b,true)+i;p[o++]=dv.getFloat32(b+4,true)+j;p[o++]=dv.getFloat32(b+8,true)+k;}
+  TILE={url,p};return p;});
+}
+function viewer(){
+ if(V3)return V3;
+ const c=document.createElement('canvas');c.id='v3d';
+ const r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});
+ r.setPixelRatio(window.devicePixelRatio||1);r.setSize(400,400,false);r.setClearColor(0xffffff);
+ const s=new THREE.Scene(),cam=new THREE.OrthographicCamera(-2.75,2.75,2.75,-2.75,0.1,100);
+ cam.up.set(0,0,1);cam.position.set(0.568,-0.676,0.469).multiplyScalar(20);cam.lookAt(0,0,0);
+ const l=new THREE.DirectionalLight(0xffffff,0.75);l.position.set(0.3,0.6,1);cam.add(l);s.add(cam);
+ s.add(new THREE.HemisphereLight(0xffffff,0x404858,0.55));
+ const mesh=new THREE.Mesh(new THREE.BufferGeometry(),new THREE.MeshLambertMaterial({color:0x7aa3d0,side:THREE.DoubleSide}));
+ s.add(mesh);const draw3=()=>r.render(s,cam);new THREE.OrbitControls(cam,c).addEventListener('change',draw3);
+ return V3={c,mesh,draw3};
+}
+function setView(v){
+ VIEW=v;const box=document.getElementById('view'),d=CUR;if(!box||!d)return;
+ document.getElementById('b1').disabled=v==='cell';document.getElementById('b3').disabled=v==='tile';
+ const img='<img src="'+d.png+'" alt="unit cell isometric view">';
+ if(v==='cell'){box.innerHTML=img;return;}
+ if(typeof THREE==='undefined'||!THREE.OrbitControls){box.innerHTML='<p class="note">The 3D library did not load; showing the unit cell.</p>'+img;return;}
+ box.innerHTML='<p class="note">Building the 3&times;3&times;3 view&hellip;</p>';
+ tiled(d.stl).then(p=>{if(CUR!==d||VIEW!=='tile')return;
+  const V=viewer(),g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));
+  g.computeVertexNormals();V.mesh.geometry.dispose();V.mesh.geometry=g;box.innerHTML='';box.appendChild(V.c);V.draw3();})
+  .catch(e=>{box.innerHTML='<p class="note">Could not build the 3&times;3&times;3 view: '+e+'</p>'+img;});
 }
 document.getElementById('plot').addEventListener('click',e=>{
  const b=e.target.getBoundingClientRect(),c=inv(e.clientX-b.left,e.clientY-b.top);M.pick=c;draw();
