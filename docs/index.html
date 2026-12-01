@@ -8,8 +8,10 @@
  h2{font-size:16px;margin:0 0 4px}
  p{margin:4px 0}
  #wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
- canvas{border:1px solid #000;cursor:crosshair}
- #panel{min-width:320px;max-width:440px}
+ canvas{border:1px solid #000;cursor:crosshair;max-width:100%;touch-action:manipulation}
+ #plot{height:auto}
+ #panel{flex:1 1 300px;min-width:0;max-width:440px}
+ table{max-width:100%}
  table{border-collapse:collapse;font-size:14px} td,th{padding:2px 8px;border-bottom:1px solid #ccc} th{font-weight:normal;text-align:left}
  img{width:100%;max-width:400px;border:1px solid #000;display:block;margin:6px 0}
  #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
@@ -64,7 +66,13 @@ structured porous media</i>, submitted to the Journal of Computational Design an
 <script>
 let M=null, DES=[];
 const START=[Math.pow(10,-2.3),4.5];             // grid point selected when the page opens
-const W=560,H=470,PAD={l:64,r:12,t:12,b:44};
+let W=560,H=470;const PAD={l:64,r:12,t:12,b:44};
+// the map keeps its 560 x 470 layout on wide screens and shrinks to the page width on phones; it is
+// redrawn at the screen's pixel density, so the labels stay at their font size
+function fit(){const c=document.getElementById('plot'),d=window.devicePixelRatio||1;
+ W=Math.min(560,(document.getElementById('wrap').clientWidth||562)-2);H=Math.round(W*470/560);
+ c.style.width=W+'px';c.width=Math.round(W*d);c.height=Math.round(H*d);
+ c.getContext('2d').setTransform(d,0,0,d,0,0);}
 const KL='K/L<sub>c</sub><sup>2</sup>', SL='S<sub>a</sub>L<sub>c</sub>';
 const NAME={cubic:'cubic',cross:'cross',cubic_cross:'cubic-cross',octet_truss:'octet truss',
  spherical_bcc:'spherical BCC',spherical_fcc:'spherical FCC',archimedean_cuboctahedron:'Archimedean cuboctahedron',
@@ -98,7 +106,7 @@ function draw(){
  g.strokeStyle='#000';g.lineWidth=1.4;g.beginPath();
  M.front.forEach((p,i)=>{const x=xs(p[0]),y=ys(p[1]);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();
  g.strokeStyle='#000';g.lineWidth=1;g.fillStyle='#fff';
- for(const d of DES){g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),3,0,6.3);g.fill();g.stroke();}
+ const rn=Math.max(2,3*W/560);for(const d of DES){g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),rn,0,6.3);g.fill();g.stroke();}
  if(CUR){const x0=xs(CUR.req_K),y0=ys(CUR.req_Sa),x1=xs(CUR.K_sim),y1=ys(CUR.Sa);
   g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(x0,y0,6,0,6.3);g.stroke();
   g.lineWidth=1;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();
@@ -106,7 +114,7 @@ function draw(){
 }
 function show(d){
  let h='<h2>Returned unit cell, shown as a 3&times;3&times;3 block</h2><div id="view"></div>';
- h+='<p class="note">Drag to rotate, scroll to zoom.</p>';
+ h+='<p class="note">Drag to rotate, scroll or pinch to zoom.</p>';
  h+='<p><a href="'+d.stl+'" download>Download unit cell (STL)</a></p><table>';
  const pct=(a,b)=>(a>=b?'+':'−')+(100*Math.abs(a/b-1)).toFixed(1)+'% from the target';
  h+='<tr><td>Target</td><td>'+KL+' = '+(+d.req_K).toPrecision(3)+', '+SL+' = '+(+d.req_Sa).toFixed(2)+'</td></tr>';
@@ -174,7 +182,8 @@ cv.addEventListener('mousemove',e=>{if(M&&DES.length)cv.style.cursor=node(at(e),
 Promise.all([fetch('map.json').then(r=>r.json()),
              fetch('designs/manifest.json').then(r=>r.json()).catch(()=>[])])
  .then(([m,d])=>{M=m;M.kmin=Math.max(1e-5,m.kmin);M.kmax=m.kmax;M.smax=m.smax*1.05;
-  DES=Array.isArray(d)?d:(d.designs||[]);draw();select(START,true);})
+  DES=Array.isArray(d)?d:(d.designs||[]);fit();draw();select(START,true);
+  window.addEventListener('resize',()=>{fit();draw();});})
  .catch(e=>{document.getElementById('panel').innerHTML='<p class="note">Could not load the map: '+e+'</p>';});
 </script>
 </body></html>
