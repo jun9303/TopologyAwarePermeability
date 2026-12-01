@@ -18,7 +18,7 @@ docs/            the static inverse-design demo served by GitHub Pages
 The shaded region of the permeability–surface-area map is the part of the map that the paper's database
 populates. The clickable targets are the points of a grid over that region, spaced 0.1 decade in K and
 0.25 in S<sub>a</sub>L<sub>c</sub>. Click one and the page shows the unit cell that the inverse design
-returned for it: the cell as a 3×3×3 block that can be rotated, the predicted permeability and the
+returned for it: the cell as a 3×3×3 block that can be rotated, the simulated permeability and the
 surface area measured on the built geometry, each with its deviation from the target, the measured
 porosity, whether the target is inside the validated domain, and the unit-cell mesh to download. The
 browser builds the block from 27 copies of the cell placed side by side. It is for display, and the
@@ -29,9 +29,17 @@ running the paper's inverse-design search once for each grid point, with that po
 each target, the search proposes candidate cells and builds each of them. It removes the ones that fail
 the geometric admissibility screen and measures porosity and surface area on the rest. The permeability
 of each candidate is predicted by the Gaussian-process model and corrected with the simulated
-permeability of nearby database cells. The best candidates are refined by adjusting the level-set offset
-and the blend, and the cell closest to the target is returned. The permeability shown is the corrected
-prediction. The demo cells were not run through a flow simulation.
+permeability of nearby database cells (the grey dots on the map). The best candidates are refined by
+adjusting the level-set offset and the blend, and the cell closest to the target is returned. Each
+returned cell was then solved with the OpenFOAM case described below, and the permeability shown is the
+simulated value. Cells 026 and 101 were meshed with face merging disabled in snappyHexMesh, as were two
+cells in the paper. Cells 047 and 088 contain a closed pocket of pore space that crosses the cell faces
+(14.9% of the cell volume in 088). For these two, snappyHexMesh was given one seed point
+(`DBM_LOCATION_COMPONENTS_MAX=1`), which meshes only the connected pore space. No flow passes through the pocket.
+Over the 109 grid points, the simulated permeability differs from the target by a median of 1.0%, and 95
+are within 5%. Three of the four misses above 10% are at the low surface-area edge
+(S<sub>a</sub>L<sub>c</sub> = 1.0 to 1.25). The fourth is cell 088. Its porosity, as given to the model,
+includes the closed pocket.
 
 The paper checks the same procedure on 45 requests along the attained frontier, with a flow simulation
 of each returned cell. For the 43 inside the validated domain, the simulated permeability matched the

@@ -34,9 +34,11 @@ grid point, with that point as the target. For each target, candidate cells are 
 fail the geometric admissibility screen are discarded. Porosity and surface area are measured on the
 remaining cells. A Gaussian-process model predicts their permeability from those measurements and the
 blend weights, and the prediction is corrected with the simulated permeability of nearby database
-cells. The best candidates are then refined by adjusting the level-set offset and the blend, and the
-cell closest to the target is kept. The permeability shown is this corrected prediction. No flow
-simulation was run for these cells.</p>
+cells (grey dots). The best candidates are then refined by adjusting the level-set offset and the blend,
+and the cell closest to the target is kept. Each returned cell was then solved with the paper's OpenFOAM
+case, the same one used for the database, and the permeability shown is the simulated value. Two cells
+were meshed with face merging disabled in snappyHexMesh, and in two others a closed pocket of the pore
+space, with no flow through it, was left out of the mesh.</p>
 <p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
 27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
 download is a single unit cell. The meshes are decimated for the web and repaired to closed solids. The
@@ -82,7 +84,7 @@ function draw(){
  M.front.forEach((p,i)=>{const x=xs(p[0]),y=ys(p[1]);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();
  g.strokeStyle='#000';g.lineWidth=1;g.fillStyle='#fff';
  for(const d of DES){g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),3,0,6.3);g.fill();g.stroke();}
- if(CUR){const x0=xs(CUR.req_K),y0=ys(CUR.req_Sa),x1=xs(CUR.K_pred),y1=ys(CUR.Sa);
+ if(CUR){const x0=xs(CUR.req_K),y0=ys(CUR.req_Sa),x1=xs(CUR.K_sim),y1=ys(CUR.Sa);
   g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(x0,y0,6,0,6.3);g.stroke();
   g.lineWidth=1;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();
   g.fillStyle='#c00';g.beginPath();g.arc(x1,y1,3.5,0,6.3);g.fill();}
@@ -93,7 +95,7 @@ function show(d){
  h+='<p><a href="'+d.stl+'" download>Download unit cell (STL)</a></p><table>';
  const pct=(a,b)=>(a>=b?'+':'−')+(100*Math.abs(a/b-1)).toFixed(1)+'% from the target';
  h+='<tr><td>Target</td><td>'+KL+' = '+(+d.req_K).toPrecision(3)+', '+SL+' = '+(+d.req_Sa).toFixed(2)+'</td></tr>';
- h+='<tr><td>Predicted '+KL+'</td><td>'+(+d.K_pred).toPrecision(3)+' ('+pct(d.K_pred,d.req_K)+')</td></tr>';
+ h+='<tr><td>Simulated '+KL+'</td><td>'+(+d.K_sim).toPrecision(3)+' ('+pct(d.K_sim,d.req_K)+')</td></tr>';
  h+='<tr><td>Measured '+SL+'</td><td>'+(+d.Sa).toFixed(2)+' ('+pct(d.Sa,d.req_Sa)+')</td></tr>';
  if(d.porosity!=null)h+='<tr><td>Measured porosity</td><td>'+(+d.porosity).toFixed(3)+'</td></tr>';
  if(d.in_domain!=null)h+='<tr><td>Validated domain</td><td>'+(d.in_domain?'Inside':
