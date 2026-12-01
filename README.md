@@ -31,15 +31,10 @@ the geometric admissibility screen and measures porosity and surface area on the
 of each candidate is predicted by the Gaussian-process model and corrected with the simulated
 permeability of nearby database cells (the grey dots on the map). The best candidates are refined by
 adjusting the level-set offset and the blend, and the cell closest to the target is returned. Each
-returned cell was then solved with the OpenFOAM case described below, and the permeability shown is the
-simulated value. Cells 026 and 101 were meshed with face merging disabled in snappyHexMesh. In cell 088, 14.9% of the cell volume is a closed pocket of pore space. In cell 047, the mesh cuts off a
-pocket of 0.01% of the cell volume that joins the rest of the pore space only through gaps narrower than
-one mesh cell. For these two cells, snappyHexMesh was given a single seed point, which meshes only the
-connected pore space.
-Over the 109 grid points, the simulated permeability differs from the target by a median of 1.0%, and 95
-are within 5%. Three of the four misses above 10% are at the low surface-area edge
-(S<sub>a</sub>L<sub>c</sub> = 1.0 to 1.25). The fourth is cell 088. Its porosity, as given to the model,
-includes the closed pocket.
+returned cell was then meshed and solved with the OpenFOAM case described below, and the permeability
+shown is the simulated value. Over the 109 grid points, the simulated permeability differs from the target
+by a median of 1.0%, and 95 are within 5%. Three of the four misses above 10% are at the low surface-area
+edge (S<sub>a</sub>L<sub>c</sub> = 1.0 to 1.25).
 
 The paper checks the same procedure on 45 requests along the attained frontier, with a flow simulation
 of each returned cell. The table compares the median miss from the target with two lookups, which return

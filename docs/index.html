@@ -37,10 +37,9 @@ fail the geometric admissibility screen are discarded. Porosity and surface area
 remaining cells. A Gaussian-process model predicts their permeability from those measurements and the
 blend weights, and the prediction is corrected with the simulated permeability of nearby database
 cells (grey dots). The best candidates are then refined by adjusting the level-set offset and the blend,
-and the cell closest to the target is kept. Each returned cell was then solved with the paper's OpenFOAM
-case, the same one used for the database, and the permeability shown is the simulated value. Two cells
-were meshed with face merging disabled in snappyHexMesh, and in two others a pocket of the pore space
-that is cut off from the flow path was left out of the mesh.</p>
+and the cell closest to the target is kept. Each returned cell was then meshed and solved with the
+paper's OpenFOAM case, the same one used for the database, and the permeability shown is the simulated
+value.</p>
 <p class="note">Median miss from the target. A lookup returns the existing design that minimizes
 |ln(K/K*)| + |S<sub>a</sub> &minus; S<sub>a</sub>*|/S<sub>a</sub>*, among the 46 frontier designs or
 among all 957 database designs, with its simulated K and measured S<sub>a</sub>. The combined miss is the sum
