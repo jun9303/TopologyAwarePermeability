@@ -20,11 +20,12 @@
 </style></head>
 <body>
 <h1>Inverse design of structured porous unit cells</h1>
-<p>Click one of the grid points (open circles) inside the shaded region of the
-permeability&ndash;surface-area map. The shaded region is the part of the map covered by the paper's
-database: below the attained frontier, above the lower validity limit K/L<sub>c</sub><sup>2</sup> =
-10<sup>&minus;3</sup>, and outside the empty corner of low permeability and low surface area. The grid
-points are spaced 0.1 decade in K and 0.25 in S<sub>a</sub>L<sub>c</sub>. The page then shows the unit
+<p>Click one of the grid points (open circles) on the permeability&ndash;surface-area map. The shaded
+region is the part of the map covered by the paper's database: below the attained frontier, above the
+lower validity limit K/L<sub>c</sub><sup>2</sup> = 10<sup>&minus;3</sup>, and outside the empty corner of
+low permeability and low surface area. The 109 black points lie inside it, and the 91 grey points
+outside it test the inverse design beyond the sampled region. The grid points are spaced 0.1 decade in K and 0.25
+in S<sub>a</sub>L<sub>c</sub>. The page then shows the unit
 cell that the inverse design returned for that target, as a 3&times;3&times;3 block, with its properties
 and a download of the unit-cell mesh. The filled dot marks where the returned cell lies on the map.</p>
 <div id="wrap">
@@ -40,21 +41,30 @@ cells (grey dots). The best candidates are then refined by adjusting the level-s
 and the cell closest to the target is kept. Each returned cell was then meshed and solved with the
 paper's OpenFOAM case, the same one used for the database, and the permeability shown is the simulated
 value.</p>
-<p class="note">Median miss from the target. A lookup returns the existing design that minimizes
-|ln(K/K*)| + |S<sub>a</sub> &minus; S<sub>a</sub>*|/S<sub>a</sub>*, among the 46 frontier designs or
-among all 957 database designs, with its simulated K and measured S<sub>a</sub>. The combined miss is the sum
-of the misses in K and S<sub>a</sub>.</p>
+<p class="note">Median miss from the target over the 200 grid points. The inverse-design cell is scored on its
+new flow simulation. Database lookup returns the existing design that minimizes |ln(K/K*)| +
+|S<sub>a</sub> &minus; S<sub>a</sub>*|/S<sub>a</sub>*. Correlation-based selection solves the paper's fitted
+relation ln K = a + b ln &epsilon; + c ln S<sub>a</sub> for the porosity &epsilon;* that gives K* at
+S<sub>a</sub>* and returns the existing design that minimizes |ln(&epsilon;/&epsilon;*)| +
+|ln(S<sub>a</sub>/S<sub>a</sub>*)|. Both selections report the simulated K and measured S<sub>a</sub> of that
+design. The combined miss is the sum of the misses in K and S<sub>a</sub>, and the last row of each group
+counts the targets within 5% in both.</p>
 <table class="note">
-<tr><th></th><th></th><th>Inverse design</th><th>Frontier lookup</th><th>Database lookup</th></tr>
-<tr><td rowspan="3">Paper: 43 requests between frontier designs</td><td>K</td><td>2.4%</td><td>3.7%</td><td>1.9%</td></tr>
-<tr><td>S<sub>a</sub></td><td>1.0%</td><td>2.0%</td><td>2.0%</td></tr>
-<tr><td>combined</td><td>4.0%</td><td>6.8%</td><td>4.8%</td></tr>
-<tr><td rowspan="3">This page: 109 grid targets</td><td>K</td><td>1.0%</td><td>n/a</td><td>1.3%</td></tr>
-<tr><td>S<sub>a</sub></td><td>0.9%</td><td>n/a</td><td>1.7%</td></tr>
-<tr><td>combined</td><td>2.3%</td><td>n/a</td><td>3.3%</td></tr>
+<tr><th></th><th></th><th>Inverse design</th><th>Correlation-based selection</th><th>Database lookup</th></tr>
+<tr><td rowspan="4">Inside the region (109)</td><td>K</td><td>1.0%</td><td>15.7%</td><td>1.3%</td></tr>
+<tr><td>S<sub>a</sub></td><td>0.9%</td><td>0.7%</td><td>1.7%</td></tr>
+<tr><td>combined</td><td>2.3%</td><td>16.4%</td><td>3.3%</td></tr>
+<tr><td>within 5% in both</td><td>91</td><td>25</td><td>95</td></tr>
+<tr><td rowspan="4">Outside the region (91)</td><td>K</td><td>1.4%</td><td>25.3%</td><td>1.5%</td></tr>
+<tr><td>S<sub>a</sub></td><td>1.0%</td><td>1.0%</td><td>2.6%</td></tr>
+<tr><td>combined</td><td>3.6%</td><td>27.5%</td><td>5.1%</td></tr>
+<tr><td>within 5% in both</td><td>68</td><td>8</td><td>56</td></tr>
+<tr><td rowspan="4">All (200)</td><td>K</td><td>1.2%</td><td>20.1%</td><td>1.3%</td></tr>
+<tr><td>S<sub>a</sub></td><td>0.9%</td><td>0.8%</td><td>2.0%</td></tr>
+<tr><td>combined</td><td>2.7%</td><td>21.9%</td><td>3.9%</td></tr>
+<tr><td>within 5% in both</td><td>159</td><td>33</td><td>151</td></tr>
 </table>
-<p class="note">The frontier lookup is not given for the grid targets, which lie inside the region and
-away from the frontier. The accuracy and precision of the inverse design are expected to improve as more
+<p class="note">The accuracy and precision of the inverse design are expected to improve as more
 designs are sampled and added to the database.</p>
 <p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
 27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
@@ -108,7 +118,7 @@ function draw(){
  g.strokeStyle='#000';g.lineWidth=1.4;g.beginPath();
  M.front.forEach((p,i)=>{const x=xs(p[0]),y=ys(p[1]);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();
  g.strokeStyle='#000';g.lineWidth=1;g.fillStyle='#fff';
- const rn=Math.max(2,3*W/560);for(const d of DES){g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),rn,0,6.3);g.fill();g.stroke();}
+ const rn=Math.max(2,3*W/560);for(const d of DES){g.strokeStyle=d.region==='outside'?'#999':'#000';g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),rn,0,6.3);g.fill();g.stroke();}
  if(CUR){const x0=xs(CUR.req_K),y0=ys(CUR.req_Sa),x1=xs(CUR.K_sim),y1=ys(CUR.Sa);
   g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(x0,y0,6,0,6.3);g.stroke();
   g.lineWidth=1;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();
@@ -119,7 +129,7 @@ function show(d){
  h+='<p class="note">Drag to rotate, scroll or pinch to zoom.</p>';
  h+='<p><a href="'+d.stl+'" download>Download unit cell (STL)</a></p><table>';
  const pct=(a,b)=>(a>=b?'+':'−')+(100*Math.abs(a/b-1)).toFixed(1)+'% from the target';
- h+='<tr><td>Target</td><td>'+KL+' = '+(+d.req_K).toPrecision(3)+', '+SL+' = '+(+d.req_Sa).toFixed(2)+'</td></tr>';
+ h+='<tr><td>Target</td><td>'+KL+' = '+(+d.req_K).toPrecision(3)+', '+SL+' = '+(+d.req_Sa).toFixed(2)+(d.region==='outside'?' (outside the shaded region)':'')+'</td></tr>';
  h+='<tr><td>Simulated '+KL+'</td><td>'+(+d.K_sim).toPrecision(3)+' ('+pct(d.K_sim,d.req_K)+')</td></tr>';
  h+='<tr><td>Measured '+SL+'</td><td>'+(+d.Sa).toFixed(2)+' ('+pct(d.Sa,d.req_Sa)+')</td></tr>';
  if(d.porosity!=null)h+='<tr><td>Measured porosity</td><td>'+(+d.porosity).toFixed(3)+'</td></tr>';

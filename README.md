@@ -17,7 +17,7 @@ docs/            the static inverse-design demo served by GitHub Pages
 
 The shaded region of the permeability–surface-area map is the part of the map that the paper's database
 populates. The clickable targets are the points of a grid over that region, spaced 0.1 decade in K and
-0.25 in S<sub>a</sub>L<sub>c</sub>. Click one and the page shows the unit cell that the inverse design
+0.25 in S<sub>a</sub>L<sub>c</sub>, and a second set outside it (below). Click one and the page shows the unit cell that the inverse design
 returned for it: the cell as a 3×3×3 block that can be rotated, the simulated permeability and the
 surface area measured on the built geometry, each with its deviation from the target, the measured
 porosity, whether the target is inside the validated domain, and the unit-cell mesh to download. The
@@ -32,28 +32,36 @@ of each candidate is predicted by the Gaussian-process model and corrected with 
 permeability of nearby database cells (the grey dots on the map). The best candidates are refined by
 adjusting the level-set offset and the blend, and the cell closest to the target is returned. Each
 returned cell was then meshed and solved with the OpenFOAM case described below, and the permeability
-shown is the simulated value. Over the 109 grid points, the simulated permeability differs from the target
-by a median of 1.0%, and 95 are within 5%. Three of the four misses above 10% are at the low surface-area
-edge (S<sub>a</sub>L<sub>c</sub> = 1.0 to 1.25).
+shown is the simulated value. The 109 grid points inside the shaded region are joined
+by 91 points outside it (grey on the map): two layers below its lower edge, mostly in the empty corner of
+low permeability and low surface area, and the high surface-area part of the map down to
+K/L<sub>c</sub><sup>2</sup> = 10<sup>&minus;3.4</sup>, across the validity limit.
 
-The paper checks the same procedure on 45 requests along the attained frontier, with a flow simulation
-of each returned cell. The table compares the median miss from the target with two lookups, which return
-the existing design that minimizes |ln(K/K\*)| + |S<sub>a</sub> − S<sub>a</sub>\*|/S<sub>a</sub>\*,
-among the 46 frontier designs or among all 957 database designs, with its simulated K and measured
-S<sub>a</sub>. The combined miss is the sum of the misses in K and S<sub>a</sub>. The frontier lookup is
-not given for the grid targets, which lie inside the region and away from the frontier.
+The table compares the median miss from the target with two selections from the existing database.
+Database lookup returns the existing design that minimizes |ln(K/K\*)| + |S<sub>a</sub> − S<sub>a</sub>\*|/S<sub>a</sub>\*.
+Correlation-based selection solves the paper's fitted relation ln K = a + b ln ε + c ln S<sub>a</sub> for the
+porosity ε\* that gives K\* at S<sub>a</sub>\* and returns the existing design that minimizes
+|ln(ε/ε\*)| + |ln(S<sub>a</sub>/S<sub>a</sub>\*)|. Both report the simulated K and measured S<sub>a</sub> of that
+design, while the inverse-design cell is scored on its new flow simulation. The combined miss is the sum
+of the misses in K and S<sub>a</sub>.
 
-| Median miss from the target | | Inverse design | Frontier lookup | Database lookup |
+| Median miss from the target | | Inverse design | Correlation-based selection | Database lookup |
 |---|---|---|---|---|
-| Paper: 43 requests between frontier designs (inside the validated domain) | K | 2.4% | 3.7% | 1.9% |
-| | S<sub>a</sub> | 1.0% | 2.0% | 2.0% |
-| | combined | 4.0% | 6.8% | 4.8% |
-| This demo: 109 grid targets | K | 1.0% | n/a | 1.3% |
-| | S<sub>a</sub> | 0.9% | n/a | 1.7% |
-| | combined | 2.3% | n/a | 3.3% |
+| Inside the region (109) | K | 1.0% | 15.7% | 1.3% |
+|  | S<sub>a</sub> | 0.9% | 0.7% | 1.7% |
+|  | combined | 2.3% | 16.4% | 3.3% |
+|  | within 5% in both | 91 | 25 | 95 |
+| Outside the region (91) | K | 1.4% | 25.3% | 1.5% |
+|  | S<sub>a</sub> | 1.0% | 1.0% | 2.6% |
+|  | combined | 3.6% | 27.5% | 5.1% |
+|  | within 5% in both | 68 | 8 | 56 |
+| All (200) | K | 1.2% | 20.1% | 1.3% |
+|  | S<sub>a</sub> | 0.9% | 0.8% | 2.0% |
+|  | combined | 2.7% | 21.9% | 3.9% |
+|  | within 5% in both | 159 | 33 | 151 |
 
-The accuracy and precision of the inverse design are expected to improve as more designs are sampled
-and added to the database.
+The accuracy and precision of the inverse design are expected to improve as more designs are
+sampled and added to the database.
 
 The meshes on this page are reduced to about 20 000 triangles for the web (up to 60 000 for a few complex
 cells) and repaired so that each one is a closed (watertight) solid. Each entry in `docs/designs/manifest.json` lists the blend weights and

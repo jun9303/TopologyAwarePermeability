@@ -47,7 +47,8 @@
   ],
   "png": "designs/design_004.png",
   "stl": "designs/design_004.stl",
-  "K_sim": 0.0533847029
+  "K_sim": 0.0533847029,
+  "region": "inside"
  },
  {
   "K_pred": 0.040472132131599045,
@@ -97,7 +98,8 @@
   ],
   "png": "designs/design_008.png",
   "stl": "designs/design_008.stl",
-  "K_sim": 0.0414936756
+  "K_sim": 0.0414936756,
+  "region": "inside"
  },
  {
   "K_pred": 0.03980578190474906,
@@ -147,7 +149,8 @@
   ],
   "png": "designs/design_003.png",
   "stl": "designs/design_003.stl",
-  "K_sim": 0.0481420959
+  "K_sim": 0.0481420959,
+  "region": "inside"
  },
  {
   "K_pred": 0.03623284184946455,
@@ -197,7 +200,8 @@
   ],
   "png": "designs/design_007.png",
   "stl": "designs/design_007.stl",
-  "K_sim": 0.037212957
+  "K_sim": 0.037212957,
+  "region": "inside"
  },
  {
   "K_pred": 0.033456402486318995,
@@ -247,7 +251,8 @@
   ],
   "png": "designs/design_011.png",
   "stl": "designs/design_011.stl",
-  "K_sim": 0.0333460777
+  "K_sim": 0.0333460777,
+  "region": "inside"
  },
  {
   "K_pred": 0.030604436577179265,
@@ -297,7 +302,8 @@
   ],
   "png": "designs/design_015.png",
   "stl": "designs/design_015.stl",
-  "K_sim": 0.0297190304
+  "K_sim": 0.0297190304,
+  "region": "inside"
  },
  {
   "K_pred": 0.025988048865473255,
@@ -347,7 +353,8 @@
   ],
   "png": "designs/design_002.png",
   "stl": "designs/design_002.stl",
-  "K_sim": 0.0266568377
+  "K_sim": 0.0266568377,
+  "region": "inside"
  },
  {
   "K_pred": 0.025883131363237027,
@@ -397,7 +404,8 @@
   ],
   "png": "designs/design_001.png",
   "stl": "designs/design_001.stl",
-  "K_sim": 0.0258778295
+  "K_sim": 0.0258778295,
+  "region": "inside"
  },
  {
   "K_pred": 0.025370762119088862,
@@ -447,7 +455,8 @@
   ],
   "png": "designs/design_019.png",
   "stl": "designs/design_019.stl",
-  "K_sim": 0.0250625277
+  "K_sim": 0.0250625277,
+  "region": "inside"
  },
  {
   "K_pred": 0.0251117238809132,
@@ -497,7 +506,8 @@
   ],
   "png": "designs/design_014.png",
   "stl": "designs/design_014.stl",
-  "K_sim": 0.0251325351
+  "K_sim": 0.0251325351,
+  "region": "inside"
  },
  {
   "K_pred": 0.024390976013359707,
@@ -547,7 +557,8 @@
   ],
   "png": "designs/design_010.png",
   "stl": "designs/design_010.stl",
-  "K_sim": 0.0247168
+  "K_sim": 0.0247168,
+  "region": "inside"
  },
  {
   "K_pred": 0.023395925793543784,
@@ -597,7 +608,8 @@
   ],
   "png": "designs/design_006.png",
   "stl": "designs/design_006.stl",
-  "K_sim": 0.0236988984
+  "K_sim": 0.0236988984,
+  "region": "inside"
  },
  {
   "K_pred": 0.02003089606552101,
@@ -647,7 +659,8 @@
   ],
   "png": "designs/design_023.png",
   "stl": "designs/design_023.stl",
-  "K_sim": 0.0200313499
+  "K_sim": 0.0200313499,
+  "region": "inside"
  },
  {
   "K_pred": 0.02000337284116836,
@@ -697,7 +710,8 @@
   ],
   "png": "designs/design_000.png",
   "stl": "designs/design_000.stl",
-  "K_sim": 0.0199466337
+  "K_sim": 0.0199466337,
+  "region": "inside"
  },
  {
   "K_pred": 0.01996297674652461,
@@ -747,7 +761,8 @@
   ],
   "png": "designs/design_018.png",
   "stl": "designs/design_018.stl",
-  "K_sim": 0.019952489
+  "K_sim": 0.019952489,
+  "region": "inside"
  },
  {
   "K_pred": 0.019894278239598325,
@@ -797,7 +812,8 @@
   ],
   "png": "designs/design_013.png",
   "stl": "designs/design_013.stl",
-  "K_sim": 0.0199137855
+  "K_sim": 0.0199137855,
+  "region": "inside"
  },
  {
   "K_pred": 0.0196453477631992,
@@ -847,7 +863,8 @@
   ],
   "png": "designs/design_009.png",
   "stl": "designs/design_009.stl",
-  "K_sim": 0.0195785537
+  "K_sim": 0.0195785537,
+  "region": "inside"
  },
  {
   "K_pred": 0.018024905158263264,
@@ -897,7 +914,8 @@
   ],
   "png": "designs/design_005.png",
   "stl": "designs/design_005.stl",
-  "K_sim": 0.0187529335
+  "K_sim": 0.0187529335,
+  "region": "inside"
  },
  {
   "K_pred": 0.01625444706518317,
@@ -947,7 +965,8 @@
   ],
   "png": "designs/design_012.png",
   "stl": "designs/design_012.stl",
-  "K_sim": 0.0158500566
+  "K_sim": 0.0158500566,
+  "region": "inside"
  },
  {
   "K_pred": 0.015986909091324247,
@@ -997,7 +1016,8 @@
   ],
   "png": "designs/design_017.png",
   "stl": "designs/design_017.stl",
-  "K_sim": 0.0159642331
+  "K_sim": 0.0159642331,
+  "region": "inside"
  },
  {
   "K_pred": 0.0159006371033201,
@@ -1047,7 +1067,8 @@
   ],
   "png": "designs/design_027.png",
   "stl": "designs/design_027.stl",
-  "K_sim": 0.0162718737
+  "K_sim": 0.0162718737,
+  "region": "inside"
  },
  {
   "K_pred": 0.015803332342219263,
@@ -1097,7 +1118,8 @@
   ],
   "png": "designs/design_022.png",
   "stl": "designs/design_022.stl",
-  "K_sim": 0.0158225707
+  "K_sim": 0.0158225707,
+  "region": "inside"
  },
  {
   "K_pred": 0.013040700747918516,
@@ -1147,7 +1169,8 @@
   ],
   "png": "designs/design_016.png",
   "stl": "designs/design_016.stl",
-  "K_sim": 0.0119181629
+  "K_sim": 0.0119181629,
+  "region": "inside"
  },
  {
   "K_pred": 0.01260784854631725,
@@ -1197,7 +1220,8 @@
   ],
   "png": "designs/design_021.png",
   "stl": "designs/design_021.stl",
-  "K_sim": 0.0125990269
+  "K_sim": 0.0125990269,
+  "region": "inside"
  },
  {
   "K_pred": 0.012509285995298651,
@@ -1247,7 +1271,8 @@
   ],
   "png": "designs/design_033.png",
   "stl": "designs/design_033.stl",
-  "K_sim": 0.0125133068
+  "K_sim": 0.0125133068,
+  "region": "inside"
  },
  {
   "K_pred": 0.012475234514059998,
@@ -1297,7 +1322,8 @@
   ],
   "png": "designs/design_026.png",
   "stl": "designs/design_026.stl",
-  "K_sim": 0.0124558153
+  "K_sim": 0.0124558153,
+  "region": "inside"
  },
  {
   "K_pred": 0.010139324616166002,
@@ -1347,7 +1373,8 @@
   ],
   "png": "designs/design_047.png",
   "stl": "designs/design_047.stl",
-  "K_sim": 0.010226165
+  "K_sim": 0.010226165,
+  "region": "inside"
  },
  {
   "K_pred": 0.010098512978248857,
@@ -1397,7 +1424,8 @@
   ],
   "png": "designs/design_032.png",
   "stl": "designs/design_032.stl",
-  "K_sim": 0.0099770208
+  "K_sim": 0.0099770208,
+  "region": "inside"
  },
  {
   "K_pred": 0.010017976039078023,
@@ -1447,7 +1475,8 @@
   ],
   "png": "designs/design_025.png",
   "stl": "designs/design_025.stl",
-  "K_sim": 0.0100148652
+  "K_sim": 0.0100148652,
+  "region": "inside"
  },
  {
   "K_pred": 0.009948803425289452,
@@ -1497,7 +1526,8 @@
   ],
   "png": "designs/design_020.png",
   "stl": "designs/design_020.stl",
-  "K_sim": 0.0099556977
+  "K_sim": 0.0099556977,
+  "region": "inside"
  },
  {
   "K_pred": 0.009865748328079871,
@@ -1547,7 +1577,8 @@
   ],
   "png": "designs/design_037.png",
   "stl": "designs/design_037.stl",
-  "K_sim": 0.0098600493
+  "K_sim": 0.0098600493,
+  "region": "inside"
  },
  {
   "K_pred": 0.009859287291266977,
@@ -1597,7 +1628,8 @@
   ],
   "png": "designs/design_041.png",
   "stl": "designs/design_041.stl",
-  "K_sim": 0.0097635497
+  "K_sim": 0.0097635497,
+  "region": "inside"
  },
  {
   "K_pred": 0.007992165472585027,
@@ -1647,7 +1679,8 @@
   ],
   "png": "designs/design_031.png",
   "stl": "designs/design_031.stl",
-  "K_sim": 0.0082406721
+  "K_sim": 0.0082406721,
+  "region": "inside"
  },
  {
   "K_pred": 0.007991975303963074,
@@ -1697,7 +1730,8 @@
   ],
   "png": "designs/design_036.png",
   "stl": "designs/design_036.stl",
-  "K_sim": 0.0081225109
+  "K_sim": 0.0081225109,
+  "region": "inside"
  },
  {
   "K_pred": 0.007956815099879529,
@@ -1747,7 +1781,8 @@
   ],
   "png": "designs/design_024.png",
   "stl": "designs/design_024.stl",
-  "K_sim": 0.0080335982
+  "K_sim": 0.0080335982,
+  "region": "inside"
  },
  {
   "K_pred": 0.007903782659950617,
@@ -1797,7 +1832,8 @@
   ],
   "png": "designs/design_040.png",
   "stl": "designs/design_040.stl",
-  "K_sim": 0.0076992582
+  "K_sim": 0.0076992582,
+  "region": "inside"
  },
  {
   "K_pred": 0.007834962078252678,
@@ -1847,7 +1883,8 @@
   ],
   "png": "designs/design_046.png",
   "stl": "designs/design_046.stl",
-  "K_sim": 0.0076556493
+  "K_sim": 0.0076556493,
+  "region": "inside"
  },
  {
   "K_pred": 0.0065387638496208576,
@@ -1897,7 +1934,8 @@
   ],
   "png": "designs/design_058.png",
   "stl": "designs/design_058.stl",
-  "K_sim": 0.0065564943
+  "K_sim": 0.0065564943,
+  "region": "inside"
  },
  {
   "K_pred": 0.006366179859485953,
@@ -1947,7 +1985,8 @@
   ],
   "png": "designs/design_039.png",
   "stl": "designs/design_039.stl",
-  "K_sim": 0.0063983467
+  "K_sim": 0.0063983467,
+  "region": "inside"
  },
  {
   "K_pred": 0.006325505556818694,
@@ -1997,7 +2036,8 @@
   ],
   "png": "designs/design_052.png",
   "stl": "designs/design_052.stl",
-  "K_sim": 0.0062991229
+  "K_sim": 0.0062991229,
+  "region": "inside"
  },
  {
   "K_pred": 0.00631230002656531,
@@ -2047,7 +2087,8 @@
   ],
   "png": "designs/design_035.png",
   "stl": "designs/design_035.stl",
-  "K_sim": 0.0063404372
+  "K_sim": 0.0063404372,
+  "region": "inside"
  },
  {
   "K_pred": 0.006303370123249879,
@@ -2097,7 +2138,8 @@
   ],
   "png": "designs/design_030.png",
   "stl": "designs/design_030.stl",
-  "K_sim": 0.0063507103
+  "K_sim": 0.0063507103,
+  "region": "inside"
  },
  {
   "K_pred": 0.006298908565055997,
@@ -2147,7 +2189,8 @@
   ],
   "png": "designs/design_045.png",
   "stl": "designs/design_045.stl",
-  "K_sim": 0.0062997725
+  "K_sim": 0.0062997725,
+  "region": "inside"
  },
  {
   "K_pred": 0.006036797233098533,
@@ -2197,7 +2240,8 @@
   ],
   "png": "designs/design_065.png",
   "stl": "designs/design_065.stl",
-  "K_sim": 0.0062398051
+  "K_sim": 0.0062398051,
+  "region": "inside"
  },
  {
   "K_pred": 0.0050792257683110265,
@@ -2247,7 +2291,8 @@
   ],
   "png": "designs/design_038.png",
   "stl": "designs/design_038.stl",
-  "K_sim": 0.0050102762
+  "K_sim": 0.0050102762,
+  "region": "inside"
  },
  {
   "K_pred": 0.005058527327029097,
@@ -2297,7 +2342,8 @@
   ],
   "png": "designs/design_044.png",
   "stl": "designs/design_044.stl",
-  "K_sim": 0.0051259554
+  "K_sim": 0.0051259554,
+  "region": "inside"
  },
  {
   "K_pred": 0.00502529934663385,
@@ -2347,7 +2393,8 @@
   ],
   "png": "designs/design_034.png",
   "stl": "designs/design_034.stl",
-  "K_sim": 0.0049730186
+  "K_sim": 0.0049730186,
+  "region": "inside"
  },
  {
   "K_pred": 0.005007743246505497,
@@ -2397,7 +2444,8 @@
   ],
   "png": "designs/design_057.png",
   "stl": "designs/design_057.stl",
-  "K_sim": 0.0050075087
+  "K_sim": 0.0050075087,
+  "region": "inside"
  },
  {
   "K_pred": 0.005001709560143267,
@@ -2447,7 +2495,8 @@
   ],
   "png": "designs/design_051.png",
   "stl": "designs/design_051.stl",
-  "K_sim": 0.0050120617
+  "K_sim": 0.0050120617,
+  "region": "inside"
  },
  {
   "K_pred": 0.004993877057313134,
@@ -2497,7 +2546,8 @@
   ],
   "png": "designs/design_064.png",
   "stl": "designs/design_064.stl",
-  "K_sim": 0.004989483
+  "K_sim": 0.004989483,
+  "region": "inside"
  },
  {
   "K_pred": 0.004991104249075645,
@@ -2547,7 +2597,8 @@
   ],
   "png": "designs/design_029.png",
   "stl": "designs/design_029.stl",
-  "K_sim": 0.0049133554
+  "K_sim": 0.0049133554,
+  "region": "inside"
  },
  {
   "K_pred": 0.004933819999974153,
@@ -2597,7 +2648,8 @@
   ],
   "png": "designs/design_071.png",
   "stl": "designs/design_071.stl",
-  "K_sim": 0.0050409161
+  "K_sim": 0.0050409161,
+  "region": "inside"
  },
  {
   "K_pred": 0.004178535416931402,
@@ -2647,7 +2699,8 @@
   ],
   "png": "designs/design_076.png",
   "stl": "designs/design_076.stl",
-  "K_sim": 0.0042514021
+  "K_sim": 0.0042514021,
+  "region": "inside"
  },
  {
   "K_pred": 0.003997598619552124,
@@ -2697,7 +2750,8 @@
   ],
   "png": "designs/design_056.png",
   "stl": "designs/design_056.stl",
-  "K_sim": 0.0040697058
+  "K_sim": 0.0040697058,
+  "region": "inside"
  },
  {
   "K_pred": 0.003987475441280075,
@@ -2747,7 +2801,8 @@
   ],
   "png": "designs/design_028.png",
   "stl": "designs/design_028.stl",
-  "K_sim": 0.004030074
+  "K_sim": 0.004030074,
+  "region": "inside"
  },
  {
   "K_pred": 0.0039831647372964366,
@@ -2797,7 +2852,8 @@
   ],
   "png": "designs/design_070.png",
   "stl": "designs/design_070.stl",
-  "K_sim": 0.0039630325
+  "K_sim": 0.0039630325,
+  "region": "inside"
  },
  {
   "K_pred": 0.003982366614157957,
@@ -2847,7 +2903,8 @@
   ],
   "png": "designs/design_063.png",
   "stl": "designs/design_063.stl",
-  "K_sim": 0.0039594807
+  "K_sim": 0.0039594807,
+  "region": "inside"
  },
  {
   "K_pred": 0.0039821915279838254,
@@ -2897,7 +2954,8 @@
   ],
   "png": "designs/design_082.png",
   "stl": "designs/design_082.stl",
-  "K_sim": 0.0039818261
+  "K_sim": 0.0039818261,
+  "region": "inside"
  },
  {
   "K_pred": 0.003981540015165864,
@@ -2947,7 +3005,8 @@
   ],
   "png": "designs/design_050.png",
   "stl": "designs/design_050.stl",
-  "K_sim": 0.0039788778
+  "K_sim": 0.0039788778,
+  "region": "inside"
  },
  {
   "K_pred": 0.003980164411903893,
@@ -2997,7 +3056,8 @@
   ],
   "png": "designs/design_043.png",
   "stl": "designs/design_043.stl",
-  "K_sim": 0.0040113284
+  "K_sim": 0.0040113284,
+  "region": "inside"
  },
  {
   "K_pred": 0.0032191179557751423,
@@ -3047,7 +3107,8 @@
   ],
   "png": "designs/design_092.png",
   "stl": "designs/design_092.stl",
-  "K_sim": 0.0033324906
+  "K_sim": 0.0033324906,
+  "region": "inside"
  },
  {
   "K_pred": 0.003208889240825004,
@@ -3097,7 +3158,8 @@
   ],
   "png": "designs/design_049.png",
   "stl": "designs/design_049.stl",
-  "K_sim": 0.0032461139
+  "K_sim": 0.0032461139,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031837439895881442,
@@ -3147,7 +3209,8 @@
   ],
   "png": "designs/design_081.png",
   "stl": "designs/design_081.stl",
-  "K_sim": 0.0031522503
+  "K_sim": 0.0031522503,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031823597455573143,
@@ -3197,7 +3260,8 @@
   ],
   "png": "designs/design_042.png",
   "stl": "designs/design_042.stl",
-  "K_sim": 0.0031573128
+  "K_sim": 0.0031573128,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031792557169632507,
@@ -3247,7 +3311,8 @@
   ],
   "png": "designs/design_055.png",
   "stl": "designs/design_055.stl",
-  "K_sim": 0.003153263
+  "K_sim": 0.003153263,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031639998355613105,
@@ -3297,7 +3362,8 @@
   ],
   "png": "designs/design_075.png",
   "stl": "designs/design_075.stl",
-  "K_sim": 0.0031360438
+  "K_sim": 0.0031360438,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031610467686724723,
@@ -3347,7 +3413,8 @@
   ],
   "png": "designs/design_087.png",
   "stl": "designs/design_087.stl",
-  "K_sim": 0.0031550791
+  "K_sim": 0.0031550791,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031550191901311177,
@@ -3397,7 +3464,8 @@
   ],
   "png": "designs/design_062.png",
   "stl": "designs/design_062.stl",
-  "K_sim": 0.0031824567
+  "K_sim": 0.0031824567,
+  "region": "inside"
  },
  {
   "K_pred": 0.0031527595478850062,
@@ -3447,7 +3515,8 @@
   ],
   "png": "designs/design_069.png",
   "stl": "designs/design_069.stl",
-  "K_sim": 0.0031408825
+  "K_sim": 0.0031408825,
+  "region": "inside"
  },
  {
   "K_pred": 0.003145687514765933,
@@ -3497,7 +3566,8 @@
   ],
   "png": "designs/design_097.png",
   "stl": "designs/design_097.stl",
-  "K_sim": 0.0031339351
+  "K_sim": 0.0031339351,
+  "region": "inside"
  },
  {
   "K_pred": 0.0030884462688943975,
@@ -3547,7 +3617,8 @@
   ],
   "png": "designs/design_102.png",
   "stl": "designs/design_102.stl",
-  "K_sim": 0.0031055064
+  "K_sim": 0.0031055064,
+  "region": "inside"
  },
  {
   "K_pred": 0.002789679088585206,
@@ -3597,7 +3668,8 @@
   ],
   "png": "designs/design_106.png",
   "stl": "designs/design_106.stl",
-  "K_sim": 0.0023125892
+  "K_sim": 0.0023125892,
+  "region": "inside"
  },
  {
   "K_pred": 0.002555004635410532,
@@ -3647,7 +3719,8 @@
   ],
   "png": "designs/design_091.png",
   "stl": "designs/design_091.stl",
-  "K_sim": 0.0025555798
+  "K_sim": 0.0025555798,
+  "region": "inside"
  },
  {
   "K_pred": 0.0025153681313672426,
@@ -3697,7 +3770,8 @@
   ],
   "png": "designs/design_074.png",
   "stl": "designs/design_074.stl",
-  "K_sim": 0.0025618115
+  "K_sim": 0.0025618115,
+  "region": "inside"
  },
  {
   "K_pred": 0.0025146231558260228,
@@ -3747,7 +3821,8 @@
   ],
   "png": "designs/design_054.png",
   "stl": "designs/design_054.stl",
-  "K_sim": 0.0025164141
+  "K_sim": 0.0025164141,
+  "region": "inside"
  },
  {
   "K_pred": 0.0025136347441422715,
@@ -3797,7 +3872,8 @@
   ],
   "png": "designs/design_068.png",
   "stl": "designs/design_068.stl",
-  "K_sim": 0.0025197509
+  "K_sim": 0.0025197509,
+  "region": "inside"
  },
  {
   "K_pred": 0.002512838318901728,
@@ -3847,7 +3923,8 @@
   ],
   "png": "designs/design_061.png",
   "stl": "designs/design_061.stl",
-  "K_sim": 0.002537198
+  "K_sim": 0.002537198,
+  "region": "inside"
  },
  {
   "K_pred": 0.0025095799066351,
@@ -3897,7 +3974,8 @@
   ],
   "png": "designs/design_080.png",
   "stl": "designs/design_080.stl",
-  "K_sim": 0.0025444602
+  "K_sim": 0.0025444602,
+  "region": "inside"
  },
  {
   "K_pred": 0.002508127518801593,
@@ -3947,7 +4025,8 @@
   ],
   "png": "designs/design_086.png",
   "stl": "designs/design_086.stl",
-  "K_sim": 0.0024980876
+  "K_sim": 0.0024980876,
+  "region": "inside"
  },
  {
   "K_pred": 0.002507914637120413,
@@ -3997,7 +4076,8 @@
   ],
   "png": "designs/design_096.png",
   "stl": "designs/design_096.stl",
-  "K_sim": 0.0024514922
+  "K_sim": 0.0024514922,
+  "region": "inside"
  },
  {
   "K_pred": 0.002507914637120413,
@@ -4047,7 +4127,8 @@
   ],
   "png": "designs/design_101.png",
   "stl": "designs/design_101.stl",
-  "K_sim": 0.0024485788
+  "K_sim": 0.0024485788,
+  "region": "inside"
  },
  {
   "K_pred": 0.002502688914849659,
@@ -4097,7 +4178,8 @@
   ],
   "png": "designs/design_048.png",
   "stl": "designs/design_048.stl",
-  "K_sim": 0.002486603
+  "K_sim": 0.002486603,
+  "region": "inside"
  },
  {
   "K_pred": 0.002008189798854648,
@@ -4147,7 +4229,8 @@
   ],
   "png": "designs/design_053.png",
   "stl": "designs/design_053.stl",
-  "K_sim": 0.0020228213
+  "K_sim": 0.0020228213,
+  "region": "inside"
  },
  {
   "K_pred": 0.002007165228497217,
@@ -4197,7 +4280,8 @@
   ],
   "png": "designs/design_067.png",
   "stl": "designs/design_067.stl",
-  "K_sim": 0.0020123945
+  "K_sim": 0.0020123945,
+  "region": "inside"
  },
  {
   "K_pred": 0.00200258214650079,
@@ -4247,7 +4331,8 @@
   ],
   "png": "designs/design_073.png",
   "stl": "designs/design_073.stl",
-  "K_sim": 0.0019928757
+  "K_sim": 0.0019928757,
+  "region": "inside"
  },
  {
   "K_pred": 0.0019973932718837938,
@@ -4297,7 +4382,8 @@
   ],
   "png": "designs/design_079.png",
   "stl": "designs/design_079.stl",
-  "K_sim": 0.0020088438
+  "K_sim": 0.0020088438,
+  "region": "inside"
  },
  {
   "K_pred": 0.001995873959724715,
@@ -4347,7 +4433,8 @@
   ],
   "png": "designs/design_100.png",
   "stl": "designs/design_100.stl",
-  "K_sim": 0.0018544598
+  "K_sim": 0.0018544598,
+  "region": "inside"
  },
  {
   "K_pred": 0.001995870667641247,
@@ -4397,7 +4484,8 @@
   ],
   "png": "designs/design_090.png",
   "stl": "designs/design_090.stl",
-  "K_sim": 0.0019751597
+  "K_sim": 0.0019751597,
+  "region": "inside"
  },
  {
   "K_pred": 0.001990852509725922,
@@ -4447,7 +4535,8 @@
   ],
   "png": "designs/design_060.png",
   "stl": "designs/design_060.stl",
-  "K_sim": 0.0019938428
+  "K_sim": 0.0019938428,
+  "region": "inside"
  },
  {
   "K_pred": 0.0019896270026749435,
@@ -4497,7 +4586,8 @@
   ],
   "png": "designs/design_105.png",
   "stl": "designs/design_105.stl",
-  "K_sim": 0.0019554342
+  "K_sim": 0.0019554342,
+  "region": "inside"
  },
  {
   "K_pred": 0.0019837510594337723,
@@ -4547,7 +4637,8 @@
   ],
   "png": "designs/design_095.png",
   "stl": "designs/design_095.stl",
-  "K_sim": 0.001979329
+  "K_sim": 0.001979329,
+  "region": "inside"
  },
  {
   "K_pred": 0.001962138551793693,
@@ -4597,7 +4688,8 @@
   ],
   "png": "designs/design_085.png",
   "stl": "designs/design_085.stl",
-  "K_sim": 0.0019805439
+  "K_sim": 0.0019805439,
+  "region": "inside"
  },
  {
   "K_pred": 0.0016126005484628067,
@@ -4647,7 +4739,8 @@
   ],
   "png": "designs/design_078.png",
   "stl": "designs/design_078.stl",
-  "K_sim": 0.0015918509
+  "K_sim": 0.0015918509,
+  "region": "inside"
  },
  {
   "K_pred": 0.0016000414892872856,
@@ -4697,7 +4790,8 @@
   ],
   "png": "designs/design_089.png",
   "stl": "designs/design_089.stl",
-  "K_sim": 0.0015533789
+  "K_sim": 0.0015533789,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015886514350861045,
@@ -4747,7 +4841,8 @@
   ],
   "png": "designs/design_108.png",
   "stl": "designs/design_108.stl",
-  "K_sim": 0.0015749694
+  "K_sim": 0.0015749694,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015849418115875692,
@@ -4797,7 +4892,8 @@
   ],
   "png": "designs/design_094.png",
   "stl": "designs/design_094.stl",
-  "K_sim": 0.0015726792
+  "K_sim": 0.0015726792,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015845412822147532,
@@ -4847,7 +4943,8 @@
   ],
   "png": "designs/design_066.png",
   "stl": "designs/design_066.stl",
-  "K_sim": 0.0015586415
+  "K_sim": 0.0015586415,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015837841065254586,
@@ -4897,7 +4994,8 @@
   ],
   "png": "designs/design_104.png",
   "stl": "designs/design_104.stl",
-  "K_sim": 0.0015329157
+  "K_sim": 0.0015329157,
+  "region": "inside"
  },
  {
   "K_pred": 0.00157733166113823,
@@ -4947,7 +5045,8 @@
   ],
   "png": "designs/design_099.png",
   "stl": "designs/design_099.stl",
-  "K_sim": 0.0015202311
+  "K_sim": 0.0015202311,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015759752868382813,
@@ -4997,7 +5096,8 @@
   ],
   "png": "designs/design_084.png",
   "stl": "designs/design_084.stl",
-  "K_sim": 0.0015759272
+  "K_sim": 0.0015759272,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015740710479933535,
@@ -5047,7 +5147,8 @@
   ],
   "png": "designs/design_059.png",
   "stl": "designs/design_059.stl",
-  "K_sim": 0.0016234344
+  "K_sim": 0.0016234344,
+  "region": "inside"
  },
  {
   "K_pred": 0.0015732629913297153,
@@ -5097,7 +5198,8 @@
   ],
   "png": "designs/design_072.png",
   "stl": "designs/design_072.stl",
-  "K_sim": 0.0016048711
+  "K_sim": 0.0016048711,
+  "region": "inside"
  },
  {
   "K_pred": 0.0012712363656011008,
@@ -5147,7 +5249,8 @@
   ],
   "png": "designs/design_098.png",
   "stl": "designs/design_098.stl",
-  "K_sim": 0.0012559031
+  "K_sim": 0.0012559031,
+  "region": "inside"
  },
  {
   "K_pred": 0.001259419819598597,
@@ -5197,7 +5300,8 @@
   ],
   "png": "designs/design_107.png",
   "stl": "designs/design_107.stl",
-  "K_sim": 0.0012544966
+  "K_sim": 0.0012544966,
+  "region": "inside"
  },
  {
   "K_pred": 0.001259277367562156,
@@ -5247,7 +5351,8 @@
   ],
   "png": "designs/design_088.png",
   "stl": "designs/design_088.stl",
-  "K_sim": 0.0010926749
+  "K_sim": 0.0010926749,
+  "region": "inside"
  },
  {
   "K_pred": 0.0012581430991347184,
@@ -5297,7 +5402,8 @@
   ],
   "png": "designs/design_103.png",
   "stl": "designs/design_103.stl",
-  "K_sim": 0.001312296
+  "K_sim": 0.001312296,
+  "region": "inside"
  },
  {
   "K_pred": 0.0012576167176828685,
@@ -5347,7 +5453,8 @@
   ],
   "png": "designs/design_077.png",
   "stl": "designs/design_077.stl",
-  "K_sim": 0.0012809252
+  "K_sim": 0.0012809252,
+  "region": "inside"
  },
  {
   "K_pred": 0.0012562977803095184,
@@ -5397,7 +5504,8 @@
   ],
   "png": "designs/design_083.png",
   "stl": "designs/design_083.stl",
-  "K_sim": 0.0012588669
+  "K_sim": 0.0012588669,
+  "region": "inside"
  },
  {
   "K_pred": 0.0012201503855408706,
@@ -5447,6 +5555,4648 @@
   ],
   "png": "designs/design_093.png",
   "stl": "designs/design_093.stl",
-  "K_sim": 0.0012262258
+  "K_sim": 0.0012262258,
+  "region": "inside"
+ },
+ {
+  "K_pred": 0.015008322452116914,
+  "sd_lnK": 0.06766201168817604,
+  "Sa": 1.3953688506407713,
+  "porosity": 0.9536079604488472,
+  "req_K": 0.012589254117941675,
+  "req_Sa": 1.0,
+  "in_domain": true,
+  "angles_deg": [
+   61.550334938634876,
+   82.20250128012397,
+   114.04584256390076,
+   27.453530118613966,
+   85.99571530755132,
+   55.51594315593904,
+   85.50884782127362,
+   73.55019303700185,
+   339.6793349942974
+  ],
+  "level_set": -0.05262337061193181,
+  "weights": {
+   "cubic": 0.47638652624783323,
+   "cross": 0.11928798341111659,
+   "cubic_cross": -0.3549474734893507,
+   "octet_truss": 0.7059250066902002,
+   "spherical_bcc": 0.025610819210629163,
+   "spherical_fcc": 0.20714068654524623,
+   "archimedean_cuboctahedron": 0.023614585503611184,
+   "archimedean_kelvin": 0.08513531973808994,
+   "tpms_gyroid": 0.2703941890017235,
+   "tpms_primitive": -0.10013273077175984
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.7059250066902002
+   ],
+   [
+    "cubic",
+    0.47638652624783323
+   ],
+   [
+    "cubic_cross",
+    -0.3549474734893507
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_109.png",
+  "stl": "designs/design_109.stl",
+  "K_sim": 0.0145571071
+ },
+ {
+  "K_pred": 0.01785093438281273,
+  "sd_lnK": 0.05432732362024454,
+  "Sa": 1.2147566809708064,
+  "porosity": 0.9466145225435361,
+  "req_K": 0.015848931924611134,
+  "req_Sa": 1.0,
+  "in_domain": true,
+  "angles_deg": [
+   87.6199,
+   93.337,
+   74.972,
+   107.0017,
+   101.3694,
+   90.8318,
+   98.3902,
+   38.7376,
+   308.0315
+  ],
+  "level_set": -0.08359859731332263,
+  "weights": {
+   "cubic": 0.04152863534837437,
+   "cross": -0.05815850008924705,
+   "cubic_cross": 0.25862810234855,
+   "octet_truss": -0.2816777340102606,
+   "spherical_bcc": -0.18160527294427464,
+   "spherical_fcc": -0.013111167716204224,
+   "archimedean_cuboctahedron": -0.13176831770852168,
+   "archimedean_kelvin": 0.6968625098801647,
+   "tpms_gyroid": 0.34442361216915457,
+   "tpms_primitive": -0.44034290095786927
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    0.6968625098801647
+   ],
+   [
+    "tpms_primitive",
+    -0.44034290095786927
+   ],
+   [
+    "tpms_gyroid",
+    0.34442361216915457
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_110.png",
+  "stl": "designs/design_110.stl",
+  "K_sim": 0.0177100826
+ },
+ {
+  "K_pred": 0.01416167086206953,
+  "sd_lnK": 0.06684481271458602,
+  "Sa": 1.4681118978189673,
+  "porosity": 0.9502419309213617,
+  "req_K": 0.012589254117941675,
+  "req_Sa": 1.25,
+  "in_domain": true,
+  "angles_deg": [
+   62.095,
+   82.3263,
+   114.2636,
+   27.3963,
+   84.9646,
+   55.5112,
+   86.6995,
+   73.8048,
+   340.7308
+  ],
+  "level_set": -0.05262337061193181,
+  "weights": {
+   "cubic": 0.46800693557903583,
+   "cross": 0.11800491029061229,
+   "cubic_cross": -0.3599014910944082,
+   "octet_truss": 0.7088959537381408,
+   "spherical_bcc": 0.03224703127029703,
+   "spherical_fcc": 0.2072348264656698,
+   "archimedean_cuboctahedron": 0.017367095989660866,
+   "archimedean_kelvin": 0.08399519889972647,
+   "tpms_gyroid": 0.273002167444699,
+   "tpms_primitive": -0.09543927735535172
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.7088959537381408
+   ],
+   [
+    "cubic",
+    0.46800693557903583
+   ],
+   [
+    "cubic_cross",
+    -0.3599014910944082
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_111.png",
+  "stl": "designs/design_111.stl",
+  "K_sim": 0.0135560224
+ },
+ {
+  "K_pred": 0.01609755336912143,
+  "sd_lnK": 0.007731805877393023,
+  "Sa": 1.272557495343794,
+  "porosity": 0.9578126985218468,
+  "req_K": 0.015848931924611134,
+  "req_Sa": 1.25,
+  "in_domain": true,
+  "angles_deg": [
+   62.095,
+   82.3263,
+   114.2636,
+   27.3963,
+   84.9646,
+   55.5112,
+   86.6995,
+   73.8048,
+   340.7308
+  ],
+  "level_set": -0.08485509768729452,
+  "weights": {
+   "cubic": 0.46800693557903583,
+   "cross": 0.11800491029061229,
+   "cubic_cross": -0.3599014910944082,
+   "octet_truss": 0.7088959537381408,
+   "spherical_bcc": 0.03224703127029703,
+   "spherical_fcc": 0.2072348264656698,
+   "archimedean_cuboctahedron": 0.017367095989660866,
+   "archimedean_kelvin": 0.08399519889972647,
+   "tpms_gyroid": 0.273002167444699,
+   "tpms_primitive": -0.09543927735535172
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.7088959537381408
+   ],
+   [
+    "cubic",
+    0.46800693557903583
+   ],
+   [
+    "cubic_cross",
+    -0.3599014910944082
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_112.png",
+  "stl": "designs/design_112.stl",
+  "K_sim": 0.016314403
+ },
+ {
+  "K_pred": 0.013111345700480939,
+  "sd_lnK": 0.0008964495555867581,
+  "Sa": 1.544582386198618,
+  "porosity": 0.9375789211678119,
+  "req_K": 0.012589254117941675,
+  "req_Sa": 1.5,
+  "in_domain": true,
+  "angles_deg": [
+   47.903800000000004,
+   127.639,
+   89.9557,
+   71.5827,
+   60.1586,
+   79.4895,
+   60.6736,
+   100.4083,
+   107.7839
+  ],
+  "level_set": -0.19186586188474733,
+  "weights": {
+   "cubic": 0.6703774077830386,
+   "cross": -0.4531401623525606,
+   "cubic_cross": 0.00045431074026516664,
+   "octet_truss": 0.18563945733297735,
+   "spherical_bcc": 0.2774078588809274,
+   "spherical_fcc": 0.08821092582512075,
+   "archimedean_cuboctahedron": 0.23287147178985956,
+   "archimedean_kelvin": -0.07488865677178555,
+   "tpms_gyroid": -0.12452397810273644,
+   "tpms_primitive": 0.38822154482594573
+  },
+  "dominant": [
+   [
+    "cubic",
+    0.6703774077830386
+   ],
+   [
+    "cross",
+    -0.4531401623525606
+   ],
+   [
+    "tpms_primitive",
+    0.38822154482594573
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_113.png",
+  "stl": "designs/design_113.stl",
+  "K_sim": 0.0132524744
+ },
+ {
+  "K_pred": 0.016336661050281753,
+  "sd_lnK": 0.008999654006916847,
+  "Sa": 1.6757117540506699,
+  "porosity": 0.9119302961297162,
+  "req_K": 0.015848931924611134,
+  "req_Sa": 1.5,
+  "in_domain": true,
+  "angles_deg": [
+   59.6152,
+   129.5977,
+   65.3991,
+   58.0924,
+   87.6193,
+   96.9677,
+   105.0598,
+   92.6701,
+   145.7625
+  ],
+  "level_set": -0.1316896641677064,
+  "weights": {
+   "cubic": 0.50580493002558,
+   "cross": -0.549845773860793,
+   "cubic_cross": 0.27671287281821794,
+   "octet_truss": 0.31943940875236987,
+   "spherical_bcc": 0.02131159977933403,
+   "spherical_fcc": -0.06218416522214614,
+   "archimedean_cuboctahedron": -0.13220535165077085,
+   "archimedean_kelvin": -0.022889401313198093,
+   "tpms_gyroid": -0.40576024927476956,
+   "tpms_primitive": 0.2761427775684808
+  },
+  "dominant": [
+   [
+    "cross",
+    -0.549845773860793
+   ],
+   [
+    "cubic",
+    0.50580493002558
+   ],
+   [
+    "tpms_gyroid",
+    -0.40576024927476956
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_114.png",
+  "stl": "designs/design_114.stl",
+  "K_sim": 0.0159112112
+ },
+ {
+  "K_pred": 0.00961403904896048,
+  "sd_lnK": 0.03969696553067231,
+  "Sa": 1.555399057062654,
+  "porosity": 0.9158084645689583,
+  "req_K": 0.01,
+  "req_Sa": 1.75,
+  "in_domain": true,
+  "angles_deg": [
+   65.4905,
+   106.2964,
+   86.6345,
+   59.6611,
+   46.748,
+   51.8154,
+   73.493,
+   52.0315,
+   346.385
+  ],
+  "level_set": -0.05603005342466455,
+  "weights": {
+   "cubic": 0.4148441142475351,
+   "cross": -0.2553216605463838,
+   "cubic_cross": 0.051269419260065514,
+   "octet_truss": 0.44037301464427436,
+   "spherical_bcc": 0.5155747189222677,
+   "spherical_fcc": 0.33879289280946756,
+   "archimedean_cuboctahedron": 0.12239494473910581,
+   "archimedean_kelvin": 0.2540972908732737,
+   "tpms_gyroid": 0.31644900587317926,
+   "tpms_primitive": -0.07664477214352555
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    0.5155747189222677
+   ],
+   [
+    "octet_truss",
+    0.44037301464427436
+   ],
+   [
+    "cubic",
+    0.4148441142475351
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_115.png",
+  "stl": "designs/design_115.stl",
+  "K_sim": 0.0101489197
+ },
+ {
+  "K_pred": 0.012589084427580026,
+  "sd_lnK": 0.020738407274779123,
+  "Sa": 1.6276084657398542,
+  "porosity": 0.9355682702410911,
+  "req_K": 0.012589254117941675,
+  "req_Sa": 1.75,
+  "in_domain": true,
+  "angles_deg": [
+   87.7492,
+   80.0027,
+   105.0283,
+   104.951,
+   71.1441,
+   89.0353,
+   67.901,
+   27.52180000000001,
+   47.9254
+  ],
+  "level_set": 0.09181817571814256,
+  "weights": {
+   "cubic": 0.039273767624572326,
+   "cross": 0.17346783364900986,
+   "cubic_cross": -0.2551619299620743,
+   "octet_truss": -0.245196258095973,
+   "spherical_bcc": 0.2967604293776318,
+   "spherical_fcc": 0.014629955216970745,
+   "archimedean_cuboctahedron": 0.32685899513118555,
+   "archimedean_kelvin": 0.7138995285635054,
+   "tpms_gyroid": 0.24926148996921077,
+   "tpms_primitive": 0.27610912404767013
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    0.7138995285635054
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.32685899513118555
+   ],
+   [
+    "spherical_bcc",
+    0.2967604293776318
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_116.png",
+  "stl": "designs/design_116.stl",
+  "K_sim": 0.0128572845
+ },
+ {
+  "K_pred": 0.007937736899782473,
+  "sd_lnK": 0.0001453987581154239,
+  "Sa": 1.7793829791884537,
+  "porosity": 0.8850983396595882,
+  "req_K": 0.007943282347242814,
+  "req_Sa": 2.0,
+  "in_domain": true,
+  "angles_deg": [
+   101.0455,
+   102.6097,
+   77.1737,
+   98.7254,
+   105.4267,
+   99.6164,
+   44.0366,
+   70.8004,
+   21.5245
+  ],
+  "level_set": 0.1003447568099381,
+  "weights": {
+   "cubic": -0.19158846962948406,
+   "cross": -0.21426436972824875,
+   "cubic_cross": 0.2126282940872648,
+   "octet_truss": -0.14167208966578224,
+   "spherical_bcc": -0.24554799965728974,
+   "spherical_fcc": -0.14864805102011908,
+   "archimedean_cuboctahedron": 0.6307109476078837,
+   "archimedean_kelvin": 0.2005551637287041,
+   "tpms_gyroid": 0.5357640845275045,
+   "tpms_primitive": 0.21130777346137872
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    0.6307109476078837
+   ],
+   [
+    "tpms_gyroid",
+    0.5357640845275045
+   ],
+   [
+    "spherical_bcc",
+    -0.24554799965728974
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_117.png",
+  "stl": "designs/design_117.stl",
+  "K_sim": 0.0078785713
+ },
+ {
+  "K_pred": 0.01072130980365903,
+  "sd_lnK": 0.07186824887213275,
+  "Sa": 2.2609118847954535,
+  "porosity": 0.6904203589062949,
+  "req_K": 0.01,
+  "req_Sa": 2.0,
+  "in_domain": true,
+  "angles_deg": [
+   96.2349,
+   97.645,
+   56.8709,
+   81.1041,
+   76.2034,
+   46.4545,
+   68.1706,
+   100.5858,
+   274.1829
+  ],
+  "level_set": -0.11535493524240004,
+  "weights": {
+   "cubic": -0.10860489277788844,
+   "cross": -0.13224794645685883,
+   "cubic_cross": 0.5384654979236624,
+   "octet_truss": 0.12759136648002395,
+   "spherical_bcc": 0.1943966855775739,
+   "spherical_fcc": 0.5453878386043681,
+   "archimedean_cuboctahedron": 0.21336628668014343,
+   "archimedean_kelvin": -0.09785393500203825,
+   "tpms_gyroid": 0.038191342750972725,
+   "tpms_primitive": -0.5222008227291112
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.5453878386043681
+   ],
+   [
+    "cubic_cross",
+    0.5384654979236624
+   ],
+   [
+    "tpms_primitive",
+    -0.5222008227291112
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_118.png",
+  "stl": "designs/design_118.stl",
+  "K_sim": 0.0101347605
+ },
+ {
+  "K_pred": 0.00630557490522789,
+  "sd_lnK": 0.01601481678892927,
+  "Sa": 2.4058169181395304,
+  "porosity": 0.6136834395809687,
+  "req_K": 0.00630957344480193,
+  "req_Sa": 2.25,
+  "in_domain": true,
+  "angles_deg": [
+   87.6498,
+   70.3958,
+   101.7142,
+   79.0608,
+   119.1604,
+   94.6463,
+   164.5981,
+   15.8479,
+   246.6765
+  ],
+  "level_set": -0.17720603984230196,
+  "weights": {
+   "cubic": 0.04100722646653119,
+   "cross": 0.3352384020668598,
+   "cubic_cross": -0.1911000304016413,
+   "octet_truss": 0.17489645836061143,
+   "spherical_bcc": -0.44091320655414273,
+   "spherical_fcc": -0.06400992617044858,
+   "archimedean_cuboctahedron": -0.7593208115237164,
+   "archimedean_kelvin": 0.20122800430055804,
+   "tpms_gyroid": -0.02261647146330274,
+   "tpms_primitive": -0.05245562619123286
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.7593208115237164
+   ],
+   [
+    "spherical_bcc",
+    -0.44091320655414273
+   ],
+   [
+    "cross",
+    0.3352384020668598
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_119.png",
+  "stl": "designs/design_119.stl",
+  "K_sim": 0.0062145937
+ },
+ {
+  "K_pred": 0.008240788335953446,
+  "sd_lnK": 0.05329419306424603,
+  "Sa": 2.355620392883604,
+  "porosity": 0.6648369983496423,
+  "req_K": 0.007943282347242814,
+  "req_Sa": 2.25,
+  "in_domain": true,
+  "angles_deg": [
+   56.9587,
+   78.8211,
+   95.2844,
+   82.1916,
+   63.4817,
+   90.4588,
+   61.1675,
+   112.1159,
+   288.9923
+  ],
+  "level_set": 0.06553860518215995,
+  "weights": {
+   "cubic": 0.5452434248117055,
+   "cross": 0.16251949775298444,
+   "cubic_cross": -0.07574010444519438,
+   "octet_truss": 0.11125337848379842,
+   "spherical_bcc": 0.36222541292599736,
+   "spherical_fcc": -0.005812882038428349,
+   "archimedean_cuboctahedron": 0.3500695096847387,
+   "archimedean_kelvin": -0.23941179286665254,
+   "tpms_gyroid": 0.19172745831142304,
+   "tpms_primitive": -0.5570601557212583
+  },
+  "dominant": [
+   [
+    "tpms_primitive",
+    -0.5570601557212583
+   ],
+   [
+    "cubic",
+    0.5452434248117055
+   ],
+   [
+    "spherical_bcc",
+    0.36222541292599736
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_120.png",
+  "stl": "designs/design_120.stl",
+  "K_sim": 0.0081538234
+ },
+ {
+  "K_pred": 0.005069060177276934,
+  "sd_lnK": 0.010443683142791703,
+  "Sa": 2.5898956667354085,
+  "porosity": 0.6070088056838681,
+  "req_K": 0.005011872336272725,
+  "req_Sa": 2.5,
+  "in_domain": true,
+  "angles_deg": [
+   78.4657,
+   106.2061,
+   70.4034,
+   84.3685,
+   60.4427,
+   100.7935,
+   20.2586,
+   96.8166,
+   269.3339
+  ],
+  "level_set": 0.049967045735823036,
+  "weights": {
+   "cubic": 0.19995452855682602,
+   "cross": -0.2734571017924799,
+   "cubic_cross": 0.31556426298460205,
+   "octet_truss": 0.08697990086513205,
+   "spherical_bcc": 0.43513235633428826,
+   "spherical_fcc": -0.14369261979497325,
+   "archimedean_cuboctahedron": 0.707101576770874,
+   "archimedean_kelvin": -0.0309766370537259,
+   "tpms_gyroid": -0.003012591589432907,
+   "tpms_primitive": -0.25912176409109156
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    0.707101576770874
+   ],
+   [
+    "spherical_bcc",
+    0.43513235633428826
+   ],
+   [
+    "cubic_cross",
+    0.31556426298460205
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_121.png",
+  "stl": "designs/design_121.stl",
+  "K_sim": 0.0049894884
+ },
+ {
+  "K_pred": 0.006304081017951277,
+  "sd_lnK": 0.016094356222018442,
+  "Sa": 2.4060122459423727,
+  "porosity": 0.6136379898934201,
+  "req_K": 0.00630957344480193,
+  "req_Sa": 2.5,
+  "in_domain": true,
+  "angles_deg": [
+   87.6498,
+   70.3958,
+   101.71420000000002,
+   79.0608,
+   119.1604,
+   94.64630000000001,
+   164.5981,
+   15.847900000000001,
+   246.67650000000003
+  ],
+  "level_set": -0.17716417663624645,
+  "weights": {
+   "cubic": 0.04100722646653119,
+   "cross": 0.3352384020668598,
+   "cubic_cross": -0.1911000304016415,
+   "octet_truss": 0.17489645836061143,
+   "spherical_bcc": -0.44091320655414273,
+   "spherical_fcc": -0.06400992617044875,
+   "archimedean_cuboctahedron": -0.7593208115237164,
+   "archimedean_kelvin": 0.20122800430055804,
+   "tpms_gyroid": -0.022616471463302746,
+   "tpms_primitive": -0.052455626191232875
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.7593208115237164
+   ],
+   [
+    "spherical_bcc",
+    -0.44091320655414273
+   ],
+   [
+    "cross",
+    0.3352384020668598
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_122.png",
+  "stl": "designs/design_122.stl",
+  "K_sim": 0.0062157437
+ },
+ {
+  "K_pred": 0.0025087087738303177,
+  "sd_lnK": 0.004883910453884075,
+  "Sa": 2.6309540737571777,
+  "porosity": 0.46845935106303604,
+  "req_K": 0.0025118864315095794,
+  "req_Sa": 2.75,
+  "in_domain": true,
+  "angles_deg": [
+   54.4014,
+   83.1529,
+   95.7878,
+   131.1749,
+   88.8282,
+   85.2852,
+   76.5396,
+   112.6758,
+   209.5713
+  ],
+  "level_set": 0.15394605078764703,
+  "weights": {
+   "cubic": 0.58210310218391,
+   "cross": 0.09693972751190127,
+   "cubic_cross": -0.08141331335968416,
+   "octet_truss": -0.5287946988957829,
+   "spherical_bcc": 0.012363694350563857,
+   "spherical_fcc": 0.04968293454931786,
+   "archimedean_cuboctahedron": 0.14022254880374607,
+   "archimedean_kelvin": -0.2258556999788141,
+   "tpms_gyroid": -0.47015363975322394,
+   "tpms_primitive": -0.2667730237162923
+  },
+  "dominant": [
+   [
+    "cubic",
+    0.58210310218391
+   ],
+   [
+    "octet_truss",
+    -0.5287946988957829
+   ],
+   [
+    "tpms_gyroid",
+    -0.47015363975322394
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_123.png",
+  "stl": "designs/design_123.stl",
+  "K_sim": 0.0024409502
+ },
+ {
+  "K_pred": 0.003175562091285424,
+  "sd_lnK": 0.019677011920097128,
+  "Sa": 2.8472760258663063,
+  "porosity": 0.5362335880917406,
+  "req_K": 0.0031622776601683794,
+  "req_Sa": 2.75,
+  "in_domain": true,
+  "angles_deg": [
+   112.5762,
+   82.1868,
+   84.029,
+   98.69720000000001,
+   101.5171,
+   112.23090000000002,
+   148.3585,
+   92.56240000000001,
+   138.511
+  ],
+  "level_set": -0.17437940097176266,
+  "weights": {
+   "cubic": -0.3839117987363909,
+   "cross": 0.12552641439637713,
+   "cubic_cross": 0.09516190233741093,
+   "octet_truss": -0.13757838165057215,
+   "spherical_bcc": -0.17956909960230458,
+   "spherical_fcc": -0.33341746443445347,
+   "archimedean_cuboctahedron": -0.6944921625697267,
+   "archimedean_kelvin": -0.01913245353719892,
+   "tpms_gyroid": -0.32024812234100775,
+   "tpms_primitive": 0.2832220148430567
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.6944921625697267
+   ],
+   [
+    "cubic",
+    -0.3839117987363909
+   ],
+   [
+    "spherical_fcc",
+    -0.33341746443445347
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_124.png",
+  "stl": "designs/design_124.stl",
+  "K_sim": 0.0031226744
+ },
+ {
+  "K_pred": 0.003143443185297522,
+  "sd_lnK": 0.007599587366689171,
+  "Sa": 3.115277245655332,
+  "porosity": 0.5296164014520697,
+  "req_K": 0.0031622776601683794,
+  "req_Sa": 3.0,
+  "in_domain": true,
+  "angles_deg": [
+   65.1918,
+   119.7575,
+   92.9391,
+   85.331,
+   49.2772,
+   130.2296,
+   78.0694,
+   72.9508,
+   353.8416
+  ],
+  "level_set": 0.17587615622168093,
+  "weights": {
+   "cubic": 0.4195819965382072,
+   "cross": -0.45052752913137734,
+   "cubic_cross": -0.040405326328873885,
+   "octet_truss": 0.06405989180651266,
+   "spherical_bcc": 0.5117244073379099,
+   "spherical_fcc": -0.38393061746719453,
+   "archimedean_cuboctahedron": 0.093821847060395,
+   "archimedean_kelvin": 0.13018964612200434,
+   "tpms_gyroid": 0.42207709061996596,
+   "tpms_primitive": -0.04554220106994008
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    0.5117244073379099
+   ],
+   [
+    "cross",
+    -0.45052752913137734
+   ],
+   [
+    "tpms_gyroid",
+    0.42207709061996596
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_125.png",
+  "stl": "designs/design_125.stl",
+  "K_sim": 0.003144983
+ },
+ {
+  "K_pred": 0.003973095274490425,
+  "sd_lnK": 0.0019280856454256237,
+  "Sa": 3.001099312559977,
+  "porosity": 0.6259763076155955,
+  "req_K": 0.003981071705534973,
+  "req_Sa": 3.0,
+  "in_domain": true,
+  "angles_deg": [
+   109.8228,
+   61.8669,
+   77.4991,
+   81.4464,
+   119.016,
+   36.9411,
+   128.6608,
+   90.7715,
+   4.813
+  ],
+  "level_set": -0.1764931065673761,
+  "weights": {
+   "cubic": -0.339112302869585,
+   "cross": 0.44358183338638935,
+   "cubic_cross": 0.179571266582848,
+   "octet_truss": 0.12046509836416212,
+   "spherical_bcc": -0.3884915866386476,
+   "spherical_fcc": 0.5597941623402755,
+   "archimedean_cuboctahedron": -0.26296083263697123,
+   "archimedean_kelvin": -0.004425739451613064,
+   "tpms_gyroid": 0.3275006764934614,
+   "tpms_primitive": 0.027575833119581637
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.5597941623402755
+   ],
+   [
+    "cross",
+    0.44358183338638935
+   ],
+   [
+    "spherical_bcc",
+    -0.3884915866386476
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_126.png",
+  "stl": "designs/design_126.stl",
+  "K_sim": 0.0039773766
+ },
+ {
+  "K_pred": 0.0031996289627671854,
+  "sd_lnK": 0.032004045430633295,
+  "Sa": 3.3170326713782567,
+  "porosity": 0.6683886867007853,
+  "req_K": 0.0031622776601683794,
+  "req_Sa": 3.25,
+  "in_domain": true,
+  "angles_deg": [
+   75.10273496652489,
+   96.36023279053356,
+   90.85788466429757,
+   108.78074843418385,
+   82.78790065084861,
+   59.10603526362112,
+   39.11953290650673,
+   100.73474178486521,
+   173.94268554771674
+  ],
+  "level_set": -0.15292064121264856,
+  "weights": {
+   "cubic": 0.25708666370094985,
+   "cross": -0.10705569198788868,
+   "cubic_cross": -0.014380050427002205,
+   "octet_truss": -0.30917678194980364,
+   "spherical_bcc": 0.11414372195593477,
+   "spherical_fcc": 0.4631371395368839,
+   "archimedean_cuboctahedron": 0.6005173547619927,
+   "archimedean_kelvin": -0.09096445344969818,
+   "tpms_gyroid": -0.4771419158968411,
+   "tpms_primitive": 0.05063225716059913
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    0.6005173547619927
+   ],
+   [
+    "tpms_gyroid",
+    -0.4771419158968411
+   ],
+   [
+    "spherical_fcc",
+    0.4631371395368839
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_127.png",
+  "stl": "designs/design_127.stl",
+  "K_sim": 0.0031598046
+ },
+ {
+  "K_pred": 0.003968040324800528,
+  "sd_lnK": 0.005284300614092064,
+  "Sa": 3.1910389158359984,
+  "porosity": 0.5991740545935078,
+  "req_K": 0.003981071705534973,
+  "req_Sa": 3.25,
+  "in_domain": true,
+  "angles_deg": [
+   92.265,
+   100.1973,
+   64.343,
+   69.004,
+   80.0206,
+   97.2801,
+   47.6168,
+   53.7571,
+   240.1225
+  ],
+  "level_set": 0.05856542274197895,
+  "weights": {
+   "cubic": -0.03952141196062655,
+   "cross": -0.17690004514003455,
+   "cubic_cross": 0.4258103604081815,
+   "octet_truss": 0.31762484222688997,
+   "spherical_bcc": 0.14342056286553656,
+   "spherical_fcc": -0.10328853638032734,
+   "archimedean_cuboctahedron": 0.5450126518194748,
+   "archimedean_kelvin": 0.353080248765464,
+   "tpms_gyroid": -0.2399405317848554,
+   "tpms_primitive": -0.41764882076986115
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    0.5450126518194748
+   ],
+   [
+    "cubic_cross",
+    0.4258103604081815
+   ],
+   [
+    "tpms_primitive",
+    -0.41764882076986115
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_128.png",
+  "stl": "designs/design_128.stl",
+  "K_sim": 0.0039281775
+ },
+ {
+  "K_pred": 0.002031060029110745,
+  "sd_lnK": 0.004007641809817394,
+  "Sa": 3.4751995836242777,
+  "porosity": 0.7030786709345118,
+  "req_K": 0.001995262314968879,
+  "req_Sa": 3.5,
+  "in_domain": true,
+  "angles_deg": [
+   86.8229,
+   79.224,
+   94.8634,
+   112.7053,
+   117.7523,
+   68.0646,
+   59.293,
+   97.5524,
+   261.2164
+  ],
+  "level_set": -0.1783955256248222,
+  "weights": {
+   "cubic": 0.055422443342487984,
+   "cross": 0.18668246509705574,
+   "cubic_cross": -0.08315739204278826,
+   "octet_truss": -0.37723876700016695,
+   "spherical_bcc": -0.4198226466897798,
+   "spherical_fcc": 0.29805453910655005,
+   "archimedean_cuboctahedron": 0.37793683675545947,
+   "archimedean_kelvin": -0.08363613031242685,
+   "tpms_gyroid": -0.09632821546200701,
+   "tpms_primitive": -0.6234226719489645
+  },
+  "dominant": [
+   [
+    "tpms_primitive",
+    -0.6234226719489645
+   ],
+   [
+    "spherical_bcc",
+    -0.4198226466897798
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.37793683675545947
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_129.png",
+  "stl": "designs/design_129.stl",
+  "K_sim": 0.0020251067
+ },
+ {
+  "K_pred": 0.0025125137439148274,
+  "sd_lnK": 0.007722885311397736,
+  "Sa": 3.5678840057099137,
+  "porosity": 0.6035907307095618,
+  "req_K": 0.0025118864315095794,
+  "req_Sa": 3.5,
+  "in_domain": true,
+  "angles_deg": [
+   119.3552,
+   50.5172,
+   71.0989,
+   93.2622,
+   93.9142,
+   73.5291,
+   141.0681,
+   144.9492,
+   355.5719
+  ],
+  "level_set": -0.17823990050061783,
+  "weights": {
+   "cubic": -0.4902223950030717,
+   "cross": 0.5542021931298812,
+   "cubic_cross": 0.21791547283066595,
+   "octet_truss": -0.036216807294808175,
+   "spherical_bcc": -0.04337456028882245,
+   "spherical_fcc": 0.1797358913138589,
+   "archimedean_cuboctahedron": -0.47289059330740696,
+   "archimedean_kelvin": -0.3127294777855196,
+   "tpms_gyroid": 0.21873413932325292,
+   "tpms_primitive": -0.01693858940658898
+  },
+  "dominant": [
+   [
+    "cross",
+    0.5542021931298812
+   ],
+   [
+    "cubic",
+    -0.4902223950030717
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.47289059330740696
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_130.png",
+  "stl": "designs/design_130.stl",
+  "K_sim": 0.0025564204
+ },
+ {
+  "K_pred": 0.0015851145169416853,
+  "sd_lnK": 0.0029423468788716436,
+  "Sa": 3.774239972651716,
+  "porosity": 0.49010276405106357,
+  "req_K": 0.001584893192461114,
+  "req_Sa": 3.75,
+  "in_domain": true,
+  "angles_deg": [
+   77.676,
+   87.8835,
+   61.2414,
+   73.2727,
+   46.914,
+   46.5656,
+   115.5467,
+   129.6821,
+   81.5912
+  ],
+  "level_set": 0.13843836581502728,
+  "weights": {
+   "cubic": 0.21343963146707431,
+   "cross": 0.03608045318271402,
+   "cubic_cross": 0.46971288671540745,
+   "octet_truss": 0.2463334965230237,
+   "spherical_bcc": 0.5599012691796443,
+   "spherical_fcc": 0.4115630917395571,
+   "archimedean_cuboctahedron": -0.18745975089997044,
+   "archimedean_kelvin": -0.25042697568179273,
+   "tpms_gyroid": 0.0441384759687706,
+   "tpms_primitive": 0.2985878330289031
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    0.5599012691796443
+   ],
+   [
+    "cubic_cross",
+    0.46971288671540745
+   ],
+   [
+    "spherical_fcc",
+    0.4115630917395571
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_131.png",
+  "stl": "designs/design_131.stl",
+  "K_sim": 0.0016015295
+ },
+ {
+  "K_pred": 0.001980975217928678,
+  "sd_lnK": 0.020547295550555743,
+  "Sa": 3.7293794024973406,
+  "porosity": 0.507997026377276,
+  "req_K": 0.001995262314968879,
+  "req_Sa": 3.75,
+  "in_domain": true,
+  "angles_deg": [
+   93.201,
+   52.3515,
+   49.06,
+   63.8229,
+   57.5737,
+   77.1889,
+   72.5593,
+   120.7286,
+   219.2755
+  ],
+  "level_set": 0.09951327050164686,
+  "weights": {
+   "cubic": -0.05583893106338167,
+   "cross": 0.6098626055133999,
+   "cubic_cross": 0.5180142268707002,
+   "octet_truss": 0.2634394558849886,
+   "spherical_bcc": 0.2873681112921849,
+   "spherical_fcc": 0.10030526474268837,
+   "archimedean_cuboctahedron": 0.13220576951621515,
+   "archimedean_kelvin": -0.21502793970710687,
+   "tpms_gyroid": -0.28002449123143813,
+   "tpms_primitive": -0.22899750316642323
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6098626055133999
+   ],
+   [
+    "cubic_cross",
+    0.5180142268707002
+   ],
+   [
+    "spherical_bcc",
+    0.2873681112921849
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_132.png",
+  "stl": "designs/design_132.stl",
+  "K_sim": 0.0018505272
+ },
+ {
+  "K_pred": 0.00039755928494888737,
+  "sd_lnK": 0.01275971894363916,
+  "Sa": 4.010607514708674,
+  "porosity": 0.39332833601343087,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 4.0,
+  "in_domain": false,
+  "angles_deg": [
+   123.622105611262,
+   70.1298923410248,
+   83.34583892175826,
+   77.45023644495467,
+   95.61157162170603,
+   105.82214872948336,
+   99.57733565950511,
+   126.06447862216929,
+   142.958063441678
+  ],
+  "level_set": -0.13813301517840432,
+  "weights": {
+   "cubic": -0.5537128621394367,
+   "cross": 0.28302812532687704,
+   "cubic_cross": 0.09074640518512336,
+   "octet_truss": 0.16901869022164157,
+   "spherical_bcc": -0.07424463597669904,
+   "spherical_fcc": -0.20602524858363797,
+   "archimedean_cuboctahedron": -0.12095814872000953,
+   "archimedean_kelvin": -0.4220191542674897,
+   "tpms_gyroid": -0.4625435334918366,
+   "tpms_primitive": 0.34908263945124673
+  },
+  "dominant": [
+   [
+    "cubic",
+    -0.5537128621394367
+   ],
+   [
+    "tpms_gyroid",
+    -0.4625435334918366
+   ],
+   [
+    "archimedean_kelvin",
+    -0.4220191542674897
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_133.png",
+  "stl": "designs/design_133.stl",
+  "K_sim": 0.0004373492
+ },
+ {
+  "K_pred": 0.0005063937914140308,
+  "sd_lnK": 0.029431196015879433,
+  "Sa": 4.023408252968572,
+  "porosity": 0.422698120946447,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 4.0,
+  "in_domain": false,
+  "angles_deg": [
+   123.79640048349924,
+   70.18217441099468,
+   83.05935704917226,
+   77.5435328712136,
+   96.04468680871967,
+   105.83574681603471,
+   99.66178347657133,
+   125.86152713589456,
+   142.62030426670995
+  ],
+  "level_set": -0.1535924337614098,
+  "weights": {
+   "cubic": -0.5562434091208623,
+   "cross": 0.2817410329771979,
+   "cubic_cross": 0.09447382345556134,
+   "octet_truss": 0.16739730631977967,
+   "spherical_bcc": -0.07979994433404453,
+   "spherical_fcc": -0.20564042676840044,
+   "archimedean_cuboctahedron": -0.12167661334920524,
+   "archimedean_kelvin": -0.41869590941545437,
+   "tpms_gyroid": -0.46026877893902635,
+   "tpms_primitive": 0.35164367016131054
+  },
+  "dominant": [
+   [
+    "cubic",
+    -0.5562434091208623
+   ],
+   [
+    "tpms_gyroid",
+    -0.46026877893902635
+   ],
+   [
+    "archimedean_kelvin",
+    -0.41869590941545437
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_134.png",
+  "stl": "designs/design_134.stl",
+  "K_sim": 0.0005893692
+ },
+ {
+  "K_pred": 0.0006332431366425356,
+  "sd_lnK": 0.016962015644235554,
+  "Sa": 4.075424094866661,
+  "porosity": 0.4728372814012902,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 4.0,
+  "in_domain": false,
+  "angles_deg": [
+   71.5804,
+   106.3322,
+   113.1812,
+   97.5245,
+   62.4125,
+   90.9748,
+   88.8514,
+   63.4622,
+   98.3359
+  ],
+  "level_set": 0.16562007542298499,
+  "weights": {
+   "cubic": 0.3159736142795474,
+   "cross": -0.2667993155422117,
+   "cubic_cross": -0.3584026946563316,
+   "octet_truss": -0.10960191728728265,
+   "spherical_bcc": 0.38426745193106226,
+   "spherical_fcc": -0.012511554100384127,
+   "archimedean_cuboctahedron": 0.014739866640274952,
+   "archimedean_kelvin": 0.3284663035249726,
+   "tpms_gyroid": -0.09535293495388245,
+   "tpms_primitive": 0.6507658230665694
+  },
+  "dominant": [
+   [
+    "tpms_primitive",
+    0.6507658230665694
+   ],
+   [
+    "spherical_bcc",
+    0.38426745193106226
+   ],
+   [
+    "cubic_cross",
+    -0.3584026946563316
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_135.png",
+  "stl": "designs/design_135.stl",
+  "K_sim": 0.0006517973
+ },
+ {
+  "K_pred": 0.000798152781028979,
+  "sd_lnK": 0.008165547523373123,
+  "Sa": 4.135681257491663,
+  "porosity": 0.49571551324440044,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 4.0,
+  "in_domain": false,
+  "angles_deg": [
+   71.5804,
+   106.3322,
+   113.1812,
+   97.5245,
+   62.4125,
+   90.9748,
+   88.8514,
+   63.4622,
+   98.3359
+  ],
+  "level_set": 0.15241013090659777,
+  "weights": {
+   "cubic": 0.3159736142795474,
+   "cross": -0.2667993155422117,
+   "cubic_cross": -0.3584026946563316,
+   "octet_truss": -0.10960191728728265,
+   "spherical_bcc": 0.38426745193106226,
+   "spherical_fcc": -0.012511554100384127,
+   "archimedean_cuboctahedron": 0.014739866640274952,
+   "archimedean_kelvin": 0.3284663035249726,
+   "tpms_gyroid": -0.09535293495388245,
+   "tpms_primitive": 0.6507658230665694
+  },
+  "dominant": [
+   [
+    "tpms_primitive",
+    0.6507658230665694
+   ],
+   [
+    "spherical_bcc",
+    0.38426745193106226
+   ],
+   [
+    "cubic_cross",
+    -0.3584026946563316
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_136.png",
+  "stl": "designs/design_136.stl",
+  "K_sim": 0.0007892248
+ },
+ {
+  "K_pred": 0.0010142364705792543,
+  "sd_lnK": 0.005556083971245413,
+  "Sa": 4.005641140190231,
+  "porosity": 0.4881958286761553,
+  "req_K": 0.001,
+  "req_Sa": 4.0,
+  "in_domain": true,
+  "angles_deg": [
+   103.4693,
+   83.5435,
+   46.9393,
+   67.0136,
+   119.4702,
+   59.9953,
+   123.9935,
+   134.0778,
+   213.3541
+  ],
+  "level_set": -0.12160686770651812,
+  "weights": {
+   "cubic": -0.2329243189304766,
+   "cross": 0.10935592269087925,
+   "cubic_cross": 0.6597816606481504,
+   "octet_truss": 0.2757128917942768,
+   "spherical_bcc": -0.31976517444836433,
+   "spherical_fcc": 0.28297496970712316,
+   "archimedean_cuboctahedron": -0.27397755009475333,
+   "archimedean_kelvin": -0.2826278356742487,
+   "tpms_gyroid": -0.24380028333336307,
+   "tpms_primitive": -0.16047658868509437
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.6597816606481504
+   ],
+   [
+    "spherical_bcc",
+    -0.31976517444836433
+   ],
+   [
+    "spherical_fcc",
+    0.28297496970712316
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_137.png",
+  "stl": "designs/design_137.stl",
+  "K_sim": 0.0009805745
+ },
+ {
+  "K_pred": 0.0012596138052193367,
+  "sd_lnK": 0.012029531003609612,
+  "Sa": 4.015283188377253,
+  "porosity": 0.4805744426694326,
+  "req_K": 0.0012589254117941675,
+  "req_Sa": 4.0,
+  "in_domain": true,
+  "angles_deg": [
+   116.2823,
+   77.6315,
+   71.2165,
+   94.5561,
+   84.2352,
+   89.925,
+   108.309,
+   65.708,
+   357.4388
+  ],
+  "level_set": 0.06700206399034493,
+  "weights": {
+   "cubic": -0.44279422416024666,
+   "cross": 0.19205521545309995,
+   "cubic_cross": 0.28200565069759276,
+   "octet_truss": -0.06586516324429005,
+   "spherical_bcc": 0.08302273428829231,
+   "spherical_fcc": 0.0010764774927116796,
+   "archimedean_cuboctahedron": -0.2583399129869705,
+   "archimedean_kelvin": 0.32118485408247893,
+   "tpms_gyroid": 0.7108996469298164,
+   "tpms_primitive": -0.03179937360209061
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.7108996469298164
+   ],
+   [
+    "cubic",
+    -0.44279422416024666
+   ],
+   [
+    "archimedean_kelvin",
+    0.32118485408247893
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_138.png",
+  "stl": "designs/design_138.stl",
+  "K_sim": 0.0012085627
+ },
+ {
+  "K_pred": 0.0015939163176501216,
+  "sd_lnK": 0.011873224979447589,
+  "Sa": 3.8981532049265635,
+  "porosity": 0.5415570902705411,
+  "req_K": 0.001584893192461114,
+  "req_Sa": 4.0,
+  "in_domain": true,
+  "angles_deg": [
+   101.6699,
+   93.5411,
+   94.1927,
+   73.1276,
+   103.8227,
+   94.6194,
+   113.8552,
+   120.3724,
+   351.3802
+  ],
+  "level_set": -0.15032518783445542,
+  "weights": {
+   "cubic": -0.20227283846600982,
+   "cross": -0.06048779469506172,
+   "cubic_cross": -0.07146316268146287,
+   "octet_truss": 0.2829398120701656,
+   "spherical_bcc": -0.22288199172499187,
+   "spherical_fcc": -0.0729550033806791,
+   "archimedean_cuboctahedron": -0.36516523909836074,
+   "archimedean_kelvin": -0.41753184398321513,
+   "tpms_gyroid": 0.7044044951131578,
+   "tpms_primitive": -0.10678016932984248
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.7044044951131578
+   ],
+   [
+    "archimedean_kelvin",
+    -0.41753184398321513
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.36516523909836074
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_139.png",
+  "stl": "designs/design_139.stl",
+  "K_sim": 0.0015651807
+ },
+ {
+  "K_pred": 0.0003981106835162552,
+  "sd_lnK": 0.04351495952742418,
+  "Sa": 4.357647260998994,
+  "porosity": 0.6303952709095209,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 4.25,
+  "in_domain": false,
+  "angles_deg": [
+   76.05190042572279,
+   101.39216195250312,
+   73.37609608120114,
+   94.15118007648769,
+   109.56017559104777,
+   50.21371365166575,
+   62.52061732389925,
+   106.30750049698248,
+   187.9128214440429
+  ],
+  "level_set": -0.16293811196100905,
+  "weights": {
+   "cubic": 0.24104287027590368,
+   "cross": -0.1916991601595444,
+   "cubic_cross": 0.27218243900718575,
+   "octet_truss": -0.0659913184307404,
+   "spherical_bcc": -0.3044094898437599,
+   "spherical_fcc": 0.5482661084702714,
+   "archimedean_cuboctahedron": 0.30379117407511164,
+   "archimedean_kelvin": -0.16400814099880562,
+   "tpms_gyroid": -0.5552540991256691,
+   "tpms_primitive": -0.07717452242418375
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    -0.5552540991256691
+   ],
+   [
+    "spherical_fcc",
+    0.5482661084702714
+   ],
+   [
+    "spherical_bcc",
+    -0.3044094898437599
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_140.png",
+  "stl": "designs/design_140.stl",
+  "K_sim": 0.0004849326
+ },
+ {
+  "K_pred": 0.0004991147567786319,
+  "sd_lnK": 0.025748558176251705,
+  "Sa": 4.273448981948896,
+  "porosity": 0.4090262125402504,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 4.25,
+  "in_domain": false,
+  "angles_deg": [
+   83.6107,
+   77.7023,
+   106.6154,
+   45.0991,
+   79.3767,
+   100.3578,
+   93.8599,
+   123.2201,
+   185.6593
+  ],
+  "level_set": -0.05326262600191519,
+  "weights": {
+   "cubic": 0.11128334387619519,
+   "cross": 0.2116682169358926,
+   "cubic_cross": -0.2776493193741615,
+   "octet_truss": 0.6567833346542068,
+   "spherical_bcc": 0.1214982690480444,
+   "spherical_fcc": -0.11646438268129983,
+   "archimedean_cuboctahedron": -0.04289490384811013,
+   "archimedean_kelvin": -0.3483065006353417,
+   "tpms_gyroid": -0.5292684477454052,
+   "tpms_primitive": -0.05244833011320595
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.6567833346542068
+   ],
+   [
+    "tpms_gyroid",
+    -0.5292684477454052
+   ],
+   [
+    "archimedean_kelvin",
+    -0.3483065006353417
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_141.png",
+  "stl": "designs/design_141.stl",
+  "K_sim": 0.0004924672
+ },
+ {
+  "K_pred": 0.0006273696703521574,
+  "sd_lnK": 0.020484814658156176,
+  "Sa": 4.257684574992857,
+  "porosity": 0.3693692987258548,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 4.25,
+  "in_domain": false,
+  "angles_deg": [
+   105.7501,
+   56.0258,
+   92.2831,
+   64.1396,
+   85.6821,
+   101.9699,
+   47.528,
+   114.7269,
+   274.3974
+  ],
+  "level_set": 0.18525257999241607,
+  "weights": {
+   "cubic": -0.27144212966593867,
+   "cross": 0.5378385232975923,
+   "cubic_cross": -0.0317960921633167,
+   "octet_truss": 0.34786216919070123,
+   "spherical_bcc": 0.05403248831342419,
+   "spherical_fcc": -0.14841776862140313,
+   "archimedean_cuboctahedron": 0.47270065141646683,
+   "archimedean_kelvin": -0.21599367631975602,
+   "tpms_gyroid": 0.03596182671892089,
+   "tpms_primitive": -0.4676430711472511
+  },
+  "dominant": [
+   [
+    "cross",
+    0.5378385232975923
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.47270065141646683
+   ],
+   [
+    "tpms_primitive",
+    -0.4676430711472511
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_142.png",
+  "stl": "designs/design_142.stl",
+  "K_sim": 0.0006251299
+ },
+ {
+  "K_pred": 0.0007949152089530665,
+  "sd_lnK": 0.004364784149896595,
+  "Sa": 4.275748318599893,
+  "porosity": 0.512579070385371,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 4.25,
+  "in_domain": false,
+  "angles_deg": [
+   60.7862,
+   90.5486,
+   74.8354,
+   106.9928,
+   111.6125,
+   39.0528,
+   77.4622,
+   93.2375,
+   158.1156
+  ],
+  "level_set": 0.1681177412698243,
+  "weights": {
+   "cubic": 0.48806989301419496,
+   "cross": -0.008356867871609493,
+   "cubic_cross": 0.22830900399903895,
+   "octet_truss": -0.24618491395559022,
+   "spherical_bcc": -0.2967233036057883,
+   "spherical_fcc": 0.581616706998167,
+   "archimedean_cuboctahedron": 0.10243570953853752,
+   "archimedean_kelvin": -0.026013461720535654,
+   "tpms_gyroid": -0.4267438844260589,
+   "tpms_primitive": 0.17141498968765503
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.581616706998167
+   ],
+   [
+    "cubic",
+    0.48806989301419496
+   ],
+   [
+    "tpms_gyroid",
+    -0.4267438844260589
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_143.png",
+  "stl": "designs/design_143.stl",
+  "K_sim": 0.0007930998
+ },
+ {
+  "K_pred": 0.0009997997023534484,
+  "sd_lnK": 0.0012128837088977394,
+  "Sa": 4.220884917862707,
+  "porosity": 0.5410060782271029,
+  "req_K": 0.001,
+  "req_Sa": 4.25,
+  "in_domain": false,
+  "angles_deg": [
+   85.1241,
+   111.8626,
+   88.1105,
+   123.2603,
+   88.5136,
+   42.4834,
+   55.8837,
+   100.1638,
+   106.5768
+  ],
+  "level_set": -0.13666785075909535,
+  "weights": {
+   "cubic": 0.08499782850122008,
+   "cross": -0.37103445529624857,
+   "cubic_cross": 0.030489916154012427,
+   "octet_truss": -0.506881484975968,
+   "spherical_bcc": 0.0200466841019077,
+   "spherical_fcc": 0.5697419359125734,
+   "archimedean_cuboctahedron": 0.2926467868242665,
+   "archimedean_kelvin": -0.07622715313296596,
+   "tpms_gyroid": -0.12130795237976877,
+   "tpms_primitive": 0.40752207821145914
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.5697419359125734
+   ],
+   [
+    "octet_truss",
+    -0.506881484975968
+   ],
+   [
+    "tpms_primitive",
+    0.40752207821145914
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_144.png",
+  "stl": "designs/design_144.stl",
+  "K_sim": 0.0009973532
+ },
+ {
+  "K_pred": 0.0012453816036330219,
+  "sd_lnK": 0.020042441851096226,
+  "Sa": 4.2372957753076115,
+  "porosity": 0.6277865048902278,
+  "req_K": 0.0012589254117941675,
+  "req_Sa": 4.25,
+  "in_domain": true,
+  "angles_deg": [
+   101.155,
+   95.2168,
+   97.1981,
+   133.0675,
+   97.4649,
+   72.1404,
+   43.7156,
+   25.8082,
+   132.4774
+  ],
+  "level_set": -0.15041620061516078,
+  "weights": {
+   "cubic": -0.19346385101503982,
+   "cross": -0.08920678341410546,
+   "cubic_cross": -0.12242386938512818,
+   "octet_truss": -0.6619252213183083,
+   "spherical_bcc": -0.09200244302998299,
+   "spherical_fcc": 0.21533974929841265,
+   "archimedean_cuboctahedron": 0.48304442791622926,
+   "archimedean_kelvin": 0.4157915284960567,
+   "tpms_gyroid": -0.13578574503799312,
+   "tpms_primitive": 0.148301535777298
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.6619252213183083
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.48304442791622926
+   ],
+   [
+    "archimedean_kelvin",
+    0.4157915284960567
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_145.png",
+  "stl": "designs/design_145.stl",
+  "K_sim": 0.0012756325
+ },
+ {
+  "K_pred": 0.0003981054777680156,
+  "sd_lnK": 0.00113706536988997,
+  "Sa": 4.473420030549063,
+  "porosity": 0.3919374485031525,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 4.5,
+  "in_domain": false,
+  "angles_deg": [
+   69.8777,
+   64.7814,
+   90.3928,
+   80.0916,
+   87.6163,
+   66.2461,
+   150.5537,
+   169.4794,
+   156.5663
+  ],
+  "level_set": 0.06709244137343848,
+  "weights": {
+   "cubic": 0.34402517194014287,
+   "cross": 0.40006568946218235,
+   "cubic_cross": -0.005823605387187019,
+   "octet_truss": 0.14616733839932164,
+   "spherical_bcc": 0.03480272709482853,
+   "spherical_fcc": 0.33676953901068657,
+   "archimedean_cuboctahedron": -0.6663714186544297,
+   "archimedean_kelvin": -0.36986675483935544,
+   "tpms_gyroid": -0.06302295761756715,
+   "tpms_primitive": 0.027316490473155475
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.6663714186544297
+   ],
+   [
+    "cross",
+    0.40006568946218235
+   ],
+   [
+    "archimedean_kelvin",
+    -0.36986675483935544
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_146.png",
+  "stl": "designs/design_146.stl",
+  "K_sim": 0.0003970402
+ },
+ {
+  "K_pred": 0.0005304882688931915,
+  "sd_lnK": 0.004204196337615698,
+  "Sa": 4.519169431468856,
+  "porosity": 0.4013725105850231,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 4.5,
+  "in_domain": false,
+  "angles_deg": [
+   115.4734,
+   79.3307,
+   60.2367,
+   80.4424,
+   56.9236,
+   87.0559,
+   50.1335,
+   101.8265,
+   74.3859
+  ],
+  "level_set": 0.199,
+  "weights": {
+   "cubic": -0.43009201836743616,
+   "cross": 0.16714170547082502,
+   "cubic_cross": 0.44041106663769153,
+   "octet_truss": 0.12787406220264994,
+   "spherical_bcc": 0.41447739028620934,
+   "spherical_fcc": 0.03268550617154082,
+   "archimedean_cuboctahedron": 0.4073816979156704,
+   "archimedean_kelvin": -0.09997448920129999,
+   "tpms_gyroid": 0.12850829114653428,
+   "tpms_primitive": 0.4598280614256793
+  },
+  "dominant": [
+   [
+    "tpms_primitive",
+    0.4598280614256793
+   ],
+   [
+    "cubic_cross",
+    0.44041106663769153
+   ],
+   [
+    "cubic",
+    -0.43009201836743616
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_147.png",
+  "stl": "designs/design_147.stl",
+  "K_sim": 0.0005298565
+ },
+ {
+  "K_pred": 0.0006310664673860538,
+  "sd_lnK": 0.019142155398344386,
+  "Sa": 4.489149535176402,
+  "porosity": 0.4197822169834401,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 4.5,
+  "in_domain": false,
+  "angles_deg": [
+   128.4226,
+   85.9649,
+   77.9678,
+   83.6113,
+   117.3409,
+   108.059,
+   52.0888,
+   158.7597,
+   37.2517
+  ],
+  "level_set": -0.10655672325682086,
+  "weights": {
+   "cubic": -0.6214568554533645,
+   "cross": 0.05512936625972024,
+   "cubic_cross": 0.16291388069720716,
+   "octet_truss": 0.08505003355176496,
+   "spherical_bcc": -0.3488675751454117,
+   "spherical_fcc": -0.2091656791548942,
+   "archimedean_cuboctahedron": 0.39416125687703896,
+   "archimedean_kelvin": -0.47173728015970295,
+   "tpms_gyroid": 0.14594897559821066,
+   "tpms_primitive": 0.11098901448855927
+  },
+  "dominant": [
+   [
+    "cubic",
+    -0.6214568554533645
+   ],
+   [
+    "archimedean_kelvin",
+    -0.47173728015970295
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.39416125687703896
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_148.png",
+  "stl": "designs/design_148.stl",
+  "K_sim": 0.0006405033
+ },
+ {
+  "K_pred": 0.0007910425372692541,
+  "sd_lnK": 0.010151871287304317,
+  "Sa": 4.52907632541064,
+  "porosity": 0.44877038722950036,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 4.5,
+  "in_domain": false,
+  "angles_deg": [
+   128.4226,
+   85.9649,
+   77.9678,
+   83.6113,
+   117.3409,
+   108.059,
+   52.0888,
+   158.7597,
+   37.2517
+  ],
+  "level_set": -0.12191481974291242,
+  "weights": {
+   "cubic": -0.6214568554533645,
+   "cross": 0.05512936625972024,
+   "cubic_cross": 0.16291388069720716,
+   "octet_truss": 0.08505003355176496,
+   "spherical_bcc": -0.3488675751454117,
+   "spherical_fcc": -0.2091656791548942,
+   "archimedean_cuboctahedron": 0.39416125687703896,
+   "archimedean_kelvin": -0.47173728015970295,
+   "tpms_gyroid": 0.14594897559821066,
+   "tpms_primitive": 0.11098901448855927
+  },
+  "dominant": [
+   [
+    "cubic",
+    -0.6214568554533645
+   ],
+   [
+    "archimedean_kelvin",
+    -0.47173728015970295
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.39416125687703896
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_149.png",
+  "stl": "designs/design_149.stl",
+  "K_sim": 0.0007782869
+ },
+ {
+  "K_pred": 0.0009979937288863978,
+  "sd_lnK": 0.011286773811461677,
+  "Sa": 4.496692464359935,
+  "porosity": 0.4822801726657142,
+  "req_K": 0.001,
+  "req_Sa": 4.5,
+  "in_domain": false,
+  "angles_deg": [
+   92.9904,
+   72.0954,
+   64.1805,
+   42.3946,
+   66.326,
+   82.6229,
+   72.6824,
+   91.9524,
+   199.0394
+  ],
+  "level_set": 0.1716884320062715,
+  "weights": {
+   "cubic": -0.05216863352456316,
+   "cross": 0.30701438100364425,
+   "cubic_cross": 0.4138799344138986,
+   "octet_truss": 0.6317354651040044,
+   "spherical_bcc": 0.23158153028791997,
+   "spherical_fcc": 0.06782157703578875,
+   "archimedean_cuboctahedron": 0.15592939630665892,
+   "archimedean_kelvin": -0.017037691999976155,
+   "tpms_gyroid": -0.4724583988319678,
+   "tpms_primitive": -0.16304396910733956
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.6317354651040044
+   ],
+   [
+    "tpms_gyroid",
+    -0.4724583988319678
+   ],
+   [
+    "cubic_cross",
+    0.4138799344138986
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_150.png",
+  "stl": "designs/design_150.stl",
+  "K_sim": 0.0009643663
+ },
+ {
+  "K_pred": 0.0012633577268317097,
+  "sd_lnK": 0.0071629649185244535,
+  "Sa": 4.590862728047657,
+  "porosity": 0.5322548261270663,
+  "req_K": 0.0012589254117941675,
+  "req_Sa": 4.5,
+  "in_domain": true,
+  "angles_deg": [
+   95.0523,
+   92.3594,
+   55.18,
+   69.7529,
+   99.5039,
+   145.7711,
+   167.321,
+   58.4698,
+   182.9055
+  ],
+  "level_set": 0.17894774258100335,
+  "weights": {
+   "cubic": -0.08806504000337707,
+   "cross": -0.04100771354952364,
+   "cubic_cross": 0.5682994930983176,
+   "octet_truss": 0.28276205113619696,
+   "spherical_bcc": -0.12657358490834597,
+   "spherical_fcc": -0.6251062618024668,
+   "archimedean_cuboctahedron": -0.4149123645851538,
+   "archimedean_kelvin": 0.04881444514855815,
+   "tpms_gyroid": -0.07946149021430098,
+   "tpms_primitive": -0.004032992809686323
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    -0.6251062618024668
+   ],
+   [
+    "cubic_cross",
+    0.5682994930983176
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.4149123645851538
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_151.png",
+  "stl": "designs/design_151.stl",
+  "K_sim": 0.0012793846
+ },
+ {
+  "K_pred": 0.00039628656428360913,
+  "sd_lnK": 0.004573646031404718,
+  "Sa": 4.834090984014892,
+  "porosity": 0.38255318778948255,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 4.75,
+  "in_domain": false,
+  "angles_deg": [
+   103.3407,
+   99.8398,
+   74.7948,
+   125.6795,
+   78.444,
+   67.4499,
+   78.2523,
+   155.8874,
+   59.726
+  ],
+  "level_set": -0.1963083689389155,
+  "weights": {
+   "cubic": -0.23074097573342495,
+   "cross": -0.16628242539987959,
+   "cubic_cross": 0.25144514904909465,
+   "octet_truss": -0.5395884989553563,
+   "spherical_bcc": 0.15054150394880678,
+   "spherical_fcc": 0.2823457492723131,
+   "archimedean_cuboctahedron": 0.13844165303085484,
+   "archimedean_kelvin": -0.6076303026976805,
+   "tpms_gyroid": 0.13710806666401054,
+   "tpms_primitive": 0.2348769494809124
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    -0.6076303026976805
+   ],
+   [
+    "octet_truss",
+    -0.5395884989553563
+   ],
+   [
+    "spherical_fcc",
+    0.2823457492723131
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_152.png",
+  "stl": "designs/design_152.stl",
+  "K_sim": 0.0003962923
+ },
+ {
+  "K_pred": 0.0005017049154123279,
+  "sd_lnK": 0.016473887964257056,
+  "Sa": 4.731783129842979,
+  "porosity": 0.5135551982731996,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 4.75,
+  "in_domain": false,
+  "angles_deg": [
+   80.476,
+   84.4011,
+   74.9119,
+   76.8005,
+   95.7737,
+   132.7141,
+   138.8549,
+   103.3186,
+   253.5654
+  ],
+  "level_set": -0.004857509993011393,
+  "weights": {
+   "cubic": 0.1654607257156843,
+   "cross": 0.09621901050498935,
+   "cubic_cross": 0.25549132672226793,
+   "octet_truss": 0.21639447093558525,
+   "spherical_bcc": -0.09281710299106116,
+   "spherical_fcc": -0.6226882270709003,
+   "archimedean_cuboctahedron": -0.5079049769837132,
+   "archimedean_kelvin": -0.10223127033012738,
+   "tpms_gyroid": -0.12217718409623174,
+   "tpms_primitive": -0.41419881681278004
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    -0.6226882270709003
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.5079049769837132
+   ],
+   [
+    "tpms_primitive",
+    -0.41419881681278004
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_153.png",
+  "stl": "designs/design_153.stl",
+  "K_sim": 0.0004989276
+ },
+ {
+  "K_pred": 0.0006301748996677074,
+  "sd_lnK": 0.0002732810522747187,
+  "Sa": 4.762396676582932,
+  "porosity": 0.4507211178665974,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 4.75,
+  "in_domain": false,
+  "angles_deg": [
+   95.128,
+   94.9784,
+   48.0975,
+   53.6102,
+   93.8093,
+   60.4352,
+   80.2923,
+   121.1347,
+   179.4854
+  ],
+  "level_set": -0.08966506703777333,
+  "weights": {
+   "cubic": -0.08938104372233836,
+   "cross": -0.08643284273208335,
+   "cubic_cross": 0.66268245784403,
+   "octet_truss": 0.4381380791189897,
+   "spherical_bcc": -0.039495957190570516,
+   "spherical_fcc": 0.292681568434442,
+   "archimedean_cuboctahedron": 0.08700053069530968,
+   "archimedean_kelvin": -0.26295318198037004,
+   "tpms_gyroid": -0.43528863042831,
+   "tpms_primitive": 0.003909634434115109
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.66268245784403
+   ],
+   [
+    "octet_truss",
+    0.4381380791189897
+   ],
+   [
+    "tpms_gyroid",
+    -0.43528863042831
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_154.png",
+  "stl": "designs/design_154.stl",
+  "K_sim": 0.0006254911
+ },
+ {
+  "K_pred": 0.0007934100444360915,
+  "sd_lnK": 0.027719152555961746,
+  "Sa": 4.745942280912024,
+  "porosity": 0.46915660998707054,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 4.75,
+  "in_domain": false,
+  "angles_deg": [
+   108.8059,
+   70.4211,
+   93.4147,
+   86.8686,
+   126.5079,
+   60.4978,
+   65.4887,
+   66.9392,
+   235.2196
+  ],
+  "level_set": -0.15591309651634816,
+  "weights": {
+   "cubic": -0.3223631741857876,
+   "cross": 0.3172154190960544,
+   "cubic_cross": -0.05312280233844608,
+   "octet_truss": 0.04863356744263056,
+   "spherical_bcc": -0.5288786216146323,
+   "spherical_fcc": 0.3518764528887328,
+   "archimedean_cuboctahedron": 0.25800261420654325,
+   "archimedean_kelvin": 0.22164362032701113,
+   "tpms_gyroid": -0.29698030416183635,
+   "tpms_primitive": -0.42761071885350377
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    -0.5288786216146323
+   ],
+   [
+    "tpms_primitive",
+    -0.42761071885350377
+   ],
+   [
+    "spherical_fcc",
+    0.3518764528887328
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_155.png",
+  "stl": "designs/design_155.stl",
+  "K_sim": 0.0008298936
+ },
+ {
+  "K_pred": 0.0010034647544360795,
+  "sd_lnK": 0.005008883421355687,
+  "Sa": 4.760537833740679,
+  "porosity": 0.49380944169142593,
+  "req_K": 0.001,
+  "req_Sa": 4.75,
+  "in_domain": true,
+  "angles_deg": [
+   108.8059,
+   70.4211,
+   93.4147,
+   86.8686,
+   126.5079,
+   60.4978,
+   65.4887,
+   66.9392,
+   235.2196
+  ],
+  "level_set": -0.17311996326418458,
+  "weights": {
+   "cubic": -0.3223631741857876,
+   "cross": 0.3172154190960544,
+   "cubic_cross": -0.05312280233844608,
+   "octet_truss": 0.04863356744263056,
+   "spherical_bcc": -0.5288786216146323,
+   "spherical_fcc": 0.3518764528887328,
+   "archimedean_cuboctahedron": 0.25800261420654325,
+   "archimedean_kelvin": 0.22164362032701113,
+   "tpms_gyroid": -0.29698030416183635,
+   "tpms_primitive": -0.42761071885350377
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    -0.5288786216146323
+   ],
+   [
+    "tpms_primitive",
+    -0.42761071885350377
+   ],
+   [
+    "spherical_fcc",
+    0.3518764528887328
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_156.png",
+  "stl": "designs/design_156.stl",
+  "K_sim": 0.0009819176
+ },
+ {
+  "K_pred": 0.0012546157094469306,
+  "sd_lnK": 0.02781503614257336,
+  "Sa": 4.698625547907439,
+  "porosity": 0.587202103066484,
+  "req_K": 0.0012589254117941675,
+  "req_Sa": 4.75,
+  "in_domain": true,
+  "angles_deg": [
+   80.5906,
+   79.1849,
+   104.4609,
+   126.3119,
+   68.992,
+   111.9606,
+   115.2785,
+   7.4232,
+   117.4464
+  ],
+  "level_set": 0.18226642724846726,
+  "weights": {
+   "cubic": 0.16348781800862439,
+   "cross": 0.1851155522273796,
+   "cubic_cross": -0.24198349808997288,
+   "octet_truss": -0.5556559700404281,
+   "spherical_bcc": 0.27106226689095475,
+   "spherical_fcc": -0.2639647474941409,
+   "archimedean_cuboctahedron": -0.27953976604225506,
+   "archimedean_kelvin": 0.5869846136197957,
+   "tpms_gyroid": -0.03524999207502059,
+   "tpms_primitive": 0.0678695475052322
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    0.5869846136197957
+   ],
+   [
+    "octet_truss",
+    -0.5556559700404281
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.27953976604225506
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_157.png",
+  "stl": "designs/design_157.stl",
+  "K_sim": 0.0013375109
+ },
+ {
+  "K_pred": 0.00040591637471460405,
+  "sd_lnK": 0.019254859277245722,
+  "Sa": 4.947310858267416,
+  "porosity": 0.4059386981710337,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 5.0,
+  "in_domain": false,
+  "angles_deg": [
+   88.5658,
+   90.083,
+   74.934,
+   46.7047,
+   99.636,
+   34.5441,
+   35.119,
+   98.1857,
+   312.6346
+  ],
+  "level_set": 0.199,
+  "weights": {
+   "cubic": 0.02502889818737014,
+   "cross": -0.0014481689596280128,
+   "cubic_cross": 0.25984983791001115,
+   "octet_truss": 0.6619789622202912,
+   "spherical_bcc": -0.11760537799110246,
+   "spherical_fcc": 0.5705516569453875,
+   "archimedean_cuboctahedron": 0.3212748365818555,
+   "archimedean_kelvin": -0.032171892993679646,
+   "tpms_gyroid": 0.15148463807841916,
+   "tpms_primitive": -0.16453877144696424
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.6619789622202912
+   ],
+   [
+    "spherical_fcc",
+    0.5705516569453875
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.3212748365818555
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_158.png",
+  "stl": "designs/design_158.stl",
+  "K_sim": 0.0004048007
+ },
+ {
+  "K_pred": 0.000500726452021221,
+  "sd_lnK": 0.004056487384622145,
+  "Sa": 4.995733490322863,
+  "porosity": 0.3913171198766122,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 5.0,
+  "in_domain": false,
+  "angles_deg": [
+   105.9196,
+   99.7101,
+   71.7117,
+   103.9721,
+   106.6837,
+   116.0161,
+   118.5435,
+   155.2903,
+   110.6172
+  ],
+  "level_set": -0.11767830933184406,
+  "weights": {
+   "cubic": -0.2742881994835317,
+   "cross": -0.16219448823006133,
+   "cubic_cross": 0.2974404846283498,
+   "octet_truss": -0.21730284839609568,
+   "spherical_bcc": -0.2507328144785615,
+   "spherical_fcc": -0.36695285529425087,
+   "archimedean_cuboctahedron": -0.3592431221020445,
+   "archimedean_kelvin": -0.5999750161767947,
+   "tpms_gyroid": -0.09721427986457752,
+   "tpms_primitive": 0.25839884385647793
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    -0.5999750161767947
+   ],
+   [
+    "spherical_fcc",
+    -0.36695285529425087
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.3592431221020445
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_159.png",
+  "stl": "designs/design_159.stl",
+  "K_sim": 0.0005013118
+ },
+ {
+  "K_pred": 0.0006286344619642973,
+  "sd_lnK": 0.0172406441579879,
+  "Sa": 4.981034349381666,
+  "porosity": 0.4888321669202317,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 5.0,
+  "in_domain": false,
+  "angles_deg": [
+   66.6615,
+   89.2432,
+   119.7513,
+   83.308,
+   80.0256,
+   33.5395,
+   90.3298,
+   121.9411,
+   43.2805
+  ],
+  "level_set": 0.08504158628977584,
+  "weights": {
+   "cubic": 0.39616256488259943,
+   "cross": 0.012127572342203715,
+   "cubic_cross": -0.4555946017425609,
+   "octet_truss": 0.09288575532725674,
+   "spherical_bcc": 0.1371206885398152,
+   "spherical_fcc": 0.6498731236835119,
+   "archimedean_cuboctahedron": -0.002479633170716251,
+   "archimedean_kelvin": -0.22790247181413148,
+   "tpms_gyroid": 0.266126912944584,
+   "tpms_primitive": 0.2506143658096684
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.6498731236835119
+   ],
+   [
+    "cubic_cross",
+    -0.4555946017425609
+   ],
+   [
+    "cubic",
+    0.39616256488259943
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_160.png",
+  "stl": "designs/design_160.stl",
+  "K_sim": 0.000630692
+ },
+ {
+  "K_pred": 0.0007953262242315814,
+  "sd_lnK": 0.021137596916889764,
+  "Sa": 5.001986323621221,
+  "porosity": 0.5291853379408546,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 5.0,
+  "in_domain": false,
+  "angles_deg": [
+   85.2294,
+   105.0163,
+   68.5951,
+   61.7513,
+   81.4368,
+   137.9065,
+   147.0801,
+   154.4337,
+   94.9309
+  ],
+  "level_set": -0.008714702471173081,
+  "weights": {
+   "cubic": 0.08316650514642795,
+   "cross": -0.2581962418595158,
+   "cubic_cross": 0.3512727765799835,
+   "octet_truss": 0.42413183463160126,
+   "spherical_bcc": 0.11754047301403313,
+   "spherical_fcc": -0.5792388321671914,
+   "archimedean_cuboctahedron": -0.43924334777409496,
+   "archimedean_kelvin": -0.25653150194317714,
+   "tpms_gyroid": -0.010548634468375472,
+   "tpms_primitive": 0.12226964123703926
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    -0.5792388321671914
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.43924334777409496
+   ],
+   [
+    "octet_truss",
+    0.42413183463160126
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_161.png",
+  "stl": "designs/design_161.stl",
+  "K_sim": 0.0007940098
+ },
+ {
+  "K_pred": 0.0009980766068611526,
+  "sd_lnK": 0.0022663020915694295,
+  "Sa": 5.029433112946361,
+  "porosity": 0.548252719946164,
+  "req_K": 0.001,
+  "req_Sa": 5.0,
+  "in_domain": false,
+  "angles_deg": [
+   72.119,
+   101.9422,
+   89.8365,
+   105.3995,
+   68.3624,
+   101.0645,
+   115.3877,
+   102.0681,
+   7.3812
+  ],
+  "level_set": 0.12218434123685211,
+  "weights": {
+   "cubic": 0.3070410402517317,
+   "cross": -0.19692958949983325,
+   "cubic_cross": 0.0026569916657214533,
+   "octet_truss": -0.2472500793895933,
+   "spherical_bcc": 0.3310006723207239,
+   "spherical_fcc": -0.16013529010689823,
+   "archimedean_cuboctahedron": -0.35109692978735285,
+   "archimedean_kelvin": -0.1546768673011267,
+   "tpms_gyroid": 0.7174730144994684,
+   "tpms_primitive": 0.09294409547759215
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.7174730144994684
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.35109692978735285
+   ],
+   [
+    "spherical_bcc",
+    0.3310006723207239
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_162.png",
+  "stl": "designs/design_162.stl",
+  "K_sim": 0.0009977477
+ },
+ {
+  "K_pred": 0.000397507300274043,
+  "sd_lnK": 0.00989642339091842,
+  "Sa": 5.267023880531497,
+  "porosity": 0.4174181678554981,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 5.25,
+  "in_domain": false,
+  "angles_deg": [
+   89.9278841722343,
+   103.34047764307822,
+   68.33033337536959,
+   125.16562024265482,
+   52.418384193089324,
+   43.34585988419943,
+   97.36020274344563,
+   100.78375267732204,
+   323.5943789055284
+  ],
+  "level_set": -0.14915093099139265,
+  "weights": {
+   "cubic": 0.0012586583049803987,
+   "cross": -0.23073701682608452,
+   "cubic_cross": 0.3592905899026798,
+   "octet_truss": -0.5207957923683829,
+   "spherical_bcc": 0.45084135542889225,
+   "spherical_fcc": 0.4260207956782355,
+   "archimedean_cuboctahedron": -0.05151249237414393,
+   "archimedean_kelvin": -0.07461522889358359,
+   "tpms_gyroid": 0.31529452315427525,
+   "tpms_primitive": -0.23250291999122402
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.5207957923683829
+   ],
+   [
+    "spherical_bcc",
+    0.45084135542889225
+   ],
+   [
+    "spherical_fcc",
+    0.4260207956782355
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_163.png",
+  "stl": "designs/design_163.stl",
+  "K_sim": 0.000405586
+ },
+ {
+  "K_pred": 0.000501770009020837,
+  "sd_lnK": 0.0018405710854510788,
+  "Sa": 5.281597529332716,
+  "porosity": 0.4176580993302923,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 5.25,
+  "in_domain": false,
+  "angles_deg": [
+   63.8178,
+   126.4411,
+   97.6276,
+   117.8475,
+   102.3641,
+   75.9813,
+   149.8577,
+   48.7217,
+   320.3206
+  ],
+  "level_set": 0.007238231759755671,
+  "weights": {
+   "cubic": 0.4412270814825686,
+   "cross": -0.5330494279786891,
+   "cubic_cross": -0.09582400391684195,
+   "octet_truss": -0.33424201849371626,
+   "spherical_bcc": -0.13547036638590057,
+   "spherical_fcc": 0.14970358633287992,
+   "archimedean_cuboctahedron": -0.5185179303232998,
+   "archimedean_kelvin": 0.19863157507182483,
+   "tpms_gyroid": 0.1741442631602133,
+   "tpms_primitive": -0.14447161742368644
+  },
+  "dominant": [
+   [
+    "cross",
+    -0.5330494279786891
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.5185179303232998
+   ],
+   [
+    "cubic",
+    0.4412270814825686
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_164.png",
+  "stl": "designs/design_164.stl",
+  "K_sim": 0.00050042
+ },
+ {
+  "K_pred": 0.0006313418801630235,
+  "sd_lnK": 0.004839856887621837,
+  "Sa": 5.172119298679005,
+  "porosity": 0.46649585396318904,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 5.25,
+  "in_domain": false,
+  "angles_deg": [
+   84.5929,
+   68.4121,
+   97.0143,
+   84.4157,
+   70.182,
+   30.7378,
+   61.6613,
+   63.3674,
+   180.5179
+  ],
+  "level_set": -0.019231058840312166,
+  "weights": {
+   "cubic": 0.09423168101839478,
+   "cross": 0.3662910179507157,
+   "cubic_cross": -0.11304579458437504,
+   "octet_truss": 0.08940746084523668,
+   "spherical_bcc": 0.31002165450499397,
+   "spherical_fcc": 0.7394153618564964,
+   "archimedean_cuboctahedron": 0.2087146002798726,
+   "archimedean_kelvin": 0.17347901653944203,
+   "tpms_gyroid": -0.34592369101383025,
+   "tpms_primitive": -0.0031269102277803594
+  },
+  "dominant": [
+   [
+    "spherical_fcc",
+    0.7394153618564964
+   ],
+   [
+    "cross",
+    0.3662910179507157
+   ],
+   [
+    "tpms_gyroid",
+    -0.34592369101383025
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_165.png",
+  "stl": "designs/design_165.stl",
+  "K_sim": 0.0006307816
+ },
+ {
+  "K_pred": 0.0007944949547828497,
+  "sd_lnK": 0.004634046388438296,
+  "Sa": 5.20430188648026,
+  "porosity": 0.5129325121885471,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 5.25,
+  "in_domain": false,
+  "angles_deg": [
+   79.516,
+   111.5935,
+   54.4814,
+   101.12,
+   102.5035,
+   117.0941,
+   157.7385,
+   31.5419,
+   260.0538
+  ],
+  "level_set": 0.08337541269198553,
+  "weights": {
+   "cubic": 0.18196094182179107,
+   "cross": -0.3618752714578994,
+   "cubic_cross": 0.5311757849422646,
+   "octet_truss": -0.1435239420338259,
+   "spherical_bcc": -0.15808740208404953,
+   "spherical_fcc": -0.32468354928544724,
+   "archimedean_cuboctahedron": -0.5873445854659775,
+   "archimedean_kelvin": 0.2049054915731451,
+   "tpms_gyroid": -0.02172384363841829,
+   "tpms_primitive": -0.12388214279265339
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.5873445854659775
+   ],
+   [
+    "cubic_cross",
+    0.5311757849422646
+   ],
+   [
+    "cross",
+    -0.3618752714578994
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_166.png",
+  "stl": "designs/design_166.stl",
+  "K_sim": 0.0007889591
+ },
+ {
+  "K_pred": 0.0009997922782999217,
+  "sd_lnK": 0.0006037186807300489,
+  "Sa": 5.237913309199073,
+  "porosity": 0.554355070680792,
+  "req_K": 0.001,
+  "req_Sa": 5.25,
+  "in_domain": false,
+  "angles_deg": [
+   82.0724,
+   99.5686,
+   92.9206,
+   43.0074,
+   131.3661,
+   41.5579,
+   70.9128,
+   106.7056,
+   300.574
+  ],
+  "level_set": 0.04981150322265818,
+  "weights": {
+   "cubic": 0.1379216692508054,
+   "cross": -0.16463974172533508,
+   "cubic_cross": -0.04976296667280711,
+   "octet_truss": 0.7132726757608897,
+   "spherical_bcc": -0.4396819009128263,
+   "spherical_fcc": 0.37363138551627556,
+   "archimedean_cuboctahedron": 0.1083160409827359,
+   "archimedean_kelvin": -0.0899801028021417,
+   "tpms_gyroid": 0.15250002956132638,
+   "tpms_primitive": -0.2581307360093275
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.7132726757608897
+   ],
+   [
+    "spherical_bcc",
+    -0.4396819009128263
+   ],
+   [
+    "spherical_fcc",
+    0.37363138551627556
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_167.png",
+  "stl": "designs/design_167.stl",
+  "K_sim": 0.0009999089
+ },
+ {
+  "K_pred": 0.0003973586064739161,
+  "sd_lnK": 0.01901748564928038,
+  "Sa": 5.553649980822907,
+  "porosity": 0.43397651525760683,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 5.5,
+  "in_domain": false,
+  "angles_deg": [
+   95.4555,
+   97.3899,
+   66.8371,
+   79.1989,
+   98.7764,
+   118.8013,
+   124.3048,
+   85.8024,
+   208.2531
+  ],
+  "level_set": -0.15578075949264902,
+  "weights": {
+   "cubic": -0.0950726278144384,
+   "cross": -0.1280381759393772,
+   "cubic_cross": 0.3883125471654082,
+   "octet_truss": 0.1700888391055181,
+   "spherical_bcc": -0.1360306796055156,
+   "spherical_fcc": -0.4244931462125067,
+   "archimedean_cuboctahedron": -0.4351567813354979,
+   "archimedean_kelvin": 0.04668476564752607,
+   "tpms_gyroid": -0.5603097877093348,
+   "tpms_primitive": -0.30110437825474834
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    -0.5603097877093348
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.4351567813354979
+   ],
+   [
+    "spherical_fcc",
+    -0.4244931462125067
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_168.png",
+  "stl": "designs/design_168.stl",
+  "K_sim": 0.0003588189
+ },
+ {
+  "K_pred": 0.0005098387144740888,
+  "sd_lnK": 0.0005785066759952138,
+  "Sa": 5.5453324117979825,
+  "porosity": 0.5373757743997087,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 5.5,
+  "in_domain": false,
+  "angles_deg": [
+   105.8022,
+   91.341,
+   64.3801,
+   125.5453,
+   139.7459,
+   117.9021,
+   112.0386,
+   34.4036,
+   43.4026
+  ],
+  "level_set": 0.09240173722031583,
+  "weights": {
+   "cubic": -0.2723171933584872,
+   "cross": -0.0225182817837231,
+   "cubic_cross": 0.41594357648232505,
+   "octet_truss": -0.504241289346778,
+   "spherical_bcc": -0.5386105047810028,
+   "spherical_fcc": -0.21340649766816386,
+   "archimedean_cuboctahedron": -0.15122528867043056,
+   "archimedean_kelvin": 0.3082251549817772,
+   "tpms_gyroid": 0.15335488800187663,
+   "tpms_primitive": 0.145033691290519
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    -0.5386105047810028
+   ],
+   [
+    "octet_truss",
+    -0.504241289346778
+   ],
+   [
+    "cubic_cross",
+    0.41594357648232505
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_169.png",
+  "stl": "designs/design_169.stl",
+  "K_sim": 0.0005082414
+ },
+ {
+  "K_pred": 0.0006437066081683823,
+  "sd_lnK": 0.0533072632543768,
+  "Sa": 5.485851121361749,
+  "porosity": 0.5383398544118241,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 5.5,
+  "in_domain": false,
+  "angles_deg": [
+   85.8716,
+   107.2597,
+   49.3787,
+   135.144,
+   94.0096,
+   141.1134,
+   141.8017,
+   61.6309,
+   229.6231
+  ],
+  "level_set": 0.03294856861922172,
+  "weights": {
+   "cubic": 0.07199184050072283,
+   "cross": -0.29593337331111796,
+   "cubic_cross": 0.6201259106217517,
+   "octet_truss": -0.5124996371080879,
+   "spherical_bcc": -0.035656148627620426,
+   "spherical_fcc": -0.3959528647074062,
+   "archimedean_cuboctahedron": -0.25096204286471163,
+   "archimedean_kelvin": 0.09383047850940991,
+   "tpms_gyroid": -0.11256379710223284,
+   "tpms_primitive": -0.13237010358264056
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.6201259106217517
+   ],
+   [
+    "octet_truss",
+    -0.5124996371080879
+   ],
+   [
+    "spherical_fcc",
+    -0.3959528647074062
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_170.png",
+  "stl": "designs/design_170.stl",
+  "K_sim": 0.000632426
+ },
+ {
+  "K_pred": 0.0007941700484174412,
+  "sd_lnK": 0.008280948249481054,
+  "Sa": 5.547200483281761,
+  "porosity": 0.5899077019159666,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 5.5,
+  "in_domain": false,
+  "angles_deg": [
+   77.6221,
+   93.3196,
+   96.7857,
+   111.3937,
+   99.3209,
+   107.4492,
+   120.1906,
+   40.6521,
+   241.8651
+  ],
+  "level_set": -0.130532720139215,
+  "weights": {
+   "cubic": 0.21435859135440313,
+   "cross": -0.056559528487143,
+   "cubic_cross": -0.11521595303102918,
+   "octet_truss": -0.3532057482978155,
+   "spherical_bcc": -0.14602114868335944,
+   "spherical_fcc": -0.26677442186033695,
+   "archimedean_cuboctahedron": -0.4268045150915336,
+   "archimedean_kelvin": 0.5565673834483316,
+   "tpms_gyroid": -0.2253601662704012,
+   "tpms_primitive": -0.42144403970421834
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    0.5565673834483316
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.4268045150915336
+   ],
+   [
+    "tpms_primitive",
+    -0.42144403970421834
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_171.png",
+  "stl": "designs/design_171.stl",
+  "K_sim": 0.0008170171
+ },
+ {
+  "K_pred": 0.0009983071041764296,
+  "sd_lnK": 0.0072934630656447536,
+  "Sa": 5.5854504590167915,
+  "porosity": 0.5456337769694886,
+  "req_K": 0.001,
+  "req_Sa": 5.5,
+  "in_domain": false,
+  "angles_deg": [
+   80.8196,
+   88.1362,
+   86.9115,
+   80.0549,
+   84.8382,
+   71.0653,
+   102.0886,
+   86.3801,
+   161.1224
+  ],
+  "level_set": -0.19027740787767927,
+  "weights": {
+   "cubic": 0.15954349429499604,
+   "cross": 0.03210711053525818,
+   "cubic_cross": 0.05316012053907694,
+   "octet_truss": 0.17015457577241716,
+   "spherical_bcc": 0.08730831185590407,
+   "spherical_fcc": 0.3136184720974069,
+   "archimedean_cuboctahedron": -0.19145491617503113,
+   "archimedean_kelvin": 0.05643988647727161,
+   "tpms_gyroid": -0.8441550516493999,
+   "tpms_primitive": 0.28865021134758007
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    -0.8441550516493999
+   ],
+   [
+    "spherical_fcc",
+    0.3136184720974069
+   ],
+   [
+    "tpms_primitive",
+    0.28865021134758007
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_172.png",
+  "stl": "designs/design_172.stl",
+  "K_sim": 0.0010030262
+ },
+ {
+  "K_pred": 0.00039652601742378693,
+  "sd_lnK": 0.03693765920471394,
+  "Sa": 5.83400154440381,
+  "porosity": 0.4111839158254442,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 5.75,
+  "in_domain": false,
+  "angles_deg": [
+   76.9826,
+   101.9242,
+   94.7227,
+   121.74579999999999,
+   104.0836,
+   51.2318,
+   112.1787,
+   86.1679,
+   314.1077
+  ],
+  "level_set": -0.1357657132667183,
+  "weights": {
+   "cubic": 0.22524694777043472,
+   "cross": -0.20130774310676994,
+   "cubic_cross": -0.07848658304703085,
+   "octet_truss": -0.4998658467178005,
+   "spherical_bcc": -0.1965938728952798,
+   "spherical_fcc": 0.49068166781706835,
+   "archimedean_cuboctahedron": -0.23064247545689656,
+   "archimedean_kelvin": 0.03781227355507126,
+   "tpms_gyroid": 0.3929030304054877,
+   "tpms_primitive": -0.40533546087438543
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.4998658467178005
+   ],
+   [
+    "spherical_fcc",
+    0.49068166781706835
+   ],
+   [
+    "tpms_primitive",
+    -0.40533546087438543
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_173.png",
+  "stl": "designs/design_173.stl",
+  "K_sim": 0.0003793135
+ },
+ {
+  "K_pred": 0.0005017506722524518,
+  "sd_lnK": 0.014048076639240134,
+  "Sa": 5.826823742566848,
+  "porosity": 0.45257924771385016,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 5.75,
+  "in_domain": false,
+  "angles_deg": [
+   76.9826,
+   101.9242,
+   94.7227,
+   121.7458,
+   104.0836,
+   51.2318,
+   112.1787,
+   86.1679,
+   314.1077
+  ],
+  "level_set": -0.16265931297044758,
+  "weights": {
+   "cubic": 0.22524694777043472,
+   "cross": -0.20130774310676994,
+   "cubic_cross": -0.07848658304703085,
+   "octet_truss": -0.4998658467178005,
+   "spherical_bcc": -0.1965938728952798,
+   "spherical_fcc": 0.49068166781706835,
+   "archimedean_cuboctahedron": -0.23064247545689656,
+   "archimedean_kelvin": 0.03781227355507126,
+   "tpms_gyroid": 0.3929030304054877,
+   "tpms_primitive": -0.40533546087438543
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.4998658467178005
+   ],
+   [
+    "spherical_fcc",
+    0.49068166781706835
+   ],
+   [
+    "tpms_primitive",
+    -0.40533546087438543
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_174.png",
+  "stl": "designs/design_174.stl",
+  "K_sim": 0.00051452
+ },
+ {
+  "K_pred": 0.0006327879624968654,
+  "sd_lnK": 0.0011205931267258785,
+  "Sa": 5.827500412321912,
+  "porosity": 0.7816754216902528,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 5.75,
+  "in_domain": false,
+  "angles_deg": [
+   62.1189,
+   111.781,
+   108.8905,
+   36.8748,
+   78.2676,
+   84.2442,
+   27.3782,
+   41.2373,
+   219.4287
+  ],
+  "level_set": -0.1544837560462864,
+  "weights": {
+   "cubic": 0.46763826348842724,
+   "cross": -0.32798725886179714,
+   "cubic_cross": -0.26574781862354396,
+   "octet_truss": 0.6212449444025967,
+   "spherical_bcc": 0.0947603158845097,
+   "spherical_fcc": 0.045759838852960644,
+   "archimedean_cuboctahedron": 0.40313019120029325,
+   "archimedean_kelvin": 0.1569908150556938,
+   "tpms_gyroid": -0.10629650503168848,
+   "tpms_primitive": -0.08740214029145081
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    0.6212449444025967
+   ],
+   [
+    "cubic",
+    0.46763826348842724
+   ],
+   [
+    "archimedean_cuboctahedron",
+    0.40313019120029325
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_175.png",
+  "stl": "designs/design_175.stl",
+  "K_sim": 0.0006334253
+ },
+ {
+  "K_pred": 0.0007939338816386133,
+  "sd_lnK": 0.006024716268952546,
+  "Sa": 5.756613503260404,
+  "porosity": 0.5389146750524345,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 5.75,
+  "in_domain": false,
+  "angles_deg": [
+   69.5673,
+   112.7807,
+   96.1497,
+   78.7616,
+   66.8124,
+   102.0836,
+   121.0188,
+   30.0642,
+   233.7588
+  ],
+  "level_set": -0.1673508726211415,
+  "weights": {
+   "cubic": 0.3491069185988494,
+   "cross": -0.36284321779622514,
+   "cubic_cross": -0.0925556738386279,
+   "octet_truss": 0.16741446423419876,
+   "spherical_bcc": 0.331744526447591,
+   "spherical_fcc": -0.16212879645572173,
+   "archimedean_cuboctahedron": -0.39026203717738606,
+   "archimedean_kelvin": 0.5617061128704045,
+   "tpms_gyroid": -0.19221868204200326,
+   "tpms_primitive": -0.26223765747742295
+  },
+  "dominant": [
+   [
+    "archimedean_kelvin",
+    0.5617061128704045
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.39026203717738606
+   ],
+   [
+    "cross",
+    -0.36284321779622514
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_176.png",
+  "stl": "designs/design_176.stl",
+  "K_sim": 0.0008062928
+ },
+ {
+  "K_pred": 0.000998272192224235,
+  "sd_lnK": 0.008392126706929728,
+  "Sa": 5.74720866821787,
+  "porosity": 0.5650099483182509,
+  "req_K": 0.001,
+  "req_Sa": 5.75,
+  "in_domain": false,
+  "angles_deg": [
+   100.0534,
+   57.9039,
+   114.5478,
+   130.3979,
+   88.0549,
+   71.7441,
+   90.6642,
+   70.2175,
+   343.1387
+  ],
+  "level_set": -0.05460437120762807,
+  "weights": {
+   "cubic": -0.17456594867357228,
+   "cross": 0.5231824340311991,
+   "cubic_cross": -0.3465496550380635,
+   "octet_truss": -0.4917434883113549,
+   "spherical_bcc": 0.019612960043579236,
+   "spherical_fcc": 0.1809106432537508,
+   "archimedean_cuboctahedron": -0.006357622797920686,
+   "archimedean_kelvin": 0.18560696124872042,
+   "tpms_gyroid": 0.49385304599405144,
+   "tpms_primitive": -0.14967974167495413
+  },
+  "dominant": [
+   [
+    "cross",
+    0.5231824340311991
+   ],
+   [
+    "tpms_gyroid",
+    0.49385304599405144
+   ],
+   [
+    "octet_truss",
+    -0.4917434883113549
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_177.png",
+  "stl": "designs/design_177.stl",
+  "K_sim": 0.0010053763
+ },
+ {
+  "K_pred": 0.0003984720492824811,
+  "sd_lnK": 0.03645826409369508,
+  "Sa": 5.9774130004678,
+  "porosity": 0.42786630059339303,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 6.0,
+  "in_domain": false,
+  "angles_deg": [
+   84.8377,
+   77.191,
+   101.9722,
+   93.2362,
+   132.4463,
+   98.1932,
+   113.6233,
+   109.6446,
+   199.9671
+  ],
+  "level_set": -0.17640733261839753,
+  "weights": {
+   "cubic": 0.08997727951835494,
+   "cross": 0.22080240872285614,
+   "cubic_cross": -0.2014544373578492,
+   "octet_truss": -0.053631677616815164,
+   "spherical_bcc": -0.6401550897395581,
+   "spherical_fcc": -0.09974698945273953,
+   "archimedean_cuboctahedron": -0.2776113682495354,
+   "archimedean_kelvin": -0.21338441931915783,
+   "tpms_gyroid": -0.5618469401269649,
+   "tpms_primitive": -0.20413027985471877
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    -0.6401550897395581
+   ],
+   [
+    "tpms_gyroid",
+    -0.5618469401269649
+   ],
+   [
+    "archimedean_cuboctahedron",
+    -0.2776113682495354
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_178.png",
+  "stl": "designs/design_178.stl",
+  "K_sim": 0.0003513272
+ },
+ {
+  "K_pred": 0.0004999996380216507,
+  "sd_lnK": 0.010183849296239613,
+  "Sa": 6.227000399812933,
+  "porosity": 0.5127633515157715,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 6.0,
+  "in_domain": false,
+  "angles_deg": [
+   89.8143,
+   96.8227,
+   54.3507,
+   109.5695,
+   120.8483,
+   103.3792,
+   84.0811,
+   149.7062,
+   76.669
+  ],
+  "level_set": 0.1788322585316145,
+  "weights": {
+   "cubic": 0.0032410707466006385,
+   "cross": -0.11879673779274598,
+   "cubic_cross": 0.5786921002641109,
+   "octet_truss": -0.27025140211980536,
+   "spherical_bcc": -0.389822986612568,
+   "spherical_fcc": -0.15102730930115355,
+   "archimedean_cuboctahedron": 0.06547838608718735,
+   "archimedean_kelvin": -0.545340942411728,
+   "tpms_gyroid": 0.07345982967180245,
+   "tpms_primitive": 0.3100076533855498
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.5786921002641109
+   ],
+   [
+    "archimedean_kelvin",
+    -0.545340942411728
+   ],
+   [
+    "spherical_bcc",
+    -0.389822986612568
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_179.png",
+  "stl": "designs/design_179.stl",
+  "K_sim": 0.000498892
+ },
+ {
+  "K_pred": 0.0006310196026273992,
+  "sd_lnK": 0.01979810485244358,
+  "Sa": 5.986943244721103,
+  "porosity": 0.5892914434142498,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 6.0,
+  "in_domain": false,
+  "angles_deg": [
+   118.9192,
+   98.5568,
+   87.8945,
+   82.3022,
+   71.7064,
+   113.3439,
+   65.1736,
+   53.4687,
+   38.7242
+  ],
+  "level_set": 0.052988203221265316,
+  "weights": {
+   "cubic": -0.48357572709344276,
+   "cross": -0.13023608486323104,
+   "cubic_cross": 0.03180033838397657,
+   "octet_truss": 0.11586179259019079,
+   "spherical_bcc": 0.2690572028679539,
+   "spherical_fcc": -0.32249080137990876,
+   "archimedean_cuboctahedron": 0.31374337167485367,
+   "archimedean_kelvin": 0.4036958787491618,
+   "tpms_gyroid": 0.4251444407165935,
+   "tpms_primitive": 0.3408998463053719
+  },
+  "dominant": [
+   [
+    "cubic",
+    -0.48357572709344276
+   ],
+   [
+    "tpms_gyroid",
+    0.4251444407165935
+   ],
+   [
+    "archimedean_kelvin",
+    0.4036958787491618
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_180.png",
+  "stl": "designs/design_180.stl",
+  "K_sim": 0.0006378752
+ },
+ {
+  "K_pred": 0.0007951157458547441,
+  "sd_lnK": 0.0017647439430511743,
+  "Sa": 5.943269631312598,
+  "porosity": 0.5695796920884817,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 6.0,
+  "in_domain": false,
+  "angles_deg": [
+   87.9531,
+   113.3915,
+   30.8879,
+   93.1537,
+   102.5086,
+   117.0885,
+   121.315,
+   86.1649,
+   122.9497
+  ],
+  "level_set": 0.16722139941862066,
+  "weights": {
+   "cubic": 0.03571754569402892,
+   "cross": -0.3967584113211172,
+   "cubic_cross": 0.7871405290425004,
+   "octet_truss": -0.025904650480546094,
+   "spherical_bcc": -0.10182906974244163,
+   "spherical_fcc": -0.20901091138502428,
+   "archimedean_cuboctahedron": -0.2123904835879482,
+   "archimedean_kelvin": 0.023350613102571784,
+   "tpms_gyroid": -0.18945935617133272,
+   "tpms_primitive": 0.29230330101327523
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.7871405290425004
+   ],
+   [
+    "cross",
+    -0.3967584113211172
+   ],
+   [
+    "tpms_primitive",
+    0.29230330101327523
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_181.png",
+  "stl": "designs/design_181.stl",
+  "K_sim": 0.0007983431
+ },
+ {
+  "K_pred": 0.001002557216155903,
+  "sd_lnK": 0.005250855994705767,
+  "Sa": 5.8426285143715075,
+  "porosity": 0.7583134782188764,
+  "req_K": 0.001,
+  "req_Sa": 6.0,
+  "in_domain": true,
+  "angles_deg": [
+   99.2406,
+   66.3106,
+   93.1091,
+   139.7779,
+   115.4744,
+   49.6706,
+   85.7039,
+   39.4376,
+   42.2951
+  ],
+  "level_set": -0.13344610789535377,
+  "weights": {
+   "cubic": -0.16058063588004348,
+   "cross": 0.3965643792860045,
+   "cubic_cross": -0.049022650293144586,
+   "octet_truss": -0.6891185524003709,
+   "spherical_bcc": -0.250669435872369,
+   "spherical_fcc": 0.3405105921219384,
+   "archimedean_cuboctahedron": 0.030046659320697045,
+   "archimedean_kelvin": 0.30890504653445144,
+   "tpms_gyroid": 0.18793797782606914,
+   "tpms_primitive": 0.17098102382948144
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.6891185524003709
+   ],
+   [
+    "cross",
+    0.3965643792860045
+   ],
+   [
+    "spherical_fcc",
+    0.3405105921219384
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_182.png",
+  "stl": "designs/design_182.stl",
+  "K_sim": 0.0010039742
+ },
+ {
+  "K_pred": 0.00039718821239742027,
+  "sd_lnK": 0.0021000725783988645,
+  "Sa": 6.193863077497425,
+  "porosity": 0.41581288689051366,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 6.25,
+  "in_domain": false,
+  "angles_deg": [
+   95.3479,
+   86.6001,
+   85.0554,
+   79.7781,
+   70.3338,
+   84.372,
+   82.3537,
+   72.8492,
+   157.6447
+  ],
+  "level_set": 0.023802958861550764,
+  "weights": {
+   "cubic": -0.09320299357493839,
+   "cross": 0.05904648580471078,
+   "cubic_cross": 0.08566623998850237,
+   "octet_truss": 0.17572107708631643,
+   "spherical_bcc": 0.32795111055370735,
+   "spherical_fcc": 0.08999199816823368,
+   "archimedean_cuboctahedron": 0.12150980821045218,
+   "archimedean_kelvin": 0.2669010090897608,
+   "tpms_gyroid": -0.7998469378732224,
+   "tpms_primitive": 0.3289433326262688
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    -0.7998469378732224
+   ],
+   [
+    "tpms_primitive",
+    0.3289433326262688
+   ],
+   [
+    "spherical_bcc",
+    0.32795111055370735
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_183.png",
+  "stl": "designs/design_183.stl",
+  "K_sim": 0.000397411
+ },
+ {
+  "K_pred": 0.0004999996380216507,
+  "sd_lnK": 0.010183849296239613,
+  "Sa": 6.227000399812933,
+  "porosity": 0.5127633515157715,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 6.25,
+  "in_domain": false,
+  "angles_deg": [
+   89.8143,
+   96.8227,
+   54.3507,
+   109.5695,
+   120.8483,
+   103.3792,
+   84.0811,
+   149.7062,
+   76.669
+  ],
+  "level_set": 0.1788322585316145,
+  "weights": {
+   "cubic": 0.0032410707466006385,
+   "cross": -0.11879673779274598,
+   "cubic_cross": 0.5786921002641109,
+   "octet_truss": -0.27025140211980536,
+   "spherical_bcc": -0.389822986612568,
+   "spherical_fcc": -0.15102730930115355,
+   "archimedean_cuboctahedron": 0.06547838608718735,
+   "archimedean_kelvin": -0.545340942411728,
+   "tpms_gyroid": 0.07345982967180245,
+   "tpms_primitive": 0.3100076533855498
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.5786921002641109
+   ],
+   [
+    "archimedean_kelvin",
+    -0.545340942411728
+   ],
+   [
+    "spherical_bcc",
+    -0.389822986612568
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_184.png",
+  "stl": "designs/design_184.stl",
+  "K_sim": 0.0004988819
+ },
+ {
+  "K_pred": 0.0006316108574812482,
+  "sd_lnK": 0.006540197107595094,
+  "Sa": 6.102949652509382,
+  "porosity": 0.6616194233239232,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 6.25,
+  "in_domain": false,
+  "angles_deg": [
+   95.5262,
+   89.2239,
+   104.299,
+   134.8123,
+   62.9497,
+   108.0804,
+   103.5276,
+   39.7686,
+   83.7476
+  ],
+  "level_set": -0.18057914517391305,
+  "weights": {
+   "cubic": -0.09630091353842359,
+   "cross": 0.013482132152814847,
+   "cubic_cross": -0.24581164058749702,
+   "octet_truss": -0.6797157221645919,
+   "spherical_bcc": 0.3111480271857328,
+   "spherical_fcc": -0.18910923240817534,
+   "archimedean_cuboctahedron": -0.13549485200069256,
+   "archimedean_kelvin": 0.4328804901157661,
+   "tpms_gyroid": 0.039235457128655296,
+   "tpms_primitive": 0.35811778679227413
+  },
+  "dominant": [
+   [
+    "octet_truss",
+    -0.6797157221645919
+   ],
+   [
+    "archimedean_kelvin",
+    0.4328804901157661
+   ],
+   [
+    "tpms_primitive",
+    0.35811778679227413
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_185.png",
+  "stl": "designs/design_185.stl",
+  "K_sim": 0.0006244949
+ },
+ {
+  "K_pred": 0.0008009897610999338,
+  "sd_lnK": 0.010274150918285221,
+  "Sa": 6.304051172605977,
+  "porosity": 0.5523123149983358,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 6.25,
+  "in_domain": false,
+  "angles_deg": [
+   80.29347042718535,
+   93.22435546922469,
+   113.3346179595849,
+   123.88979037864125,
+   67.92532502355998,
+   81.71439575384879,
+   93.3170709653806,
+   83.24737234052895,
+   357.8736841549372
+  ],
+  "level_set": -0.010623413769669795,
+  "weights": {
+   "cubic": 0.16860171174596075,
+   "cross": -0.0554407183585469,
+   "cubic_cross": -0.3898118121289524,
+   "octet_truss": -0.5038613606211154,
+   "spherical_bcc": 0.2819036787912743,
+   "spherical_fcc": 0.10017296662403574,
+   "archimedean_cuboctahedron": -0.03980120747042959,
+   "archimedean_kelvin": 0.0807463403104833,
+   "tpms_gyroid": 0.6814848833408922,
+   "tpms_primitive": -0.02530234716180707
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.6814848833408922
+   ],
+   [
+    "octet_truss",
+    -0.5038613606211154
+   ],
+   [
+    "cubic_cross",
+    -0.3898118121289524
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_186.png",
+  "stl": "designs/design_186.stl",
+  "K_sim": 0.0007930978
+ },
+ {
+  "K_pred": 0.001029015401221381,
+  "sd_lnK": 0.05247812943928493,
+  "Sa": 6.330103795920694,
+  "porosity": 0.6319058477506707,
+  "req_K": 0.001,
+  "req_Sa": 6.25,
+  "in_domain": true,
+  "angles_deg": [
+   88.176,
+   100.6659,
+   74.141,
+   101.8808,
+   75.7356,
+   51.2975,
+   84.1397,
+   93.0653,
+   7.4837
+  ],
+  "level_set": -0.06491295380043824,
+  "weights": {
+   "cubic": 0.03182942863919271,
+   "cross": -0.18498799529354049,
+   "cubic_cross": 0.26841360262972735,
+   "octet_truss": -0.1945199019604611,
+   "spherical_bcc": 0.22781819703188658,
+   "spherical_fcc": 0.5603056206775217,
+   "archimedean_cuboctahedron": 0.07140217651819228,
+   "archimedean_kelvin": -0.037199681964350244,
+   "tpms_gyroid": 0.6887459606470974,
+   "tpms_primitive": 0.09047579684779909
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.6887459606470974
+   ],
+   [
+    "spherical_fcc",
+    0.5603056206775217
+   ],
+   [
+    "cubic_cross",
+    0.26841360262972735
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_187.png",
+  "stl": "designs/design_187.stl",
+  "K_sim": 0.0011706002
+ },
+ {
+  "K_pred": 0.00039718821239742027,
+  "sd_lnK": 0.0021000725783988645,
+  "Sa": 6.193863077497425,
+  "porosity": 0.41581288689051366,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 6.5,
+  "in_domain": false,
+  "angles_deg": [
+   95.3479,
+   86.6001,
+   85.0554,
+   79.7781,
+   70.3338,
+   84.372,
+   82.3537,
+   72.8492,
+   157.6447
+  ],
+  "level_set": 0.023802958861550764,
+  "weights": {
+   "cubic": -0.09320299357493839,
+   "cross": 0.05904648580471078,
+   "cubic_cross": 0.08566623998850237,
+   "octet_truss": 0.17572107708631643,
+   "spherical_bcc": 0.32795111055370735,
+   "spherical_fcc": 0.08999199816823368,
+   "archimedean_cuboctahedron": 0.12150980821045218,
+   "archimedean_kelvin": 0.2669010090897608,
+   "tpms_gyroid": -0.7998469378732224,
+   "tpms_primitive": 0.3289433326262688
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    -0.7998469378732224
+   ],
+   [
+    "tpms_primitive",
+    0.3289433326262688
+   ],
+   [
+    "spherical_bcc",
+    0.32795111055370735
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_188.png",
+  "stl": "designs/design_188.stl",
+  "K_sim": 0.0003973824
+ },
+ {
+  "K_pred": 0.0004856065408877717,
+  "sd_lnK": 0.14289928148654243,
+  "Sa": 6.672590987714485,
+  "porosity": 0.5051012653338056,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 6.5,
+  "in_domain": false,
+  "angles_deg": [
+   70.84852107898831,
+   91.17317291718318,
+   76.84057690889836,
+   78.6782783800531,
+   126.04361847181643,
+   61.81794144112454,
+   104.39129831836247,
+   130.56191105666838,
+   234.70858707373895
+  ],
+  "level_set": -0.01994347048285266,
+  "weights": {
+   "cubic": 0.32806678133897754,
+   "cross": -0.01934113971233521,
+   "cubic_cross": 0.21501622019241529,
+   "octet_truss": 0.18054482025007448,
+   "spherical_bcc": -0.5305960074802374,
+   "spherical_fcc": 0.34435197864633904,
+   "archimedean_cuboctahedron": -0.15973767335147757,
+   "archimedean_kelvin": -0.4048119378583818,
+   "tpms_gyroid": -0.27323304547578764,
+   "tpms_primitive": -0.38602352961905584
+  },
+  "dominant": [
+   [
+    "spherical_bcc",
+    -0.5305960074802374
+   ],
+   [
+    "archimedean_kelvin",
+    -0.4048119378583818
+   ],
+   [
+    "tpms_primitive",
+    -0.38602352961905584
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_189.png",
+  "stl": "designs/design_189.stl",
+  "K_sim": 0.0006320794
+ },
+ {
+  "K_pred": 0.0006262835794890744,
+  "sd_lnK": 0.02236281565228067,
+  "Sa": 6.110690179682889,
+  "porosity": 0.5473849627758525,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 6.5,
+  "in_domain": false,
+  "angles_deg": [
+   89.8143,
+   96.8227,
+   54.3507,
+   109.5695,
+   120.8483,
+   103.3792,
+   84.0811,
+   149.7062,
+   76.669
+  ],
+  "level_set": 0.1617524161488003,
+  "weights": {
+   "cubic": 0.0032410707466006385,
+   "cross": -0.11879673779274598,
+   "cubic_cross": 0.5786921002641109,
+   "octet_truss": -0.27025140211980536,
+   "spherical_bcc": -0.389822986612568,
+   "spherical_fcc": -0.15102730930115355,
+   "archimedean_cuboctahedron": 0.06547838608718735,
+   "archimedean_kelvin": -0.545340942411728,
+   "tpms_gyroid": 0.07345982967180245,
+   "tpms_primitive": 0.3100076533855498
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.5786921002641109
+   ],
+   [
+    "archimedean_kelvin",
+    -0.545340942411728
+   ],
+   [
+    "spherical_bcc",
+    -0.389822986612568
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_190.png",
+  "stl": "designs/design_190.stl",
+  "K_sim": 0.0006570126
+ },
+ {
+  "K_pred": 0.0007886967859894892,
+  "sd_lnK": 0.0063525377388889935,
+  "Sa": 6.333682115582647,
+  "porosity": 0.5510667625365142,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 6.5,
+  "in_domain": false,
+  "angles_deg": [
+   80.6226,
+   93.0176,
+   113.3465,
+   123.5196,
+   68.0857,
+   81.9762,
+   93.2081,
+   83.5541,
+   358.054
+  ],
+  "level_set": -0.010623413769669795,
+  "weights": {
+   "cubic": 0.16293680167091915,
+   "cross": -0.05193922028990115,
+   "cubic_cross": -0.3904527854905537,
+   "octet_truss": -0.49954002364297145,
+   "spherical_bcc": 0.2814678408710786,
+   "spherical_fcc": 0.09766284684370077,
+   "archimedean_cuboctahedron": -0.038771989495753986,
+   "archimedean_kelvin": 0.07765743771634129,
+   "tpms_gyroid": 0.6869638816707221,
+   "tpms_primitive": -0.023341090760726397
+  },
+  "dominant": [
+   [
+    "tpms_gyroid",
+    0.6869638816707221
+   ],
+   [
+    "octet_truss",
+    -0.49954002364297145
+   ],
+   [
+    "cubic_cross",
+    -0.3904527854905537
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_191.png",
+  "stl": "designs/design_191.stl",
+  "K_sim": 0.0007874903
+ },
+ {
+  "K_pred": 0.0010000543278241066,
+  "sd_lnK": 0.035616676174416606,
+  "Sa": 6.774617330190099,
+  "porosity": 0.5953398013082636,
+  "req_K": 0.001,
+  "req_Sa": 6.5,
+  "in_domain": true,
+  "angles_deg": [
+   122.6305,
+   78.1722,
+   77.854,
+   94.4812,
+   98.9375,
+   66.7402,
+   30.2548,
+   90.4334,
+   6.6558
+  ],
+  "level_set": -0.0848668549130788,
+  "weights": {
+   "cubic": -0.5392191674774829,
+   "cross": 0.1726194793796041,
+   "cubic_cross": 0.17343238618549872,
+   "octet_truss": -0.06296130876761688,
+   "spherical_bcc": -0.12480902649578426,
+   "spherical_fcc": 0.3133994151362946,
+   "archimedean_cuboctahedron": 0.6298029422187658,
+   "archimedean_kelvin": -0.002778785982392446,
+   "tpms_gyroid": 0.36487461037893065,
+   "tpms_primitive": 0.04257757981795384
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    0.6298029422187658
+   ],
+   [
+    "cubic",
+    -0.5392191674774829
+   ],
+   [
+    "tpms_gyroid",
+    0.36487461037893065
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_192.png",
+  "stl": "designs/design_192.stl",
+  "K_sim": 0.0011048089
+ },
+ {
+  "K_pred": 0.0003979904409052033,
+  "sd_lnK": 0.005300369913088045,
+  "Sa": 6.904151049069314,
+  "porosity": 0.48711842505711844,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 6.75,
+  "in_domain": false,
+  "angles_deg": [
+   88.7145,
+   116.2465,
+   46.311400000000006,
+   59.67159999999999,
+   111.7923,
+   99.1997,
+   88.8501,
+   73.9657,
+   248.3001
+  ],
+  "level_set": -0.06022645295124244,
+  "weights": {
+   "cubic": 0.022434325245992946,
+   "cross": -0.4421226006201948,
+   "cubic_cross": 0.619367316205685,
+   "octet_truss": 0.3274076615964956,
+   "spherical_bcc": -0.20776767866315296,
+   "spherical_fcc": -0.08308097730437729,
+   "archimedean_cuboctahedron": 0.010294470961253455,
+   "archimedean_kelvin": 0.14166155995282764,
+   "tpms_gyroid": -0.18225428491745563,
+   "tpms_primitive": -0.45798712062386077
+  },
+  "dominant": [
+   [
+    "cubic_cross",
+    0.619367316205685
+   ],
+   [
+    "tpms_primitive",
+    -0.45798712062386077
+   ],
+   [
+    "cross",
+    -0.4421226006201948
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_193.png",
+  "stl": "designs/design_193.stl",
+  "K_sim": 0.0003935267
+ },
+ {
+  "K_pred": 0.0005029784350773918,
+  "sd_lnK": 0.13728494981769926,
+  "Sa": 6.770308883655464,
+  "porosity": 0.49099709654990875,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 6.75,
+  "in_domain": false,
+  "angles_deg": [
+   91.84118525270205,
+   50.11179187385888,
+   131.46471071249692,
+   71.79473304029283,
+   64.70164685188517,
+   93.95988869429112,
+   70.77536661306648,
+   37.420126559662975,
+   219.99796218016286
+  ],
+  "level_set": 0.19737708354882083,
+  "weights": {
+   "cubic": -0.032129214470787926,
+   "cross": 0.6409606461705328,
+   "cubic_cross": -0.5078101241121536,
+   "octet_truss": 0.1795452450834349,
+   "spherical_bcc": 0.2332893706580853,
+   "spherical_fcc": -0.034084599562952775,
+   "archimedean_cuboctahedron": 0.16212919683864724,
+   "archimedean_kelvin": 0.36924632681439606,
+   "tpms_gyroid": -0.21642605294586298,
+   "tpms_primitive": -0.18158990428618282
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6409606461705328
+   ],
+   [
+    "cubic_cross",
+    -0.5078101241121536
+   ],
+   [
+    "archimedean_kelvin",
+    0.36924632681439606
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_194.png",
+  "stl": "designs/design_194.stl",
+  "K_sim": 0.0004952386
+ },
+ {
+  "K_pred": 0.0006564620164514416,
+  "sd_lnK": 0.10891685316443155,
+  "Sa": 6.766793971159632,
+  "porosity": 0.5452057491508129,
+  "req_K": 0.000630957344480193,
+  "req_Sa": 6.75,
+  "in_domain": false,
+  "angles_deg": [
+   91.49717985400308,
+   50.206265057287496,
+   131.47511199287922,
+   72.07858865703913,
+   64.94423457353159,
+   93.80279566465052,
+   70.61923678802825,
+   37.813848497200894,
+   220.29920253137286
+  ],
+  "level_set": 0.17239724693179811,
+  "weights": {
+   "cubic": -0.02612774430990057,
+   "cross": 0.6398071900712244,
+   "cubic_cross": -0.5087027010140542,
+   "octet_truss": 0.1770844744447991,
+   "spherical_bcc": 0.23189360408739731,
+   "spherical_fcc": -0.03289841693927216,
+   "archimedean_cuboctahedron": 0.16424448991928806,
+   "archimedean_kelvin": 0.3688524543401859,
+   "tpms_gyroid": -0.2183195220889058,
+   "tpms_primitive": -0.1851431950722156
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6398071900712244
+   ],
+   [
+    "cubic_cross",
+    -0.5087027010140542
+   ],
+   [
+    "archimedean_kelvin",
+    0.3688524543401859
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_195.png",
+  "stl": "designs/design_195.stl",
+  "K_sim": 0.0007185387
+ },
+ {
+  "K_pred": 0.0007977842430879739,
+  "sd_lnK": 0.03772017454906294,
+  "Sa": 6.92173171911595,
+  "porosity": 0.5833260068392743,
+  "req_K": 0.0007943282347242813,
+  "req_Sa": 6.75,
+  "in_domain": false,
+  "angles_deg": [
+   92.4423,
+   49.95,
+   131.4403,
+   71.2997,
+   64.2777,
+   94.2377,
+   71.0547,
+   36.7258,
+   219.4518
+  ],
+  "level_set": 0.1293486510442289,
+  "weights": {
+   "cubic": -0.04261326893167541,
+   "cross": 0.6428713765147427,
+   "cubic_cross": -0.5061666799272343,
+   "octet_truss": 0.18381667544205968,
+   "spherical_bcc": 0.23569056660613188,
+   "spherical_fcc": -0.036152203884938984,
+   "archimedean_cuboctahedron": 0.15840547253866047,
+   "archimedean_kelvin": 0.36987408872830424,
+   "tpms_gyroid": -0.21308111327061452,
+   "tpms_primitive": -0.1753496604546871
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6428713765147427
+   ],
+   [
+    "cubic_cross",
+    -0.5061666799272343
+   ],
+   [
+    "archimedean_kelvin",
+    0.36987408872830424
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_196.png",
+  "stl": "designs/design_196.stl",
+  "K_sim": 0.0008238755
+ },
+ {
+  "K_pred": 0.0010016664480675835,
+  "sd_lnK": 0.003173719023323599,
+  "Sa": 6.944075920882788,
+  "porosity": 0.6176155278486355,
+  "req_K": 0.001,
+  "req_Sa": 6.75,
+  "in_domain": true,
+  "angles_deg": [
+   92.4423,
+   49.95,
+   131.4403,
+   71.2997,
+   64.2777,
+   94.2377,
+   71.0547,
+   36.7258,
+   219.4518
+  ],
+  "level_set": 0.10774111355233995,
+  "weights": {
+   "cubic": -0.04261326893167541,
+   "cross": 0.6428713765147427,
+   "cubic_cross": -0.5061666799272343,
+   "octet_truss": 0.18381667544205968,
+   "spherical_bcc": 0.23569056660613188,
+   "spherical_fcc": -0.036152203884938984,
+   "archimedean_cuboctahedron": 0.15840547253866047,
+   "archimedean_kelvin": 0.36987408872830424,
+   "tpms_gyroid": -0.21308111327061452,
+   "tpms_primitive": -0.1753496604546871
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6428713765147427
+   ],
+   [
+    "cubic_cross",
+    -0.5061666799272343
+   ],
+   [
+    "archimedean_kelvin",
+    0.36987408872830424
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_197.png",
+  "stl": "designs/design_197.stl",
+  "K_sim": 0.0009965373
+ },
+ {
+  "K_pred": 0.00039835378477789,
+  "sd_lnK": 0.007453319823315221,
+  "Sa": 7.044370581931792,
+  "porosity": 0.526920016591859,
+  "req_K": 0.00039810717055349735,
+  "req_Sa": 7.0,
+  "in_domain": false,
+  "angles_deg": [
+   69.5449,
+   94.5303,
+   91.3961,
+   107.7139,
+   92.4082,
+   87.6686,
+   137.5903,
+   23.9753,
+   288.7976
+  ],
+  "level_set": 0.0627026802654717,
+  "weights": {
+   "cubic": 0.34947324798559587,
+   "cross": -0.07400591485246011,
+   "cubic_cross": -0.022756561933192747,
+   "octet_truss": -0.28410416628555424,
+   "spherical_bcc": -0.037374363027403344,
+   "spherical_fcc": 0.03615116853372167,
+   "archimedean_cuboctahedron": -0.6556098707751525,
+   "archimedean_kelvin": 0.5471886384692718,
+   "tpms_gyroid": 0.07841096222511414,
+   "tpms_primitive": -0.23036231760994672
+  },
+  "dominant": [
+   [
+    "archimedean_cuboctahedron",
+    -0.6556098707751525
+   ],
+   [
+    "archimedean_kelvin",
+    0.5471886384692718
+   ],
+   [
+    "cubic",
+    0.34947324798559587
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_198.png",
+  "stl": "designs/design_198.stl",
+  "K_sim": 0.0003817416
+ },
+ {
+  "K_pred": 0.0004966925873906545,
+  "sd_lnK": 0.1159815427100682,
+  "Sa": 7.004094818932447,
+  "porosity": 0.4963260915700768,
+  "req_K": 0.0005011872336272725,
+  "req_Sa": 7.0,
+  "in_domain": false,
+  "angles_deg": [
+   92.4423,
+   49.95,
+   131.4403,
+   71.2997,
+   64.2777,
+   94.2377,
+   71.0547,
+   36.7258,
+   219.4518
+  ],
+  "level_set": 0.1784637768965775,
+  "weights": {
+   "cubic": -0.04261326893167541,
+   "cross": 0.6428713765147427,
+   "cubic_cross": -0.5061666799272343,
+   "octet_truss": 0.18381667544205968,
+   "spherical_bcc": 0.23569056660613188,
+   "spherical_fcc": -0.036152203884938984,
+   "archimedean_cuboctahedron": 0.15840547253866047,
+   "archimedean_kelvin": 0.36987408872830424,
+   "tpms_gyroid": -0.21308111327061452,
+   "tpms_primitive": -0.1753496604546871
+  },
+  "dominant": [
+   [
+    "cross",
+    0.6428713765147427
+   ],
+   [
+    "cubic_cross",
+    -0.5061666799272343
+   ],
+   [
+    "archimedean_kelvin",
+    0.36987408872830424
+   ]
+  ],
+  "region": "outside",
+  "png": "designs/design_199.png",
+  "stl": "designs/design_199.stl",
+  "K_sim": 0.0004814121
  }
 ]
