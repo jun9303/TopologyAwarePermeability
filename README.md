@@ -43,8 +43,21 @@ are within 5%. Three of the four misses above 10% are at the low surface-area ed
 includes the closed pocket.
 
 The paper checks the same procedure on 45 requests along the attained frontier, with a flow simulation
-of each returned cell. For the 43 inside the validated domain, the simulated permeability matched the
-request to a median of 2.4%, against 3.7% when the nearest frontier design is returned instead.
+of each returned cell. The table compares the median miss from the target with two lookups, which return
+the existing design that minimizes |ln(K/K\*)| + |S<sub>a</sub> − S<sub>a</sub>\*|/S<sub>a</sub>\*,
+among the 46 frontier designs or among all 957 database designs, with its simulated K and measured
+S<sub>a</sub>. The frontier lookup is not given for the grid targets, which lie inside the region
+and away from the frontier.
+
+| Median miss from the target | | Inverse design | Frontier lookup | Database lookup |
+|---|---|---|---|---|
+| Paper: 43 requests between frontier designs (inside the validated domain) | K | 2.4% | 3.7% | 1.9% |
+| | S<sub>a</sub> | 1.0% | 2.0% | 2.0% |
+| This demo: 109 grid targets | K | 1.0% | n/a | 1.3% |
+| | S<sub>a</sub> | 0.9% | n/a | 1.7% |
+
+The accuracy and precision of the inverse design are expected to improve as more designs are sampled
+and added to the database.
 
 The meshes on this page are reduced to about 20 000 triangles for the web (up to 60 000 for a few complex
 cells) and repaired so that each one is a closed (watertight) solid. Each entry in `docs/designs/manifest.json` lists the blend weights and
@@ -75,6 +88,9 @@ reports no error and the case produces no result. The published version keeps bo
 reason.
 
 ## Citation
+
+S. Vijay and S. Lee, *Topology-aware modeling of isotropic permeability in structured porous media*,
+submitted to the Journal of Computational Design and Engineering (2026).
 
 S. Lee and S. Vijay, *Topology-aware permeability modeling in structured porous media for passive
 flow control*, Annual Research Briefs, Center for Turbulence Research, Stanford University (2025),

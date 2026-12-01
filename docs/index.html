@@ -10,7 +10,7 @@
  #wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
  canvas{border:1px solid #000;cursor:crosshair}
  #panel{min-width:320px;max-width:440px}
- table{border-collapse:collapse;font-size:14px} td{padding:2px 8px;border-bottom:1px solid #ccc}
+ table{border-collapse:collapse;font-size:14px} td,th{padding:2px 8px;border-bottom:1px solid #ccc} th{font-weight:normal;text-align:left}
  img{width:100%;max-width:400px;border:1px solid #000;display:block;margin:6px 0}
  #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
  a{color:#00e}
@@ -39,16 +39,31 @@ and the cell closest to the target is kept. Each returned cell was then solved w
 case, the same one used for the database, and the permeability shown is the simulated value. Two cells
 were meshed with face merging disabled in snappyHexMesh, and in two others a pocket of the pore space
 that is cut off from the flow path was left out of the mesh.</p>
+<p class="note">Median miss from the target. A lookup returns the existing design that minimizes
+|ln(K/K*)| + |S<sub>a</sub> &minus; S<sub>a</sub>*|/S<sub>a</sub>*, among the 46 frontier designs or
+among all 957 database designs, with its simulated K and measured S<sub>a</sub>.</p>
+<table class="note">
+<tr><th></th><th></th><th>Inverse design</th><th>Frontier lookup</th><th>Database lookup</th></tr>
+<tr><td rowspan="2">Paper: 43 requests between frontier designs</td><td>K</td><td>2.4%</td><td>3.7%</td><td>1.9%</td></tr>
+<tr><td>S<sub>a</sub></td><td>1.0%</td><td>2.0%</td><td>2.0%</td></tr>
+<tr><td rowspan="2">This page: 109 grid targets</td><td>K</td><td>1.0%</td><td>n/a</td><td>1.3%</td></tr>
+<tr><td>S<sub>a</sub></td><td>0.9%</td><td>n/a</td><td>1.7%</td></tr>
+</table>
+<p class="note">The frontier lookup is not given for the grid targets, which lie inside the region and
+away from the frontier. The accuracy and precision of the inverse design are expected to improve as more
+designs are sampled and added to the database.</p>
 <p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
 27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
 download is a single unit cell. The meshes are decimated for the web and repaired to closed solids. The
 blend weights and level-set offset of each cell regenerate it at full resolution with the morphing
 pipeline described in the paper.</p>
+<p class="note">Paper: S. Vijay and S. Lee, <i>Topology-aware modeling of isotropic permeability in
+structured porous media</i>, submitted to the Journal of Computational Design and Engineering (2026).</p>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 let M=null, DES=[];
-const START=[Math.pow(10,-2.6),6.25];             // grid point selected when the page opens
+const START=[Math.pow(10,-2.3),4.5];             // grid point selected when the page opens
 const W=560,H=470,PAD={l:64,r:12,t:12,b:44};
 const KL='K/L<sub>c</sub><sup>2</sup>', SL='S<sub>a</sub>L<sub>c</sub>';
 const NAME={cubic:'cubic',cross:'cross',cubic_cross:'cubic-cross',octet_truss:'octet truss',
