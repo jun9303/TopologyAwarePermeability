@@ -43,13 +43,16 @@ were meshed with face merging disabled in snappyHexMesh, and in two others a poc
 that is cut off from the flow path was left out of the mesh.</p>
 <p class="note">Median miss from the target. A lookup returns the existing design that minimizes
 |ln(K/K*)| + |S<sub>a</sub> &minus; S<sub>a</sub>*|/S<sub>a</sub>*, among the 46 frontier designs or
-among all 957 database designs, with its simulated K and measured S<sub>a</sub>.</p>
+among all 957 database designs, with its simulated K and measured S<sub>a</sub>. The combined miss is the sum
+of the misses in K and S<sub>a</sub>.</p>
 <table class="note">
 <tr><th></th><th></th><th>Inverse design</th><th>Frontier lookup</th><th>Database lookup</th></tr>
-<tr><td rowspan="2">Paper: 43 requests between frontier designs</td><td>K</td><td>2.4%</td><td>3.7%</td><td>1.9%</td></tr>
+<tr><td rowspan="3">Paper: 43 requests between frontier designs</td><td>K</td><td>2.4%</td><td>3.7%</td><td>1.9%</td></tr>
 <tr><td>S<sub>a</sub></td><td>1.0%</td><td>2.0%</td><td>2.0%</td></tr>
-<tr><td rowspan="2">This page: 109 grid targets</td><td>K</td><td>1.0%</td><td>n/a</td><td>1.3%</td></tr>
+<tr><td>combined</td><td>4.0%</td><td>6.8%</td><td>4.8%</td></tr>
+<tr><td rowspan="3">This page: 109 grid targets</td><td>K</td><td>1.0%</td><td>n/a</td><td>1.3%</td></tr>
 <tr><td>S<sub>a</sub></td><td>0.9%</td><td>n/a</td><td>1.7%</td></tr>
+<tr><td>combined</td><td>2.3%</td><td>n/a</td><td>3.3%</td></tr>
 </table>
 <p class="note">The frontier lookup is not given for the grid targets, which lie inside the region and
 away from the frontier. The accuracy and precision of the inverse design are expected to improve as more

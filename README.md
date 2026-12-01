@@ -32,8 +32,7 @@ of each candidate is predicted by the Gaussian-process model and corrected with 
 permeability of nearby database cells (the grey dots on the map). The best candidates are refined by
 adjusting the level-set offset and the blend, and the cell closest to the target is returned. Each
 returned cell was then solved with the OpenFOAM case described below, and the permeability shown is the
-simulated value. Cells 026 and 101 were meshed with face merging disabled in snappyHexMesh, as were two
-cells in the paper. In cell 088, 14.9% of the cell volume is a closed pocket of pore space. In cell 047, the mesh cuts off a
+simulated value. Cells 026 and 101 were meshed with face merging disabled in snappyHexMesh. In cell 088, 14.9% of the cell volume is a closed pocket of pore space. In cell 047, the mesh cuts off a
 pocket of 0.01% of the cell volume that joins the rest of the pore space only through gaps narrower than
 one mesh cell. For these two cells, snappyHexMesh was given a single seed point, which meshes only the
 connected pore space.
@@ -46,15 +45,17 @@ The paper checks the same procedure on 45 requests along the attained frontier, 
 of each returned cell. The table compares the median miss from the target with two lookups, which return
 the existing design that minimizes |ln(K/K\*)| + |S<sub>a</sub> − S<sub>a</sub>\*|/S<sub>a</sub>\*,
 among the 46 frontier designs or among all 957 database designs, with its simulated K and measured
-S<sub>a</sub>. The frontier lookup is not given for the grid targets, which lie inside the region
-and away from the frontier.
+S<sub>a</sub>. The combined miss is the sum of the misses in K and S<sub>a</sub>. The frontier lookup is
+not given for the grid targets, which lie inside the region and away from the frontier.
 
 | Median miss from the target | | Inverse design | Frontier lookup | Database lookup |
 |---|---|---|---|---|
 | Paper: 43 requests between frontier designs (inside the validated domain) | K | 2.4% | 3.7% | 1.9% |
 | | S<sub>a</sub> | 1.0% | 2.0% | 2.0% |
+| | combined | 4.0% | 6.8% | 4.8% |
 | This demo: 109 grid targets | K | 1.0% | n/a | 1.3% |
 | | S<sub>a</sub> | 0.9% | n/a | 1.7% |
+| | combined | 2.3% | n/a | 3.3% |
 
 The accuracy and precision of the inverse design are expected to improve as more designs are sampled
 and added to the database.
