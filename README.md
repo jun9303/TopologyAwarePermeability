@@ -16,25 +16,29 @@ docs/            the static inverse-design demo served by GitHub Pages
 ## The interactive demo
 
 The shaded region of the permeability–surface-area map is the part of the map that the paper's database
-populates. Click a target inside it and the page returns the nearest precomputed unit cell. It shows
-the cell as a 3×3×3 block that can be rotated, the porosity and surface area measured on the built
-geometry, the predicted permeability with a 95% interval, whether the request is inside the validated
-domain, and the unit-cell mesh to download. The browser builds the block from 27 copies of the cell
-placed side by side. It is for display, and the copies are not joined into one solid.
+populates. The clickable targets are the points of a grid over that region, spaced 0.1 decade in K and
+0.25 in S<sub>a</sub>L<sub>c</sub>. Click one and the page shows the unit cell that the inverse design
+returned for it: the cell as a 3×3×3 block that can be rotated, the predicted permeability and the
+surface area measured on the built geometry, each with its deviation from the target, the measured
+porosity, whether the target is inside the validated domain, and the unit-cell mesh to download. The
+browser builds the block from 27 copies of the cell placed side by side. It is for display, and the
+copies are not joined into one solid.
 
-The page is static, with no server and no software to install. The 119 cells were computed in advance by
-the inverse model on a grid of targets spread evenly over the shaded region, and the browser picks the
-one nearest to a click. For each target, the model proposes candidate cells and builds each of them. It
-removes the ones that fail the geometric admissibility screen, measures porosity and surface area on the
-rest, and returns the one closest to the target. The permeability shown is the model's prediction for
-that cell. The demo cells were not run through a flow simulation.
+The page is static, with no server and no software to install. The cells were computed in advance by
+running the paper's inverse-design search once for each grid point, with that point as the target. For
+each target, the search proposes candidate cells and builds each of them. It removes the ones that fail
+the geometric admissibility screen and measures porosity and surface area on the rest. The permeability
+of each candidate is predicted by the Gaussian-process model and corrected with the simulated
+permeability of nearby database cells. The best candidates are refined by adjusting the level-set offset
+and the blend, and the cell closest to the target is returned. The permeability shown is the corrected
+prediction. The demo cells were not run through a flow simulation.
 
-The paper checks the same procedure on ten requests along the attained frontier, with a flow
-simulation of each returned cell. The simulated permeability matched the request to a median of 2.1%
-over all ten requests and 1.3% over the nine inside the validated domain.
+The paper checks the same procedure on 45 requests along the attained frontier, with a flow simulation
+of each returned cell. For the 43 inside the validated domain, the simulated permeability matched the
+request to a median of 2.4%, against 3.7% when the nearest frontier design is returned instead.
 
-The meshes on this page are reduced to about 20 000 triangles for the web and repaired so that each one
-is a closed (watertight) solid. Each entry in `docs/designs/manifest.json` lists the blend weights and
+The meshes on this page are reduced to about 20 000 triangles for the web (up to 60 000 for a few complex
+cells) and repaired so that each one is a closed (watertight) solid. Each entry in `docs/designs/manifest.json` lists the blend weights and
 the level-set offset that define the cell, from which the morphing pipeline rebuilds the
 full-resolution surface.
 

@@ -18,21 +18,25 @@
 </style></head>
 <body>
 <h1>Inverse design of structured porous unit cells</h1>
-<p>Click a target inside the shaded region of the permeability&ndash;surface-area map. The shaded
-region is the part of the map covered by the paper's database: below the attained frontier, above the
-lower validity limit K/L<sub>c</sub><sup>2</sup> = 10<sup>&minus;3</sup>, and outside the empty corner
-of low permeability and low surface area. The page then shows the nearest of the 119 precomputed unit
-cells as a 3&times;3&times;3 block, with its properties and a download of the unit-cell mesh.</p>
+<p>Click one of the grid points (open circles) inside the shaded region of the
+permeability&ndash;surface-area map. The shaded region is the part of the map covered by the paper's
+database: below the attained frontier, above the lower validity limit K/L<sub>c</sub><sup>2</sup> =
+10<sup>&minus;3</sup>, and outside the empty corner of low permeability and low surface area. The grid
+points are spaced 0.1 decade in K and 0.25 in S<sub>a</sub>L<sub>c</sub>. The page then shows the unit
+cell that the inverse design returned for that target, as a 3&times;3&times;3 block, with its properties
+and a download of the unit-cell mesh. The filled dot marks where the returned cell lies on the map.</p>
 <div id="wrap">
  <canvas id="plot" width="560" height="470"></canvas>
  <div id="panel"><p class="note">Loading&hellip;</p></div>
 </div>
-<p class="note">The cells were precomputed with the paper's inverse model on a grid of targets over the
-shaded region. For each target, candidate cells are built, and those that fail the geometric
-admissibility screen are discarded. Porosity and surface area are measured on the remaining cells. A
-Gaussian-process model predicts their permeability from those measurements and the blend weights, and
-the candidate closest to the target is kept. The permeability shown is this prediction with its 95%
-interval. No flow simulation was run for these cells.</p>
+<p class="note">The cells were precomputed by running the paper's inverse-design search once for each
+grid point, with that point as the target. For each target, candidate cells are built, and those that
+fail the geometric admissibility screen are discarded. Porosity and surface area are measured on the
+remaining cells. A Gaussian-process model predicts their permeability from those measurements and the
+blend weights, and the prediction is corrected with the simulated permeability of nearby database
+cells. The best candidates are then refined by adjusting the level-set offset and the blend, and the
+cell closest to the target is kept. The permeability shown is this corrected prediction. No flow
+simulation was run for these cells.</p>
 <p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
 27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
 download is a single unit cell. The meshes are decimated for the web and repaired to closed solids. The
@@ -42,7 +46,7 @@ pipeline described in the paper.</p>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 let M=null, DES=[];
-const START=[0.00253,6.26];                       // target selected when the page opens
+const START=[Math.pow(10,-2.6),6.25];             // grid point selected when the page opens
 const W=560,H=470,PAD={l:64,r:12,t:12,b:44};
 const KL='K/L<sub>c</sub><sup>2</sup>', SL='S<sub>a</sub>L<sub>c</sub>';
 const NAME={cubic:'cubic',cross:'cross',cubic_cross:'cubic-cross',octet_truss:'octet truss',
@@ -76,18 +80,21 @@ function draw(){
  g.fillStyle='#888';for(const p of M.points){if(p[0]<M.kmin)continue;g.beginPath();g.arc(xs(p[0]),ys(p[1]),1.6,0,6.3);g.fill();}
  g.strokeStyle='#000';g.lineWidth=1.4;g.beginPath();
  M.front.forEach((p,i)=>{const x=xs(p[0]),y=ys(p[1]);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();
- g.fillStyle='#000';for(const d of DES){g.beginPath();g.arc(xs(d.K_pred),ys(d.Sa),3,0,6.3);g.fill();}
- if(M.pick){g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(xs(M.pick[0]),ys(M.pick[1]),6,0,6.3);g.stroke();}
+ g.strokeStyle='#000';g.lineWidth=1;g.fillStyle='#fff';
+ for(const d of DES){g.beginPath();g.arc(xs(d.req_K),ys(d.req_Sa),3,0,6.3);g.fill();g.stroke();}
+ if(CUR){const x0=xs(CUR.req_K),y0=ys(CUR.req_Sa),x1=xs(CUR.K_pred),y1=ys(CUR.Sa);
+  g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.arc(x0,y0,6,0,6.3);g.stroke();
+  g.lineWidth=1;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();
+  g.fillStyle='#c00';g.beginPath();g.arc(x1,y1,3.5,0,6.3);g.fill();}
 }
 function show(d){
- let h='<h2>Nearest unit cell, shown as a 3&times;3&times;3 block</h2><div id="view"></div>';
+ let h='<h2>Returned unit cell, shown as a 3&times;3&times;3 block</h2><div id="view"></div>';
  h+='<p class="note">Drag to rotate, scroll to zoom.</p>';
  h+='<p><a href="'+d.stl+'" download>Download unit cell (STL)</a></p><table>';
- h+='<tr><td>Target</td><td>'+KL+' = '+M.pick[0].toPrecision(3)+', '+SL+' = '+M.pick[1].toFixed(2)+'</td></tr>';
- h+='<tr><td>Predicted '+KL+'</td><td>'+(+d.K_pred).toPrecision(3)+' (Gaussian-process model)</td></tr>';
- if(d.sd_lnK!=null){const lo=d.K_pred*Math.exp(-1.96*d.sd_lnK),hi=d.K_pred*Math.exp(1.96*d.sd_lnK);
-  h+='<tr><td>95% interval</td><td>'+lo.toPrecision(3)+' to '+hi.toPrecision(3)+'</td></tr>';}
- h+='<tr><td>Measured '+SL+'</td><td>'+(+d.Sa).toFixed(2)+'</td></tr>';
+ const pct=(a,b)=>(a>=b?'+':'−')+(100*Math.abs(a/b-1)).toFixed(1)+'% from the target';
+ h+='<tr><td>Target</td><td>'+KL+' = '+(+d.req_K).toPrecision(3)+', '+SL+' = '+(+d.req_Sa).toFixed(2)+'</td></tr>';
+ h+='<tr><td>Predicted '+KL+'</td><td>'+(+d.K_pred).toPrecision(3)+' ('+pct(d.K_pred,d.req_K)+')</td></tr>';
+ h+='<tr><td>Measured '+SL+'</td><td>'+(+d.Sa).toFixed(2)+' ('+pct(d.Sa,d.req_Sa)+')</td></tr>';
  if(d.porosity!=null)h+='<tr><td>Measured porosity</td><td>'+(+d.porosity).toFixed(3)+'</td></tr>';
  if(d.in_domain!=null)h+='<tr><td>Validated domain</td><td>'+(d.in_domain?'Inside':
   '<b>Outside</b> (the model is inaccurate and overconfident below '+KL+' = 10<sup>&minus;3</sup>)')+'</td></tr>';
@@ -95,7 +102,7 @@ function show(d){
  if(w.length)h+='<tr><td>Main blend weights</td><td>'+w.map(x=>(NAME[x[0]]||x[0])+' ('+num(+x[1],2)+')').join(', ')+'</td></tr>';
  if(d.level_set!=null)h+='<tr><td>Level-set offset</td><td>'+num(+d.level_set,4)+'</td></tr>';
  h+='</table>';
- document.getElementById('panel').innerHTML=h;CUR=d;view3(d);
+ document.getElementById('panel').innerHTML=h;CUR=d;draw();view3(d);
 }
 // 3x3x3 view: the unit-cell STL is copied 27 times here and drawn with three.js, from the viewpoint
 // and in the colour of the PNG renders. Only the last tiling is kept, about 40 MB with its normals.
@@ -135,22 +142,22 @@ function view3(d){
   g.computeVertexNormals();V.mesh.geometry.dispose();V.mesh.geometry=g;box.innerHTML='';box.appendChild(V.c);V.draw3();})
   .catch(e=>{box.innerHTML='<p class="note">Could not build the 3&times;3&times;3 view: '+e+'</p>'+img;});
 }
-function select(c){
- M.pick=c;draw();
- if(!feasible(c[0],c[1])){document.getElementById('panel').innerHTML='<p class="note">This target is outside the populated region. Click inside the shaded region.</p>';return;}
+// grid point nearest to a map position, in canvas pixels; only grid points can be selected
+function node(c,r){let best=null,bd=r*r;
+ for(const d of DES){const dx=xs(d.req_K)-xs(c[0]),dy=ys(d.req_Sa)-ys(c[1]),q=dx*dx+dy*dy;if(q<bd){bd=q;best=d;}}
+ return best;}
+function select(c,anywhere){
  if(!DES.length){document.getElementById('panel').innerHTML='<p class="note">No precomputed unit cells are available yet.</p>';return;}
- // nearest precomputed cell in normalized (log K, Sa) space
- let best=null,bd=1e9;
- for(const d of DES){const dk=(Math.log10(d.K_pred)-Math.log10(c[0]))/(Math.log10(M.kmax)-Math.log10(M.kmin));
-  const ds=(d.Sa-c[1])/M.smax;const dist=dk*dk+ds*ds;if(dist<bd){bd=dist;best=d;}}
- show(best);
+ const d=node(c,anywhere?1e9:9);if(d)show(d);
 }
-document.getElementById('plot').addEventListener('click',e=>{
- const b=e.target.getBoundingClientRect();select(inv(e.clientX-b.left,e.clientY-b.top));});
+const cv=document.getElementById('plot'),at=e=>{const b=cv.getBoundingClientRect();
+ return inv((e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height);};
+cv.addEventListener('click',e=>select(at(e)));
+cv.addEventListener('mousemove',e=>{if(M&&DES.length)cv.style.cursor=node(at(e),9)?'pointer':'default';});
 Promise.all([fetch('map.json').then(r=>r.json()),
              fetch('designs/manifest.json').then(r=>r.json()).catch(()=>[])])
  .then(([m,d])=>{M=m;M.kmin=Math.max(1e-5,m.kmin);M.kmax=m.kmax;M.smax=m.smax*1.05;
-  DES=Array.isArray(d)?d:(d.designs||[]);select(START);})
+  DES=Array.isArray(d)?d:(d.designs||[]);draw();select(START,true);})
  .catch(e=>{document.getElementById('panel').innerHTML='<p class="note">Could not load the map: '+e+'</p>';});
 </script>
 </body></html>
