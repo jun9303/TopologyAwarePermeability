@@ -37,8 +37,8 @@ blend weights, and the prediction is corrected with the simulated permeability o
 cells (grey dots). The best candidates are then refined by adjusting the level-set offset and the blend,
 and the cell closest to the target is kept. Each returned cell was then solved with the paper's OpenFOAM
 case, the same one used for the database, and the permeability shown is the simulated value. Two cells
-were meshed with face merging disabled in snappyHexMesh, and in two others a closed pocket of the pore
-space, with no flow through it, was left out of the mesh.</p>
+were meshed with face merging disabled in snappyHexMesh, and in two others a pocket of the pore space
+that is cut off from the flow path was left out of the mesh.</p>
 <p class="note">The page runs entirely in the browser, with no server. The 3&times;3&times;3 view places
 27 copies of the unit cell side by side for display. The copies are not joined into one solid, and the
 download is a single unit cell. The meshes are decimated for the web and repaired to closed solids. The
