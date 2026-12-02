@@ -10,11 +10,12 @@
  #wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
  canvas{border:1px solid #000;cursor:crosshair;max-width:100%;touch-action:manipulation}
  #plot{height:auto}
- #panel{flex:1 1 300px;min-width:0;max-width:440px}
+ #panel{flex:1 1 300px;min-width:0;max-width:440px;min-height:830px} /* tallest panel over the 200 cells is 814 px, so the text below stays put */
  table{max-width:100%}
  table{border-collapse:collapse;font-size:14px} td,th{padding:2px 8px;border-bottom:1px solid #ccc} th{font-weight:normal;text-align:left}
  img{width:100%;max-width:400px;border:1px solid #000;display:block;margin:6px 0}
- #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:6px 0}
+ #view{width:100%;max-width:400px;aspect-ratio:1;margin:6px 0} /* keeps the viewer's square while the cell loads */
+ #v3d{cursor:grab;width:100%;max-width:400px;aspect-ratio:1;display:block;margin:0}
  a{color:#00e}
  .note{font-size:13px;color:#333}
 </style></head>
